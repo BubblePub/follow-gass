@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:24:20.110Z",
+  "generatedAt": "2026-12-02T18:37:31.469Z",
   "persons": [
     "attal",
     "sejourne"
@@ -7,168 +7,573 @@
   "lookbackHours": 48,
   "items": [
     {
-      "title": "Présidentielle 2027: Gérard Larcher réunit Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard ce soir afin de trancher pour un mode de départage - Orange Actualités",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNSi0xQ3ppeE5iUjlXTkFVZ3cwQ050UGxyUFZtY1l0OF9MVkpfX2FXQTVGeV9VQ3RQTGduU2hxaG8tWmRfcTFhR0M0ZE9XTUx0OUJnQllXMUZyMUtKLW9mb3pES0VJN091b1NCM0lpVWRjb3d3ZGZCWlBpT2x3b0x1d1d1UF9lNW5IQVhrT2QwQWx1eTUxREVaYzRJakFFaGVnYUJSQlRDQXZ4U214ZTZIZXJvNHNIWGMtR3lfNWxsTVNHUmw0ZUI5TWVPcGZyZlg3aXJGSFpKTmlOMUxZMmptckI3LXpNN1duMUxmQVNsNWpDVXNsSF9xU2NCcG9zbThRN3BDSWhZb0p0bmpESmVSUF9jQ1BJeXRfeFd0WlZuSDhpZDdqaEI2c1gtX2JibzN4NldjdkhxMnltQQ?oc=5",
-      "source": "Orange Actualités",
-      "snippet": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiugJBVV95cUxNSi0xQ3ppeE5iUjlXTkFVZ3cwQ050UGxyUFZtY1l0OF9MVkpfX2FXQTVGeV9VQ3RQTGduU2hxaG8tWmRfcTFhR0M0ZE9XTUx0OUJnQllXMUZyMUtKLW9mb3pES0VJN091b1NCM0lpVWRjb3d3ZGZCWlBpT2x3b0x1d1d1UF9lNW5IQVhrT2QwQWx1eTUxREVaYzRJakFFaGVnYUJSQlRDQXZ4U214ZTZIZXJvNHNIWGMtR3lfNWxsTVNHUm",
-      "publishedAt": "2026-11-30T20:25:04.000Z",
+      "title": "Présidentielle 2027 : Gabriel Attal veut mener sa campagne « jusqu’à son terme », malgré des sondages défavorables, et continue de plaider pour une primaire - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRE13dFh4MERva0hzWHZYdmlfZW9NMDRjaDhPbk5NWktxXzZPcHB4QVQzSmY1VXdBb01QZm1nNWVqR1NES2hycmlsZ3ZaSUlRTDMtdnFlaWx5Ymw3M3ZtczNKSkpONkRrOTJnTGVSU2pROERuUjc3TWxyWVFINVJVWXdwR0pXTnVTQmZHWlRzRlRzMXFESE01X2dZWF9nVnFCaE9mcTd6d0JRZFlyYXdzSHR0VjFWd1NfWm9Remp5bTR3NWZqUVpxU0NWRUYwcG1mQ0ExUTNSTDYtUzdsUm9mZmZSRlhkRUNKSXhoVXU3YW9wLXV2TlNVWnVwSGxHREpLY1h6a1dYcmVaNWk1cFpBOXBtbjdSakdm?oc=5",
+      "source": "Le Monde.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxNRE13dFh4MERva0hzWHZYdmlfZW9NMDRjaDhPbk5NWktxXzZPcHB4QVQzSmY1VXdBb01QZm1nNWVqR1NES2hycmlsZ3ZaSUlRTDMtdnFlaWx5Ymw3M3ZtczNKSkpONkRrOTJnTGVSU2pROERuUjc3TWxyWVFINVJVWXdwR0pXTnVTQmZHWlRzRlRzMXFESE01X2dZWF9nVnFCaE9mcTd6d0JRZFlyYXdzSHR0VjFWd1NfWm9Remp5bTR3NWZqUVpxU0",
+      "publishedAt": "2026-12-02T13:41:15.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Présidentielle: pourquoi rien n'a avancé sur le mode de sélection d'un candidat de la droite et du centre, lors du dîner autour de Gérard Larcher - LCP-Assemblée nationale",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGRlSFE2MU5JOFo5QjVLWGlKa0Q4V0NIc19xWm5GS2NfU2MyV3pfdC1zcjBybFF6cEZ5alBMMW9RYUZ5Vkp1NWxhTmEtTmwtR2ZsRVpuX1VhblVSMUtFYjUwUWVKMzU4V3pMSkg2cU93Sy1IQnZTSkV1WldwQndCb1EyQzNzRGRBT014cjlsQU1Wa0RrSlFvN0N4bHVYWlgtMTFuNlFLdHd3eDI4X2Fv?oc=5",
-      "source": "LCP-Assemblée nationale",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGRlSFE2MU5JOFo5QjVLWGlKa0Q4V0NIc19xWm5GS2NfU2MyV3pfdC1zcjBybFF6cEZ5alBMMW9RYUZ5Vkp1NWxhTmEtTmwtR2ZsRVpuX1VhblVSMUtFYjUwUWVKMzU4V3pMSkg2cU93Sy1IQnZTSkV1WldwQndCb1EyQzNzRGRBT014cjlsQU1Wa0RrSlFvN0N4bHVYWlgtMTFuNlFLdHd3eDI4X2Fv?oc=5\" target=\"_blank\">Présidentie",
-      "publishedAt": "2026-12-01T11:41:14.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "« Malheureusement, c’est un dîner qui n’a débouché sur rien du tout » : Bruno Retailleau met en garde, après sa rencontre avec Edouard Philippe, David Lisnard et Gabriel Attal - Public Sénat",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOaXFIandGVjVmazdXRW01XzNrdjdDMHJkNmdPT1RabXlxenBseElaT0Q1TmRWaF9lNGNvRUN3YWlBZllteThXeWxZbXVHUk02T3ZETEdDbU9JSXpjRnVubFFHT2czMm9DdHBENHNQNmNUOTBhUU5PLVB6dTJjRkZvc2d3MzlDX3JWaW4wWkd4LWhxRldSbXMwTWFHbXZBTUVUNzhyc1daUWdnWDcyR2NpUHJrbmtDZG4xalctTk1ON3FUOC1CbXhna2xoZGVoSl9MRlpxMks1d3UzN1NtRUU3VS1xVlhtZVRBVnBCdXF0ODJPTE1jU2lCbXJxWWlfbGtoenlmVWEwYlRvZGNUWTYxUEdZeFRyMzBqQ1d4M3BTa0U?oc=5",
-      "source": "Public Sénat",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMioAJBVV95cUxOaXFIandGVjVmazdXRW01XzNrdjdDMHJkNmdPT1RabXlxenBseElaT0Q1TmRWaF9lNGNvRUN3YWlBZllteThXeWxZbXVHUk02T3ZETEdDbU9JSXpjRnVubFFHT2czMm9DdHBENHNQNmNUOTBhUU5PLVB6dTJjRkZvc2d3MzlDX3JWaW4wWkd4LWhxRldSbXMwTWFHbXZBTUVUNzhyc1daUWdnWDcyR2NpUHJrbmtDZG4xalctTk1ON3FUOC1CbXhna2",
-      "publishedAt": "2026-12-01T11:35:26.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027: Éric Ciotti (UDR) qualifie de \"dîner pathétique\" le repas entre Gérard Larcher, Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard - BFM",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPaHFtWUNsbkdRbFk3THI4ZEVHdTA1SXhfaFJoZWc4bU1nLUp0bzBYNWx1VzRfLU9oejFsNUJuQVNzT0F5bEtMWGJRWkRZZnV1LTRTRFB0SjRYM2RnbU1yYTNJVkw5S2JvXzRTTEItQWEyS29JT004aGNfTWpNR2REWWx2Q1dMTGt5U2Nna1pfUlJsaXYwR05yNE9CRTVCeWFCbWdETnM0d0dlR0ZuUkxaQ3JVT2pfSlprRHdoYUx6NzJfMVNBbzlFRDJQakJBdktlVGhUZ2MxclozcXhFdHhjX2xRWE4xWVZEMDdpY29hbXR2cTFlaFZETFB4SnN1RHlDM2pudHVqaEFEWTlRbzVpeExZZExlcHA3Rk9CdlF1MGkwNWlhd1J0MzRqTFFCN1Jlc2VGWXdGWXZCcmtnLUF3?oc=5",
+      "title": "\"La primaire est bloquée\": Gabriel Attal appelle Édouard Philippe à \"proposer d'autres modalités\" en vue de 2027 - BFM",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOUG1fc3BlaXdXVFRDMXlkM3I5YjZIZGV4NV85eUxVWE83UmpRVTBTeUJ0R3kzcmNVRTFPVWVvWWtCNzRva1ZKYVU3dkd6Mkgya3IwdldGNnVGZS1JOW82N2Fqc1A4bDloVWZ6Qnc5cGk2bXBLR1VrT3NpNFc2Ylo2ODhId3BXak40VktVZ09VUmlINDZXdG05WF80R2dOWDlXU1NUWFBicnpIUjh3eUNGZTMwNERaSGdzLXZoVWJtUE1LTl9KMjhwOWR6X05TUXZNclA1WkJlbTNwbVdCbjZSUVlzVWdXRmFXclhCSDRWa0dDaXVDUGdwajdiMnN1XzNlQm9VcnFrWVhOU01IdzZlV0VOQQ?oc=5",
       "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivwJBVV95cUxPaHFtWUNsbkdRbFk3THI4ZEVHdTA1SXhfaFJoZWc4bU1nLUp0bzBYNWx1VzRfLU9oejFsNUJuQVNzT0F5bEtMWGJRWkRZZnV1LTRTRFB0SjRYM2RnbU1yYTNJVkw5S2JvXzRTTEItQWEyS29JT004aGNfTWpNR2REWWx2Q1dMTGt5U2Nna1pfUlJsaXYwR05yNE9CRTVCeWFCbWdETnM0d0dlR0ZuUkxaQ3JVT2pfSlprRHdoYUx6NzJfMVNBbzlFRD",
-      "publishedAt": "2026-12-01T07:45:33.000Z",
+      "snippet": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxOUG1fc3BlaXdXVFRDMXlkM3I5YjZIZGV4NV85eUxVWE83UmpRVTBTeUJ0R3kzcmNVRTFPVWVvWWtCNzRva1ZKYVU3dkd6Mkgya3IwdldGNnVGZS1JOW82N2Fqc1A4bDloVWZ6Qnc5cGk2bXBLR1VrT3NpNFc2Ylo2ODhId3BXak40VktVZ09VUmlINDZXdG05WF80R2dOWDlXU1NUWFBicnpIUjh3eUNGZTMwNERaSGdzLXZoVWJtUE1LTl",
+      "publishedAt": "2026-12-02T15:35:25.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Présidentielle 2027 : la prière de campagne de Gabriel Attal - La Croix",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2JBX0VBRWRYMW1kSWVZbzY2TFF3c0NGQngtVXFRd29UdWhUMTNmNkZTRW9ESlEySmJSU2FDMGVzcndHVDFHQXc5T19qZmdyQWw3QUNpQ25OWXA1eGJZdldUdXZteVdrT1Yxbk42cWJtYndCMkFNM3gxSVhBNVEyU2VNcFVHZ1NjdlJFTWdESnd0MjRtTng1ZF81N2tmU0k?oc=5",
-      "source": "La Croix",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2JBX0VBRWRYMW1kSWVZbzY2TFF3c0NGQngtVXFRd29UdWhUMTNmNkZTRW9ESlEySmJSU2FDMGVzcndHVDFHQXc5T19qZmdyQWw3QUNpQ25OWXA1eGJZdldUdXZteVdrT1Yxbk42cWJtYndCMkFNM3gxSVhBNVEyU2VNcFVHZ1NjdlJFTWdESnd0MjRtTng1ZF81N2tmU0k?oc=5\" target=\"_blank\">Présidentielle 2027 : la prière ",
-      "publishedAt": "2026-11-30T15:04:39.000Z",
+      "title": "Présidentielle 2027: \"Je pense que la priorité c'est que Gabriel Attal et Édouard Philippe se parlent\", explique Antoine Armand, soutien de Gabriel Attal - BFM",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPbkJ6T0Z0UHgycTNKcEFFTmtoZ3IyMXBGRFBCd2dubE5MTFFnbGRTYVU1cGVfLThyeW9wOW1rSDlrNU5Qdkl4SGwwLWxKLVJTcHRhRXJMOFFIRnlxMXF5Q2FIV3hRcXVBU1l4NEtadmZXYTBycndpUmZyTXdfdWs5WU1acFM3cjk0QXdRdTd2WUJaSC1mdldDZmdBT3g4ZGpJZllGRW5obkZKX2hvMERJdFlTTElkTFE0NlM3NEh4TVZ2MFlVWEZ6dWJDaGR5bndxZ0dUWXdWY0hDNXVHUENDSXZ5QXJkUGZhSkVoR2w1bEoyZm9ReUpLM1gyZlpoaDA3dUgzckJGYjNQVTZpQy1LOXYyRlFHMmtGZ2dxWEZqajBOdklyblBIczkycksxcElZNUtGOXVuTWVrYUVRSzluVzBhbDVxbDJzMDF3YVhFVjZhdw?oc=5",
+      "source": "BFM",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0gJBVV95cUxPbkJ6T0Z0UHgycTNKcEFFTmtoZ3IyMXBGRFBCd2dubE5MTFFnbGRTYVU1cGVfLThyeW9wOW1rSDlrNU5Qdkl4SGwwLWxKLVJTcHRhRXJMOFFIRnlxMXF5Q2FIV3hRcXVBU1l4NEtadmZXYTBycndpUmZyTXdfdWs5WU1acFM3cjk0QXdRdTd2WUJaSC1mdldDZmdBT3g4ZGpJZllGRW5obkZKX2hvMERJdFlTTElkTFE0NlM3NEh4TVZ2MFlVWEZ6dW",
+      "publishedAt": "2026-12-02T17:58:02.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Gabriel Attal, seul en sa primaire - Le Point",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVGRsUzZaYXdDWFQyd3ByS2s1QWVhSDVmVHF0a2RSNXV0LXFVX2UyaDV2Y0tlem9RT2dNSkZrY1BpRTZzdHNXb3VWYTg1SkN3UExrd2puSjgzVkp5UHpRa2k2bTBGdU53NWZxZWpSbm8wakd1SkpZRlFWQ3hXbkF3UGgwc3NwdTNQMFdXSXBoaGJMNWJFamc?oc=5",
+      "title": "« S’il s’arrête, il est mort » : pourquoi Gabriel Attal s’accroche à son mirage présidentiel malgré les sondages - Le Point",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWnp1b0lFSUpDU3lteUwxaWZQVENqbkVVZllOd2VDemFGdEQ5aUVYUHVKakFJalBTVE1OLW0tMXdtZmhQc2d4THFXS1JYdHRfd09zS0JfdzQtUXRTWF9xbUZKM3BBbnNxdXBibXNjNHA4VGxFZU9JV3pxQXhDUUR1bWg0dEV2TUdWdGs0MHpkcUNyRmZQaVF0RkJlWmNON3JJbUFqSUlxd1NwOC1IcmJ6WGlKcmw2Ui0xOTdQMXZEMHNaM010RWxzeWhabU5jZkhteU5V?oc=5",
       "source": "Le Point",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOVGRsUzZaYXdDWFQyd3ByS2s1QWVhSDVmVHF0a2RSNXV0LXFVX2UyaDV2Y0tlem9RT2dNSkZrY1BpRTZzdHNXb3VWYTg1SkN3UExrd2puSjgzVkp5UHpRa2k2bTBGdU53NWZxZWpSbm8wakd1SkpZRlFWQ3hXbkF3UGgwc3NwdTNQMFdXSXBoaGJMNWJFamc?oc=5\" target=\"_blank\">Gabriel Attal, seul en sa primaire</a>&nbsp;",
-      "publishedAt": "2026-11-30T05:48:17.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWnp1b0lFSUpDU3lteUwxaWZQVENqbkVVZllOd2VDemFGdEQ5aUVYUHVKakFJalBTVE1OLW0tMXdtZmhQc2d4THFXS1JYdHRfd09zS0JfdzQtUXRTWF9xbUZKM3BBbnNxdXBibXNjNHA4VGxFZU9JV3pxQXhDUUR1bWg0dEV2TUdWdGs0MHpkcUNyRmZQaVF0RkJlWmNON3JJbUFqSUlxd1NwOC1IcmJ6WGlKcmw2Ui0xOTdQMXZEMHNaM010RWxzeW",
+      "publishedAt": "2026-12-02T15:58:36.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "\"Les divergences demeurent\" : Attal, Philippe, Retailleau et Lisnard toujours loin d'une candidature unique à l'issue de leur dîner avec Larcher - TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQUGtEVWNaWWhYUWxHNy1MbnFWVThicnFoWmZiTVFlSkd3Q1JBblpPcFA0aFNRVUtLOWFsc3QweFp4djVaYmxidUpBSldEdXpYZEw4Vllxb1NpMV9ZeUVOaE9ONlg4TUFybE5FTkdzMTBsbVlaQVhPVnZOT2tOVnIySVBieEhWeTVBOWpYS2FlN0hscFdGTlVMS1JQbHB2ZzNheGRyWlJMd19yeWtDbWQxazZiREo4RU5DSG0xMVhQQlMzcnFVd2RmZlM3YnJiOXRHTVJsZlNBT2FjelcwQm9rS2l4allwU2liN1k0R29wNjQ4MjBYd0dSaTh5VGE2QUN1cG8tU1gwRUhhSEx4YkR0NzVUSW9vT1dNSEpBMHF5NmZZbURRX2VjTGRrWUwtd3RDR3FNZDN3SG9lVUZ5aGZYLUE4N0RzRjhPQ3YwMHJQNEl0UGN3bUxaVFNzMzIyd0Z0?oc=5",
-      "source": "TF1 Info",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4AJBVV95cUxQUGtEVWNaWWhYUWxHNy1MbnFWVThicnFoWmZiTVFlSkd3Q1JBblpPcFA0aFNRVUtLOWFsc3QweFp4djVaYmxidUpBSldEdXpYZEw4Vllxb1NpMV9ZeUVOaE9ONlg4TUFybE5FTkdzMTBsbVlaQVhPVnZOT2tOVnIySVBieEhWeTVBOWpYS2FlN0hscFdGTlVMS1JQbHB2ZzNheGRyWlJMd19yeWtDbWQxazZiREo4RU5DSG0xMVhQQlMzcnFVd2RmZl",
-      "publishedAt": "2026-12-01T11:12:30.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "2027 : la tentative ratée de Gérard Larcher pour trouver un compromis autour d'une primaire de la droite - Europe 1",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ2otVDJJOTI5QjNDaFpJN0haQ3dROWxaSG9YRWdsQUp2S0tjeV82eGg1WVlJaDhveFlFbmI2SldwZW9OdjIxc0lmY0J2UDdFSHFtX1JzU1Z1ZVk3ejFydUZCVExfX1R3RmtiVFU0Ql9FTU90UldDZVBaVnRKTERlX0h3czdMczA2SVMwRVFqcEl2MWNmR19BZU9LX3l2ODEwTkIwWGJtTHY4MnVDellaZ1hIcHpYNTRFOFA4WU9JSFBldVJKS3NFdldfNFNybTVINldaU0MzbEsyZw?oc=5",
-      "source": "Europe 1",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ2otVDJJOTI5QjNDaFpJN0haQ3dROWxaSG9YRWdsQUp2S0tjeV82eGg1WVlJaDhveFlFbmI2SldwZW9OdjIxc0lmY0J2UDdFSHFtX1JzU1Z1ZVk3ejFydUZCVExfX1R3RmtiVFU0Ql9FTU90UldDZVBaVnRKTERlX0h3czdMczA2SVMwRVFqcEl2MWNmR19BZU9LX3l2ODEwTkIwWGJtTHY4MnVDellaZ1hIcHpYNTRFOFA4WU9JSFBldVJKS3NFdl",
-      "publishedAt": "2026-12-01T07:00:35.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Gabriel Attal : « la primaire peut encore se tenir » - Opinion Internationale",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZlp2Y1lEelFTTWR5dDZmQUpaRWdSclhIR1JrMlhxTzg1UDlQR05oQzNOX1BDV1NqT3hBYnN6SFdNS0RGTkZ1UXJHMm1jbDZUcTdqd3lHdThqTlNsa251OE1DZ3JSMldZSlFNUHJaVHRTcXVkaVVWUEpGdm1XVXFaUjJ4Q09PRGJoV3pxWUx1QTBwSndWbnJBQ1g5OTV5cHZqWnBPWjR4VTliV0w2?oc=5",
-      "source": "Opinion Internationale",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQZlp2Y1lEelFTTWR5dDZmQUpaRWdSclhIR1JrMlhxTzg1UDlQR05oQzNOX1BDV1NqT3hBYnN6SFdNS0RGTkZ1UXJHMm1jbDZUcTdqd3lHdThqTlNsa251OE1DZ3JSMldZSlFNUHJaVHRTcXVkaVVWUEpGdm1XVXFaUjJ4Q09PRGJoV3pxWUx1QTBwSndWbnJBQ1g5OTV5cHZqWnBPWjR4VTliV0w2?oc=5\" target=\"_blank\">Gabriel Attal :",
-      "publishedAt": "2026-11-30T06:39:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027 : toujours pas d'accord sur une primaire de la droite et du centre après un dîner au Sénat - franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPelpQZkNVZmtkM2pVOENXdWJlUE9UZDJvbEJ5Z2FrRWpBbEJnXzJsdV92cDFHOE51bFRTbmpraDkxYklZbTMxYWRYSml2TnFoSU44LU40VmdoMjJjQlZNWE8zUnMxTkZhVUxIX2k4Z0tGM0ZBSVAta2FxaXpuUUhUZE5oWFFKMkYtNGJFM0VqYldoQlNYMkpIdkJ6QlZzd2REZFd6VlpYUjJseUV2OTNKT3NXWHQ5dnFCTG9PcHF2ZDVLVlVndU5nT1VLQWMtZF80Rkp1UXFQSTlzNmVhM0JQMDducGZlTndkYXNUZjVn?oc=5",
-      "source": "franceinfo",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxPelpQZkNVZmtkM2pVOENXdWJlUE9UZDJvbEJ5Z2FrRWpBbEJnXzJsdV92cDFHOE51bFRTbmpraDkxYklZbTMxYWRYSml2TnFoSU44LU40VmdoMjJjQlZNWE8zUnMxTkZhVUxIX2k4Z0tGM0ZBSVAta2FxaXpuUUhUZE5oWFFKMkYtNGJFM0VqYldoQlNYMkpIdkJ6QlZzd2REZFd6VlpYUjJseUV2OTNKT3NXWHQ5dnFCTG9PcHF2ZDVLVlVndU5nT1",
-      "publishedAt": "2026-12-01T10:14:19.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Primaire à droite : arrivés au fromage, c’est toujours le blocage - Libération",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNEhVS212blE0dlBWSkxfMG9DczVhREZweWFQMXlVa2JORDFjSGhTTVpXUzRFaG5yZFhKR1lkVk5OUFZBdk05enVYNG1McXN4NUo0S0tNMkR3WnJNNktnX3dOeEtnNkJLaTJfb01PZDhSVjVLV0t4M2FDa0xCZkY5RmZYS05iZW9zM0g4aWlZQjcxLUg2V2g2RkV0OG1HNGhVeFluYXU1NzlUNVB1WnFNNXBUcmhLWVB4QnR3c2w5aUJCeHBYOTdKa0ZMajhEVkFrMDlCbkU5YUd5QU9o?oc=5",
+      "title": "Présidentielle 2027 : dans l’ombre du match Philippe-Lisnard, la lente glissade d’Attal et Retailleau - Libération",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMzNXZE0xTmZrTjFMbXUteUtxZTc1WG43Yi1BVExDMU0wWDNhT25CbjJ6OHFjOWJYY2dGMzJhMmx0a0s0cnB4WlpkamE2bUdXYlYwZjkyYVdBY09fV1RncUYySmlQYUpJNHlNemcwVjZNeXRaSXRNNnprYl9DUHoxZUl1YURYTXRWaWFnV1hueHBLdGNDX1FoOGk5STk5YmFGMGtvX0VRTHZfbi1HekFKdTlNUkhMNFRnY1VndU5QYjVfdGZ3UnVieUdINDRnTVRvTmFDaGMySUZsclFXYUQzWHhsTXp4WVZqOXk1alN4clNmQ24xSFBnU1Y0WXBxUE96T09ZelFuMnAtVVk?oc=5",
       "source": "Libération",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNEhVS212blE0dlBWSkxfMG9DczVhREZweWFQMXlVa2JORDFjSGhTTVpXUzRFaG5yZFhKR1lkVk5OUFZBdk05enVYNG1McXN4NUo0S0tNMkR3WnJNNktnX3dOeEtnNkJLaTJfb01PZDhSVjVLV0t4M2FDa0xCZkY5RmZYS05iZW9zM0g4aWlZQjcxLUg2V2g2RkV0OG1HNGhVeFluYXU1NzlUNVB1WnFNNXBUcmhLWVB4QnR3c2w5aUJCeHBYOTdKa0",
-      "publishedAt": "2026-12-01T06:17:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMzNXZE0xTmZrTjFMbXUteUtxZTc1WG43Yi1BVExDMU0wWDNhT25CbjJ6OHFjOWJYY2dGMzJhMmx0a0s0cnB4WlpkamE2bUdXYlYwZjkyYVdBY09fV1RncUYySmlQYUpJNHlNemcwVjZNeXRaSXRNNnprYl9DUHoxZUl1YURYTXRWaWFnV1hueHBLdGNDX1FoOGk5STk5YmFGMGtvX0VRTHZfbi1HekFKdTlNUkhMNFRnY1VndU5QYjVfdGZ3UnVieU",
+      "publishedAt": "2026-12-02T05:41:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "\"Ceux qui refusent la primaire de la droite et du centre sont irresponsables\", estime Jad Zahab, le porte-parole de Gabriel Attal - Franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMkJYLTNJeFFiMW1ZZHU2aFVUTEszVWNlUlM5TGxYcFFCZGdxX3dLZnA2RDNBU1d3WjVpQ3Ywdl9rOXZHckhhN2JBTVN0MlpEQ1lCQ3NzSTZKLUhURW1PWWZqTXZnMlRDN0s4dVpvRW9mTEc4WThLQzN1VVMyOWlTLTI3NmR0RnFUbFpHdjB4V2o5TXZYQVVKcWNwZWFPTkxrbUFQMTBidURtQ04tN1FZcV93bDVZOFRpR1d1Mkx6a0EzWXdpVl8tY25mYmtiUTRrRi1rMzRHOENoLXNCRDR3US1rcjdhUDI3N3VlNlFsNWVSVGNRVTdlMW9SbDdUdV91cnQ4YQ?oc=5",
+      "source": "Franceinfo",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxNMkJYLTNJeFFiMW1ZZHU2aFVUTEszVWNlUlM5TGxYcFFCZGdxX3dLZnA2RDNBU1d3WjVpQ3Ywdl9rOXZHckhhN2JBTVN0MlpEQ1lCQ3NzSTZKLUhURW1PWWZqTXZnMlRDN0s4dVpvRW9mTEc4WThLQzN1VVMyOWlTLTI3NmR0RnFUbFpHdjB4V2o5TXZYQVVKcWNwZWFPTkxrbUFQMTBidURtQ04tN1FZcV93bDVZOFRpR1d1Mkx6a0EzWXdpVl8tY2",
+      "publishedAt": "2026-12-01T21:10:21.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : très mal en point dans les sondages, Gabriel Attal tire ses dernières cartouches - Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNU1FiV3h0Rjl4anllSVYwZThFWVZLV2pBaGdOdzR5eVJIaHllc0RpZnJCX1hOWk1yNDlGOWluV3BlVl9yQlhrQVYwcVFGNS1uQ1RzVWkxMU0xVUM0V0J4YnY0Z0p4R2h4UnFrQld0ZUVFTWl0eFAyUE5hbU1NcVhGWWsxbG5ZcFRUYVhySVBNN0p2NXJCWUthXzZJZUpGTUQyZzZXTmNtcjBvNy1rQ2NaOUZjNkJFajJwaDh5THdESHFfTWFHcnd0a0QtVjBuWk9BMjExWEs3RFM0VDljQmItR1RqZ2xyLTg1eGtZZg?oc=5",
+      "source": "Les Echos",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNU1FiV3h0Rjl4anllSVYwZThFWVZLV2pBaGdOdzR5eVJIaHllc0RpZnJCX1hOWk1yNDlGOWluV3BlVl9yQlhrQVYwcVFGNS1uQ1RzVWkxMU0xVUM0V0J4YnY0Z0p4R2h4UnFrQld0ZUVFTWl0eFAyUE5hbU1NcVhGWWsxbG5ZcFRUYVhySVBNN0p2NXJCWUthXzZJZUpGTUQyZzZXTmNtcjBvNy1rQ2NaOUZjNkJFajJwaDh5THdESHFfTWFHcnd0a0",
+      "publishedAt": "2026-12-02T14:46:17.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : le député gersois Jean-René Cazeneuve a rencontré Édouard Philippe et Gabriel Attal - ladepeche.fr",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMHg2V0hfUUtaaUExSTNtZ3hyOWNydWtsVGtGSnNhdTRhaWtfZEpQWkczb0NZSWZhMjFhdDExUDVGXzBzWFN3VHY3Z2dVRjNhZk81SmhlRWJBS194c1RTTUd1NUQ0M0xYdDZMX2NyQnYyRllGMjc3cUxNYVhia0Y0ZVktaXEyUUJDNjIyU2hQbEdDX3c0N2loWXFNemtnR0VZY2RVY3dJa2dhbHRlRkhjcHd0aU5tS09fUFo3M1lVcThWQThxWVJDSl9STzBVNGV0eV9Gdk10WmpCeWNKcnFSMnV1TDEtV1E?oc=5",
+      "source": "ladepeche.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMHg2V0hfUUtaaUExSTNtZ3hyOWNydWtsVGtGSnNhdTRhaWtfZEpQWkczb0NZSWZhMjFhdDExUDVGXzBzWFN3VHY3Z2dVRjNhZk81SmhlRWJBS194c1RTTUd1NUQ0M0xYdDZMX2NyQnYyRllGMjc3cUxNYVhia0Y0ZVktaXEyUUJDNjIyU2hQbEdDX3c0N2loWXFNemtnR0VZY2RVY3dJa2dhbHRlRkhjcHd0aU5tS09fUFo3M1lVcThWQThxWVJDSl",
+      "publishedAt": "2026-12-01T16:46:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Organisation territoriale : Gabriel Attal veut supprimer un niveau de collectivité mais ne dit pas lequel - Alternatives économiques",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPblhjbmFoc0s1bGY3Mmo4cmVpTkd4Y2FLeURYWGdKZFNLSDlkVDllY2FUTWdJMmUyRFVtamdaQWRwRk9MZUtwRkR1U2tacnh3TU00M082bHBOcXZINWI3NnVZVThocDRuOGt4aXlNTGRHbUUxazVuNGtkQm9YSGx4M1l5U1dWSEg5MldCV1FxRDRxUDdVTzJuTUliWVgzODVBMGpZTkxOSjhrRlVLaXVoOEFOLWdieXpBUFhEcUVqOFdnclNjbUNpcmhUdlNuUXpuMVNscWN2VG1zYV9MczVmU2dvWHNtUHVEaGVSV05LYlFvcFpjYUtV?oc=5",
+      "source": "Alternatives économiques",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxPblhjbmFoc0s1bGY3Mmo4cmVpTkd4Y2FLeURYWGdKZFNLSDlkVDllY2FUTWdJMmUyRFVtamdaQWRwRk9MZUtwRkR1U2tacnh3TU00M082bHBOcXZINWI3NnVZVThocDRuOGt4aXlNTGRHbUUxazVuNGtkQm9YSGx4M1l5U1dWSEg5MldCV1FxRDRxUDdVTzJuTUliWVgzODVBMGpZTkxOSjhrRlVLaXVoOEFOLWdieXpBUFhEcUVqOFdnclNjbUNpcm",
+      "publishedAt": "2026-12-02T11:12:01.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal présente un slogan et un programme pour conjurer les mauvais sondages - l'Opinion",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNanJ2aV9XTmp2RmptYTU1TU10QW5rQVRxMVl4cHdsWmZCc1AxZ3d1MnVWMUVZeGRnNmpSUmltUVQ4dTBXTTlYY0tMbFB6OExoWDJnUnVwckhBZDREcXVjN1pKdnJmTmdrTno4a0VFYmlMSUNfSUdWWVVwdXlubFZpcWRTSW9zTlRWWlNTRmhCQ1JRTXoxN1lDX2RhTFVGNVR5UXJXVTNrS1BZUnhQeld0OGh0SV9VRXVX?oc=5",
+      "source": "l'Opinion",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNanJ2aV9XTmp2RmptYTU1TU10QW5rQVRxMVl4cHdsWmZCc1AxZ3d1MnVWMUVZeGRnNmpSUmltUVQ4dTBXTTlYY0tMbFB6OExoWDJnUnVwckhBZDREcXVjN1pKdnJmTmdrTno4a0VFYmlMSUNfSUdWWVVwdXlubFZpcWRTSW9zTlRWWlNTRmhCQ1JRTXoxN1lDX2RhTFVGNVR5UXJXVTNrS1BZUnhQeld0OGh0SV9VRXVX?oc=5\" target=\"_blank\"",
+      "publishedAt": "2026-12-02T15:44:53.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "\"Jusqu’à Noël pour décider\": Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier - LCP-Assemblée nationale",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYnNXYnlaZWV3MGE5UUhCSTZ6UWVMbjc4RElqdEtHNzBuTFVXYnVWUjZPWVFJLUl3eVpUNnd5bFNFaUExVS1ab3lWVk5TQjBrTjI2OExETVZPTEdYeHBRbTZHV2pzOXV4d2dWeUphaXZxaEQ3aVNmU1ZTeUNWdmZpRGFCNDZHTUZDQ2lQTk5jM05ZRjB2MV9rWHRlQmlUMXZ4endsWVFsbmttR3lWZVE?oc=5",
+      "source": "LCP-Assemblée nationale",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQYnNXYnlaZWV3MGE5UUhCSTZ6UWVMbjc4RElqdEtHNzBuTFVXYnVWUjZPWVFJLUl3eVpUNnd5bFNFaUExVS1ab3lWVk5TQjBrTjI2OExETVZPTEdYeHBRbTZHV2pzOXV4d2dWeUphaXZxaEQ3aVNmU1ZTeUNWdmZpRGFCNDZHTUZDQ2lQTk5jM05ZRjB2MV9rWHRlQmlUMXZ4endsWVFsbmttR3lWZVE?oc=5\" target=\"_blank\">\"Jusqu’à Noë",
+      "publishedAt": "2026-12-02T14:25:07.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "En baisse dans les sondages, Gabriel Attal présente sa \"vision pour la France\" - France 24",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONGp1Y0EzSnFHdFlaLWdyQ3Npc3FhS3NPLWtnYlh6NjRlODJYbHJxX3NndVJ5cF9mOGZkSDdTYTZQN0ZQNXlkVDdHamJHdTFRVC1EWGNoN1gzRVRQMGhjYWJvWnM4ZkhCTzc4QW5NTGlkQWpRMUw4cm5PTTIzS2ZKX0M1VmdKVUVoNF8xQTBwcTRueDJCSlF6S0F6RjUtMjFYRW8yOXdZNDM1VGFYYjdlbE5jeUE4MUdZaTZKeEtsNkF5OEtMLUxMdENOR3ZRalJ1ZzFVanpGQzhFdw?oc=5",
+      "source": "France 24",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxONGp1Y0EzSnFHdFlaLWdyQ3Npc3FhS3NPLWtnYlh6NjRlODJYbHJxX3NndVJ5cF9mOGZkSDdTYTZQN0ZQNXlkVDdHamJHdTFRVC1EWGNoN1gzRVRQMGhjYWJvWnM4ZkhCTzc4QW5NTGlkQWpRMUw4cm5PTTIzS2ZKX0M1VmdKVUVoNF8xQTBwcTRueDJCSlF6S0F6RjUtMjFYRW8yOXdZNDM1VGFYYjdlbE5jeUE4MUdZaTZKeEtsNkF5OEtMLUxMdE",
+      "publishedAt": "2026-12-02T17:19:47.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : Gabriel Attal entend mener sa campagne « jusqu’à son terme » - La Croix",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkZ2ck1SZ2Qtc3RrNlhQaGJ1VjRvNHNWVktraWlYNHVWNmpraVNlYXRQamRlN3lZRkZMUjVXWHpGZjFiRDBaT0tKU0FieU9IRTBzdWNKeXZFYURmb1dzQXMtd2hEXzBrYlNkT1RyUTVyaTkyUnlMZ3ZSUHl0cTN0QWJRWVNvM2hPWFNjN0VSNE5yRGRacFdlZUNhMnJXZGhhbGpLUUZZQm5pMWJodU1yeTlueDFoMmVIRWZTUw?oc=5",
+      "source": "La Croix",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkZ2ck1SZ2Qtc3RrNlhQaGJ1VjRvNHNWVktraWlYNHVWNmpraVNlYXRQamRlN3lZRkZMUjVXWHpGZjFiRDBaT0tKU0FieU9IRTBzdWNKeXZFYURmb1dzQXMtd2hEXzBrYlNkT1RyUTVyaTkyUnlMZ3ZSUHl0cTN0QWJRWVNvM2hPWFNjN0VSNE5yRGRacFdlZUNhMnJXZGhhbGpLUUZZQm5pMWJodU1yeTlueDFoMmVIRWZTUw?oc=5\" target=\"_",
+      "publishedAt": "2026-12-02T16:57:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : Gabriel Attal veut donner \"un temps d'avance\" à la France et justifie les raisons de sa candidature - La Provence",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMk9pRTEtVHRET2VlOUlmQWY5Ui1ycy1rY2Z0YzR4RW9SVy03NkgtdjdSeGYtbkhKVEUzSTdtenZ0b01MMzJSS01hdWRTWWk1UUd6bDZvMFUyZXpSUFlfMnpJOHVQdThHSkpfS0J4RmgxX3B2eEJacHNHYlh4UURKS1RreXRyNkZxTHJJallXem5TenN2VTVaUGdLODVkQUVRVVl5cXhHQUx3V29aUXI4ZzFybkh5MnFFTnpCU0Vqc2xHVDlMOGhYazY3aFR1eXdRQ0tVdU5XVUM5MmNVcmZtbkg1V2c0S0lrWUhDeG5raWczZkRUVEJ3ZklDUWZYV1ZDQllXTmxPUlc?oc=5",
+      "source": "La Provence",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMk9pRTEtVHRET2VlOUlmQWY5Ui1ycy1rY2Z0YzR4RW9SVy03NkgtdjdSeGYtbkhKVEUzSTdtenZ0b01MMzJSS01hdWRTWWk1UUd6bDZvMFUyZXpSUFlfMnpJOHVQdThHSkpfS0J4RmgxX3B2eEJacHNHYlh4UURKS1RreXRyNkZxTHJJallXem5TenN2VTVaUGdLODVkQUVRVVl5cXhHQUx3V29aUXI4ZzFybkh5MnFFTnpCU0Vqc2xHVDlMOGhYaz",
+      "publishedAt": "2026-12-02T16:30:39.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : Gabriel Attal veut faire de la jeunesse le fil rouge de son programme et continue à défendre sa primaire - lanouvellerepublique.fr",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbko2RWwyTWVSQmdXS29RRmdfMlVVMW5WQzNSMkJzd29oakpnNF9MYmFTSTZYQTBpdlpDQkF6SDY0UjdfRFdOTS1zblBxbUZFMFhjeC1hSjMzM051YkRUbEV4OU9ZSWdRR3ZLTEJYYXVtdWVNdkk1NXpJRWdOTTFVdG1DUEFBcy1sbVRROGNMVDljbnNSQ0ZnYXRhRzRRNzRPemtTejN6UHhwZXNvLXlLRW50UWtEcDJkS2lmd1QzM2xGeko0TzE3Wk9TX3dNbTE1TEZOOEpqQjJYa1ZrcFRDRVd0N3BuNzktWlkzTFdfTGl6Y21UWkladElPVHg2dk5WbDk4MEJyWWM5YTVi?oc=5",
+      "source": "lanouvellerepublique.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxPbko2RWwyTWVSQmdXS29RRmdfMlVVMW5WQzNSMkJzd29oakpnNF9MYmFTSTZYQTBpdlpDQkF6SDY0UjdfRFdOTS1zblBxbUZFMFhjeC1hSjMzM051YkRUbEV4OU9ZSWdRR3ZLTEJYYXVtdWVNdkk1NXpJRWdOTTFVdG1DUEFBcy1sbVRROGNMVDljbnNSQ0ZnYXRhRzRRNzRPemtTejN6UHhwZXNvLXlLRW50UWtEcDJkS2lmd1QzM2xGeko0TzE3Wk",
+      "publishedAt": "2026-12-02T13:30:44.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Le candidat à la présidentielle Gabriel Attal propose des conseils de discipline dès l'école primaire - AEF info",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRXRVMGtPTG9mSktINFZTUGJGVVJJdzdIOXRBZnAzZkNKQnI2RHBmeXdpNGZVeG93bGowaVlyNlBOS0xaTnlZMC1MVlRXd0xNYTJDandFRkQ4a3luVDdha21JRnBjMHY3YWxCS0VrUTRoZWpGYmN4d2NyOHlWZDFrVVUzSzg5dVdnTjZGdUhtOVlicERnTTJEa0ZWWlk2VzI2ZC10M2xIaFhDZEVYZWZ4S2hfS2xreWVRcGQzVnJWajljaWlMU1BCZkpCTFl3b1lBeDRVdg?oc=5",
+      "source": "AEF info",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRXRVMGtPTG9mSktINFZTUGJGVVJJdzdIOXRBZnAzZkNKQnI2RHBmeXdpNGZVeG93bGowaVlyNlBOS0xaTnlZMC1MVlRXd0xNYTJDandFRkQ4a3luVDdha21JRnBjMHY3YWxCS0VrUTRoZWpGYmN4d2NyOHlWZDFrVVUzSzg5dVdnTjZGdUhtOVlicERnTTJEa0ZWWlk2VzI2ZC10M2xIaFhDZEVYZWZ4S2hfS2xreWVRcGQzVnJWajljaWlMU1BCZk",
+      "publishedAt": "2026-12-02T16:56:13.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : à mi-chemin dans sa campagne, Gabriel Attal appelle à «investir massivement vers la jeunesse» - CNews",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeGpvN1V6azU5N0lVejNvaTRKTk9vZkl1MkxmcTlHRzRvcVZuUzZJYnVtN0JXNV9COFpBdDNpcHBLNzBLOGN1SEU2VzFDWlpVZldQbjJqdjhPTmM0LTBuODRlOG43ZHRZT09DcEFpVVdVcG9XTnQwdFY2Rng4VUhrV3RlcjVIQWdZdjQ1RGxVODhHTXlNaXJNRF9ZUFI4b0ZabzcwcktiOWVuWmV4UUJ0eEVJOXlXZjg?oc=5",
+      "source": "CNews",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNeGpvN1V6azU5N0lVejNvaTRKTk9vZkl1MkxmcTlHRzRvcVZuUzZJYnVtN0JXNV9COFpBdDNpcHBLNzBLOGN1SEU2VzFDWlpVZldQbjJqdjhPTmM0LTBuODRlOG43ZHRZT09DcEFpVVdVcG9XTnQwdFY2Rng4VUhrV3RlcjVIQWdZdjQ1RGxVODhHTXlNaXJNRF9ZUFI4b0ZabzcwcktiOWVuWmV4UUJ0eEVJOXlXZjg?oc=5\" target=\"_blank\">",
+      "publishedAt": "2026-12-02T10:24:07.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : les dilemmes de Gabriel Attal - La Gazette France",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS09Sc2V2eDVneVlQTUNYbWxIZlVfN3B6cWlseWlGaGtONngwY2lXTjYzSUQ0ZU5GWTVqLXR5VVFGVHl0OHAzcDFhS0lya21jVXNEN1BzVEktLUFwbEt4U0l1SWViMjZDN3BLeVVRd1RTazVXblBISmhyYnVjVVZ4UEQtVlg0OEczUnk3X2dtVllvUQ?oc=5",
+      "source": "La Gazette France",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPS09Sc2V2eDVneVlQTUNYbWxIZlVfN3B6cWlseWlGaGtONngwY2lXTjYzSUQ0ZU5GWTVqLXR5VVFGVHl0OHAzcDFhS0lya21jVXNEN1BzVEktLUFwbEt4U0l1SWViMjZDN3BLeVVRd1RTazVXblBISmhyYnVjVVZ4UEQtVlg0OEczUnk3X2dtVllvUQ?oc=5\" target=\"_blank\">Présidentielle 2027 : les dilemmes de Gabriel Att",
+      "publishedAt": "2026-12-02T06:04:32.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : Gabriel Attal face au dilemme de sa candidature - mesinfos",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb3BSTkhKa3lONEI5enQwMHJhUU5KMjhzc3Z2N05tUU11Q1NnWmRLRWhiZE1BRjBhakVpRkNRMDlkckR4dlVmdXJrQm9LQVpaSmhxUFFSb3FNYnB2b1RZSXlRZVdORlRENkpieFZZanhldzVhejJlNXlhaEwyTXVrQURaZVV6cmRGY2lrX1phdUU0eVJ1Z1Y3STV5Xzd0T0ds?oc=5",
+      "source": "mesinfos",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNb3BSTkhKa3lONEI5enQwMHJhUU5KMjhzc3Z2N05tUU11Q1NnWmRLRWhiZE1BRjBhakVpRkNRMDlkckR4dlVmdXJrQm9LQVpaSmhxUFFSb3FNYnB2b1RZSXlRZVdORlRENkpieFZZanhldzVhejJlNXlhaEwyTXVrQURaZVV6cmRGY2lrX1phdUU0eVJ1Z1Y3STV5Xzd0T0ds?oc=5\" target=\"_blank\">Présidentielle 2027 : Gabriel A",
+      "publishedAt": "2026-12-02T10:31:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "\"La primaire est bloquée\", regrette Gabriel Attal, qui invite Édouard Philippe à \"proposer d'autres modalités\" - BFM",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbHd3NEZJZlhJeU9saDBJcVFmRUVGUjlVSDNPVGVmdlNEZDdBVk40cnVlQWpsZFh5Ym40aXNWam54d2lURlFodHpHbmR2OWNoa0QxZFo3aFBDUFZvM0tPVDBpOE9KNmhVNF9OQ19BSVpTZzVZcVFxSkZWeWIzX2hPZnZDTGZySFZsUkh1REJqM2FJSWxsNGpYQVRZX0FvTTdlcUpYaGpJYzVWYk1ZT3NQYW1fME51VEZsWldZWDVodDN1cVVCZWlONi1JY005UVpGeW91MERRUi1pRzNzQWx6Y2x3Z3N0d25oVVMyaldINUpuc1BxZ3dUUUM3U2p5UElKYktka3VXSjQzN1Y4YzlzV3V5aDV2Xzg?oc=5",
+      "source": "BFM",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxPbHd3NEZJZlhJeU9saDBJcVFmRUVGUjlVSDNPVGVmdlNEZDdBVk40cnVlQWpsZFh5Ym40aXNWam54d2lURlFodHpHbmR2OWNoa0QxZFo3aFBDUFZvM0tPVDBpOE9KNmhVNF9OQ19BSVpTZzVZcVFxSkZWeWIzX2hPZnZDTGZySFZsUkh1REJqM2FJSWxsNGpYQVRZX0FvTTdlcUpYaGpJYzVWYk1ZT3NQYW1fME51VEZsWldZWDVodDN1cVVCZWlONi",
+      "publishedAt": "2026-12-02T11:57:31.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : quand Gabriel Attal utilise un spot animé pour promouvoir son programme - La Provence",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYXRSbXgxUHhkSHNqNHVYZWN4dXlkc1hiLTV2QmhPZFo0UWZ3VEFqWF9teHYwZnBUNkRTdURiQmU1Z1k1c1E2aUVwejBYZ28xSENaVkJsMVByMlQxeVV2Q2g2OXJYQktsV3pCZWFGQU9UN21uUEZlYzFBRHJUNjQxVWJ5T3ROTlU0N3hCWmxaa09fYzBlajFuVkl5ZUN3aGsxUGxzLVppLUlNclNUNS1QTnNWZ0dZd005NEpkTHNOam1uT0F1LUJUTTdKazQ0N3Y5SmtURFpSdG8zRldRUHJDMFBJcGFPQ2Ft?oc=5",
+      "source": "La Provence",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYXRSbXgxUHhkSHNqNHVYZWN4dXlkc1hiLTV2QmhPZFo0UWZ3VEFqWF9teHYwZnBUNkRTdURiQmU1Z1k1c1E2aUVwejBYZ28xSENaVkJsMVByMlQxeVV2Q2g2OXJYQktsV3pCZWFGQU9UN21uUEZlYzFBRHJUNjQxVWJ5T3ROTlU0N3hCWmxaa09fYzBlajFuVkl5ZUN3aGsxUGxzLVppLUlNclNUNS1QTnNWZ0dZd005NEpkTHNOam1uT0F1LUJUTT",
+      "publishedAt": "2026-12-02T17:13:35.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "L'Europe a déjà essayé, sans succès: Gabriel Attal veut mobiliser les 200 milliards d'avoirs russes gelés pour aider l'Ukraine mais son idée serait très difficile à mettre en place - BFM",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOdGRlTUFKQ2dPeGoxaXFBOEFGR3VHTWQ5VVo1WFpKZ2xnNkViN1BqMnlWSTk4c1RRY1BNbkk4YmxVYW5kbTFZclFmYmNSQmZiVDljSFVfSGRVT0ZXT1NuUDNTQVFZUDR5SFp6VWNISXJiSl9BRmZlaFNhbDVab09aaXNTZS1TZTl0M1NGU3hFR203a3dpSHAwZ2dzNXlLUUktZTVfaGZMbVlrRTQwQXJqOGJfejhPX2dxMjFFNkhiLWszVXVSbEM2ZUFLdHRMcWtuOWw4endBVkxxbTFNc1M3Tk1EdXFRdDNiYmtybWtTZGlqMmlHRER4eTQzUU5vOW5ad0FvQURoYWo0bW91dmE3LVFIaGZubTBrWnRfc3BnZGV3TGxldHFJUHJWZ1VoSzJFdVFGNktqb3MzY3RiZ3E0V2FGaXNVaFVDYVI3cm9FWHB4NkU4Q3pkTnJUb2dqQm5LWmc?oc=5",
+      "source": "BFM",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4gJBVV95cUxOdGRlTUFKQ2dPeGoxaXFBOEFGR3VHTWQ5VVo1WFpKZ2xnNkViN1BqMnlWSTk4c1RRY1BNbkk4YmxVYW5kbTFZclFmYmNSQmZiVDljSFVfSGRVT0ZXT1NuUDNTQVFZUDR5SFp6VWNISXJiSl9BRmZlaFNhbDVab09aaXNTZS1TZTl0M1NGU3hFR203a3dpSHAwZ2dzNXlLUUktZTVfaGZMbVlrRTQwQXJqOGJfejhPX2dxMjFFNkhiLWszVXVSbEM2ZU",
+      "publishedAt": "2026-12-02T11:14:25.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Apprentissage : pour Gabriel Attal, \"il faut assumer de fermer des filières\" sans débouchés - BFM",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOenNCMEdaWjluRGIyRC1aalRYN0VMeHlZTWgwLVZDNkxGcVJka1RxVWlYM0VzYVNKa1pxUXpmSVZKdjZTQUNFZElGRUIzMU5BVnpfSEJWWS1fTFh3eFgtQWR5RG9hQUNTZGlGVWhPYTktRWt3YkN3T1Btdjl2U3BoelFNbEpib3pMTTlHMV9sTjBzTFlMZ2QwLTRNRS1FVzltMDRCcW9YYVJBU3FWa3VEVlFyQUY1ckFCS1Q0T2hqdWRvRWY2TmcwTGw2MnpfOS1SWmd5dVVid05idlFWMjNmYWNRNHpubUtzWkltTUNucU9FUHJVd21Va1dHYXJZYXM?oc=5",
+      "source": "BFM",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOenNCMEdaWjluRGIyRC1aalRYN0VMeHlZTWgwLVZDNkxGcVJka1RxVWlYM0VzYVNKa1pxUXpmSVZKdjZTQUNFZElGRUIzMU5BVnpfSEJWWS1fTFh3eFgtQWR5RG9hQUNTZGlGVWhPYTktRWt3YkN3T1Btdjl2U3BoelFNbEpib3pMTTlHMV9sTjBzTFlMZ2QwLTRNRS1FVzltMDRCcW9YYVJBU3FWa3VEVlFyQUY1ckFCS1Q0T2hqdWRvRWY2TmcwTG",
+      "publishedAt": "2026-12-02T12:45:44.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027: \"Je pense que la priorité c'est que Gabriel Attal et Édouard Philippe se parlent\", explique Antoine Armand, soutien de Gabriel Attal - Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNaklLZmdPeHBhOUZMS0pJU2p3RXhkYUxnM0FmQWNGUlhJRWZTOXQwcWp0MkxKSlpKWTJVMWVvRjlqaGs1ZkdDZFladHdadERvVTJHRmVMdTVQc25NcFV1dlYtWHo1ZmgySmw4WHA4azBoblBITUo1T195cjVxRDZpWTl2ZEtCYVRkdVBwbmg3R09nNjByYVRaOEZhVW9Cd1FWbzE3ZDU5NXgyQXlrSEpobFd2OTB1MG0wM3ZGdzVvd0xOVV9sdE5sbjl2OXJNdy1sdjJrcjRSemU2U3VsODNaRW5HZVVDMHFJQm00NExDRkpZYW42TU9sRVZZQzI0VTFDLVd4elJmZjJOUWI2MHR2aWxJUW1QdTNTcHBzd1JjSlVaQ0hqeFM1WlhIeXhzZw?oc=5",
+      "source": "Orange Actualités",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxNaklLZmdPeHBhOUZMS0pJU2p3RXhkYUxnM0FmQWNGUlhJRWZTOXQwcWp0MkxKSlpKWTJVMWVvRjlqaGs1ZkdDZFladHdadERvVTJHRmVMdTVQc25NcFV1dlYtWHo1ZmgySmw4WHA4azBoblBITUo1T195cjVxRDZpWTl2ZEtCYVRkdVBwbmg3R09nNjByYVRaOEZhVW9Cd1FWbzE3ZDU5NXgyQXlrSEpobFd2OTB1MG0wM3ZGdzVvd0xOVV9sdE5sbj",
+      "publishedAt": "2026-12-02T17:58:15.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal : résultat du dernier sondage, popularité... Le tableau de bord de la présidentielle 2027 - Linternaute.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRVNvWk9Iby1NbnEtQzltQVg1dklxUm1oaDBRWmJiVVJIMEZNOTlNM0VIT1hQSUZINEZXd3dLejkxUXpDbVNIU1pOVXBpeTlpRHdTV1l3MmVkbzdGZjNUQlJDaHVoSFpHWmJobmlaWWhRUDJEX1FpbC1mNFpxb0lsOFJ0SlEtekdkY3lfSnRVOXFLRmdnenJPU3FuTGpWR29BaVloMXQ3S1lseDMxSHRhWnJ3Nk1SMDdqaTlFR1NhQ1JMMEtDMU9VempWMFdsYjJMQ01nU09leFlTeWJ0N0JRVWZUWmlkUm1VSXdr?oc=5",
+      "source": "Linternaute.com",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRVNvWk9Iby1NbnEtQzltQVg1dklxUm1oaDBRWmJiVVJIMEZNOTlNM0VIT1hQSUZINEZXd3dLejkxUXpDbVNIU1pOVXBpeTlpRHdTV1l3MmVkbzdGZjNUQlJDaHVoSFpHWmJobmlaWWhRUDJEX1FpbC1mNFpxb0lsOFJ0SlEtekdkY3lfSnRVOXFLRmdnenJPU3FuTGpWR29BaVloMXQ3S1lseDMxSHRhWnJ3Nk1SMDdqaTlFR1NhQ1JMMEtDMU9Vem",
+      "publishedAt": "2026-12-02T13:18:54.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal toujours présent pour son ex Joyce Jonathan : à Paris, dans une salle inaugurée en 1872, il lui apporte son soutien lors d’une soirée pleine de symbolique - Gala",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOdE9BbE80UUZVTTdmYjlzRUJNTi1QZzI3NktvOXVwOUZ4WF9HNWVMT2RaNUFZSV9Nd0QzQWZrWlNWNjhoVW8xdUxlU2kzT1kxRTVtQ2dKQlJEZndWanFfSjVFTk4welM5ZlEyazhLdndQczNqUWI5MUZqZmdhQjFWTWZCc1Q2bXMtMzBJMjdULWRpWFU5SkdodlZvcnlkZXA3NkNiTDlPTXdXWkgxUi1iU214Ynl4NENtd2hyVm9JQ1NjdHFFRzNsV0ctSjN0ZklpUklrVWM1WWtDUTJ2UDFVbG5tYjBTc0FVT2hONFJVOUZqSkU4bFBiSDFmdlNzb3R6aVNGN0tqdGtPUEFzcWgxOHBWUV8xeU1uamdlUHV1RDl6dEFoT2RHdm9ldw?oc=5",
+      "source": "Gala",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqwJBVV95cUxOdE9BbE80UUZVTTdmYjlzRUJNTi1QZzI3NktvOXVwOUZ4WF9HNWVMT2RaNUFZSV9Nd0QzQWZrWlNWNjhoVW8xdUxlU2kzT1kxRTVtQ2dKQlJEZndWanFfSjVFTk4welM5ZlEyazhLdndQczNqUWI5MUZqZmdhQjFWTWZCc1Q2bXMtMzBJMjdULWRpWFU5SkdodlZvcnlkZXA3NkNiTDlPTXdXWkgxUi1iU214Ynl4NENtd2hyVm9JQ1NjdHFFRzNsV0",
+      "publishedAt": "2026-12-02T12:07:57.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Salaire net en hausse, dépenses sociales sous pression : ce que le programme Attal pourrait changer pour les Français - www.parlons-politique.fr",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQY3Q2bEQ3VEV5QjY5QS1iVXRkQTZueTNXTU5BQVdWcnI0VEE1MGdlU1RFTWhMSEIzaGc0aVFZZU1NQ3dVaUh4RHF1U2doZzVLY0xJLXhjTmdJOG5FSG9pMEFIak82TEpoWm9qUzBtNHdVbEd0Z1lvNjZjZ0RoUkVweXVxQlZJcGkzR3lydDZ1WXhtaURrMGhOZlQ5blNPQ2xSSzlPd3Y1NXV3N01Mb1VIQ1hDNFJEU2hYRVpaVjV6bnlGQTA4TDJMRURQVEZVdVRZcXQ4MFBJTG5ydlFiZlhSd2Q1R1lnWUZVZ3hUdTNRemhIaWVJeEFF?oc=5",
+      "source": "www.parlons-politique.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxQY3Q2bEQ3VEV5QjY5QS1iVXRkQTZueTNXTU5BQVdWcnI0VEE1MGdlU1RFTWhMSEIzaGc0aVFZZU1NQ3dVaUh4RHF1U2doZzVLY0xJLXhjTmdJOG5FSG9pMEFIak82TEpoWm9qUzBtNHdVbEd0Z1lvNjZjZ0RoUkVweXVxQlZJcGkzR3lydDZ1WXhtaURrMGhOZlQ5blNPQ2xSSzlPd3Y1NXV3N01Mb1VIQ1hDNFJEU2hYRVpaVjV6bnlGQTA4TDJMRU",
+      "publishedAt": "2026-12-02T15:52:57.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle : les dilemmes de Gabriel Attal - Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFlHMU5MdkhWUHhHN3FjNXVLYzcwZnB4ejdEd3F1YlNEaXV0Rnc4R3ByT3FyS2xIZWptVUk4UkFSMkpEUkZoSWNzWm51UU5pdE14UG16WjdmN2xyVjdRdndPTlFEUDQ0d0ZtQk5JY0J4RTdqM2VsMlpBY0p3aWcyWUk0SDZkNVZVZWJ5NG4xbThoM3hTSTFoQjFR?oc=5",
+      "source": "Orange Actualités",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFlHMU5MdkhWUHhHN3FjNXVLYzcwZnB4ejdEd3F1YlNEaXV0Rnc4R3ByT3FyS2xIZWptVUk4UkFSMkpEUkZoSWNzWm51UU5pdE14UG16WjdmN2xyVjdRdndPTlFEUDQ0d0ZtQk5JY0J4RTdqM2VsMlpBY0p3aWcyWUk0SDZkNVZVZWJ5NG4xbThoM3hTSTFoQjFR?oc=5\" target=\"_blank\">Présidentielle : les dilemmes de Gabrie",
+      "publishedAt": "2026-12-02T00:59:19.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Un \"bulldozer face aux normes\" pour Retailleau, 20 milliards d'euros d'impôts en moins chez Attal et Le Pen veut plus d'apprentissage: les propositions des candidats à la présidentielle pour relancer l'industrie - BFM",
+      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxQU2duUFhURUI2Z1dVaHVkNkRTelF1RThXMUo1R1A4NzFiVVJzR3ItS24zb0lZWTM4Y055T0lWOXoyd1pRdURSeGQzVDNzQkxvc1ZmeTBDbXByVnc5bWFpNE9RdkpIdEhqdGh0X0o4djNTdlVwcHpoR0sxeEMySGNKdTNvaEJnSjFZc1ZIY1RhMmlLRTM4SGN1RWZpYkxUSVdOemI5eU9VRW94eDhSTjRGX05KelpWYmJ5Q2tGQ1lZQ0czTFo5bjlGbUZHSE03azkxNXVGLWV4US1pUWVleFJvR01fbjZrNlQ4RmpsXzQ5dmw0aWRZclpIMEFqSWRmS3VySVEtNExBdkZMSDk3dElleGJiWjZpX0daaWd4aEp0TUpHcWFzX0k2Y0FwbTJzanFVUl9Id3NwX1NVNTN3TGFTR2xHNkl3S3ZaeDNWS0ZFaTdtNTFET1dhSW1ZVzV1Y3RQMjVfSC0xVG52YzBuMHZFNTVXcW1WNDUya2ZIUkpNRTNQRWhvSGt1V0FOREtTSG5fR29xcw?oc=5",
+      "source": "BFM",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilANBVV95cUxQU2duUFhURUI2Z1dVaHVkNkRTelF1RThXMUo1R1A4NzFiVVJzR3ItS24zb0lZWTM4Y055T0lWOXoyd1pRdURSeGQzVDNzQkxvc1ZmeTBDbXByVnc5bWFpNE9RdkpIdEhqdGh0X0o4djNTdlVwcHpoR0sxeEMySGNKdTNvaEJnSjFZc1ZIY1RhMmlLRTM4SGN1RWZpYkxUSVdOemI5eU9VRW94eDhSTjRGX05KelpWYmJ5Q2tGQ1lZQ0czTFo5bjlGbU",
+      "publishedAt": "2026-12-02T12:50:02.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "« Si tous partagent le constat qu'il faut rendre sa place à l'industrie, c'est ensuite que ça diverge » : les pistes des candidats à la présidentielle pour relancer la production - Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOQVh5VlEzN1ZMQ1hsbHd1QzJONUE5YVhkeWhQRi1YU1J1S1lkWWctYk1IQjdkU24wdExBTkdVQ3VwREs1eXdtaGh6R0M5UW1UTEpWOHVrRjJOSFFfWjVaX2JLN0lpS2IxU25qa1RSQmNGU1pQel93QzFRcGFtUTBhajdGc3ZZNktPTUpZV2NDcFYtWkNCcm9QSHRJY0RGT2dVb0lwSE5xeS1pM1VYQXlSWmhJdXlzU3hFcmZxeHZHbEpuZEZWN2pkNWF0dTljaHoya3NtUVRBOFA2SFpQWV9WYkdUa0I1SDdNQjI5V2tOeXpidUVsaHUwVnhLMllnZmNhZWRDa3ZQZDBSdTBJTmx6VW1wSktQeEZGcUpNUUFKenZtTGpOTWdOLTQ0VW5NdGptSkpGeE9jcWhXVEhZcFczeVNkZzEwZkRH?oc=5",
+      "source": "Les Echos",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiyAJBVV95cUxOQVh5VlEzN1ZMQ1hsbHd1QzJONUE5YVhkeWhQRi1YU1J1S1lkWWctYk1IQjdkU24wdExBTkdVQ3VwREs1eXdtaGh6R0M5UW1UTEpWOHVrRjJOSFFfWjVaX2JLN0lpS2IxU25qa1RSQmNGU1pQel93QzFRcGFtUTBhajdGc3ZZNktPTUpZV2NDcFYtWkNCcm9QSHRJY0RGT2dVb0lwSE5xeS1pM1VYQXlSWmhJdXlzU3hFcmZxeHZHbEpuZEZWN2pkNW",
+      "publishedAt": "2026-12-02T18:03:18.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal donne jusqu’à Noël pour s’accorder sur le départage à droite et au centre - Politique Matin",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMkJ1TFdLQ0V1Vk9RTUhlc0hOQTF4OExEX3l4ZkwtNnVXTGt2bE9OSmpCdEVlQVhvOW1WVUNFeldQNXVuVU5OV0R4UGk3MXFEMkZNdFMwellHYUFNX1hETnBlU05aZlN1UzQ2Um94dnVScl9lMFFjRlk3TzdNUURGcXlRbUxYaVp2WlBwUjZ0UDVWQjlPcXIxY3FwaGd1TWhhWTVrZzlNZ2E1dVd6Mnc?oc=5",
+      "source": "Politique Matin",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOMkJ1TFdLQ0V1Vk9RTUhlc0hOQTF4OExEX3l4ZkwtNnVXTGt2bE9OSmpCdEVlQVhvOW1WVUNFeldQNXVuVU5OV0R4UGk3MXFEMkZNdFMwellHYUFNX1hETnBlU05aZlN1UzQ2Um94dnVScl9lMFFjRlk3TzdNUURGcXlRbUxYaVp2WlBwUjZ0UDVWQjlPcXIxY3FwaGd1TWhhWTVrZzlNZ2E1dVd6Mnc?oc=5\" target=\"_blank\">Gabriel Atta",
+      "publishedAt": "2026-12-02T15:28:43.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Fiscalité: \"Je ne veux pas de hausse d'impôts\" réaffirme Gabriel Attal lors de son grand oral sur le tourisme - BFM",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSGxiTWJTc0t1dXg4S3hOTGIyenNJSXhiZ3RXUktsSzl5RS1YSHQzanNXX1pxeVlRcHlBMHNTNXJ2dnNKOG9VRG5uLWRIV1VJUXgwU1FGS2FlclpTcFREWVktczhxTHJwWGp2SzZDMHJHR1pfeWNsVng3cUh6a00yTzVHVXQ2clM2empZajl6LUZpWUR0RmtBS0FpaGRvZzBGYzhLWFVYVEMyZzlvbzRpenYtdEFCdGV5YUlGWTlQVlpqTWtDOUM3TEltRGJ2Qi02SFBKc01raTVINUZRa3pzc25NNlBEbk9Xc1pSMlhXN0o2Uy1qTkZsTktzdXBNX1gxMWxFMC1aajR5TDlsa2t6SFU5bmlNanFDOHc?oc=5",
+      "source": "BFM",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimgJBVV95cUxNSGxiTWJTc0t1dXg4S3hOTGIyenNJSXhiZ3RXUktsSzl5RS1YSHQzanNXX1pxeVlRcHlBMHNTNXJ2dnNKOG9VRG5uLWRIV1VJUXgwU1FGS2FlclpTcFREWVktczhxTHJwWGp2SzZDMHJHR1pfeWNsVng3cUh6a00yTzVHVXQ2clM2empZajl6LUZpWUR0RmtBS0FpaGRvZzBGYzhLWFVYVEMyZzlvbzRpenYtdEFCdGV5YUlGWTlQVlpqTWtDOUM3TE",
+      "publishedAt": "2026-12-01T15:27:16.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal vient de dévoiler son premier clip de campagne avec son programme sous forme de dessin animé et c’est vraiment pas terrible… - Regardez - Jean-Marc Morandini",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQR3YxRHNXa3dIVkZ2b1A0UlBoeXNRSnlEcWNUMjdVeGw1dkR1c2FGM0xiOTM5d0NKbFFLMkh2NUVDN3lSS0QzamxmR2FNNVFvRjBWbVZyNzREVU4xZ2k3T3hDVGthUGw2Z0V6OF90TjJWTm90bnlreFNneEJxWmlsOFB4ZWtqRU5FMTNqRUJYemJrS1FQOHNPMDlrUUUtRS16VWlfTm5PS1Vubkw3YWxYa3NLWkZYTzhiSXZnYk5yUVcxc3ZhZmNacFZkVWxFajlZNGc2SGxOdFdGemotcGNmOUlUV2w5VlRuS0ZMVU5XOUpwcWhQaE80LXpWYlpTd21sZ19sMU5XY2NTZDk1SGZkaEVfRzJQc3RueWw0UG02bmUtQ3FFN0dv?oc=5",
+      "source": "Jean-Marc Morandini",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwJBVV95cUxQR3YxRHNXa3dIVkZ2b1A0UlBoeXNRSnlEcWNUMjdVeGw1dkR1c2FGM0xiOTM5d0NKbFFLMkh2NUVDN3lSS0QzamxmR2FNNVFvRjBWbVZyNzREVU4xZ2k3T3hDVGthUGw2Z0V6OF90TjJWTm90bnlreFNneEJxWmlsOFB4ZWtqRU5FMTNqRUJYemJrS1FQOHNPMDlrUUUtRS16VWlfTm5PS1Vubkw3YWxYa3NLWkZYTzhiSXZnYk5yUVcxc3ZhZmNacF",
+      "publishedAt": "2026-12-02T11:09:57.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal face au risque d’un retrait déjà dans toutes les têtes - Le Singulier",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTHVCNURoakNfZGxFT0xHNmN6b0lmR0E2VldINFFkWURYRDhGSDV4dk9Vc2RFaXAxWFRVUUFHOWF4U0NVekVuSmctakxKNnM3ek5nR2NSWU5fYWlWQVFCd2d6dzhRc3FGeTJOQWtPNWlrS09lM2FUTWw0VFVWSGMtdHVaSEdNTEo0c0xTYTFDd2tLQmpoSExEWVAtRQ?oc=5",
+      "source": "Le Singulier",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPTHVCNURoakNfZGxFT0xHNmN6b0lmR0E2VldINFFkWURYRDhGSDV4dk9Vc2RFaXAxWFRVUUFHOWF4U0NVekVuSmctakxKNnM3ek5nR2NSWU5fYWlWQVFCd2d6dzhRc3FGeTJOQWtPNWlrS09lM2FUTWw0VFVWSGMtdHVaSEdNTEo0c0xTYTFDd2tLQmpoSExEWVAtRQ?oc=5\" target=\"_blank\">Gabriel Attal face au risque d’un ret",
+      "publishedAt": "2026-12-02T04:33:09.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : «Gabriel Attal est l'homme politique le moins sérieux du territoire», lâche un auditeur - Europe 1",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYzE3bXIzU0RRWXVHZGNmQU5MVVFrcW93VW9Jd3hHdnlwYTI3WkhyTmxqYkk3bkRzWFViQmpVRHNvM2pVQkZmVlVzT3V1OGVZUDh2M09mREVwMlFEdkk0bDJCaERpTVRYTm11YU5xd1JJZkExTnBWODNabnpqYmdKVTA3bDZETFpxaHA3WlpndGJUM2F4c2R5Q3duUUg0MkdQajFNZUVwRnNKYndiXzZvYnVFc19abmh2SVY0SkdnOWJaWlNCUVoyUFQ0VlduaTJwUy1TT0RmZ05MNWFV?oc=5",
+      "source": "Europe 1",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYzE3bXIzU0RRWXVHZGNmQU5MVVFrcW93VW9Jd3hHdnlwYTI3WkhyTmxqYkk3bkRzWFViQmpVRHNvM2pVQkZmVlVzT3V1OGVZUDh2M09mREVwMlFEdkk0bDJCaERpTVRYTm11YU5xd1JJZkExTnBWODNabnpqYmdKVTA3bDZETFpxaHA3WlpndGJUM2F4c2R5Q3duUUg0MkdQajFNZUVwRnNKYndiXzZvYnVFc19abmh2SVY0SkdnOWJaWlNCUVoyUF",
+      "publishedAt": "2026-12-01T14:20:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027. Julien Cornillet, maire de Montélimar et porte-parole de Gabriel Attal : « Je soutiendrai celui qui sortira de la primaire à droite » - Le Dauphiné Libéré",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOZWFqWngwTjBHMmlqSHo2MmZzN3NiWHJYSnhpSHMzazN5QVM5b0xfVkNEQ05YRmFiczNVU2NIY3BCWmpBSUFBRUNNTGRPZ2ExNFc3ZzJXOXRoTE0zR0FncGR2VmxqcG1oU1N0aHpGOTEyd2k4bVVGbkpTTThRSG9kdF9tUXkzLVBOZjE4OTRrMFk5OVowa0tTOEhlc1VOVFA4ZzQ1WVc3MzMxckJQWm1fWXZSTUE4UGE1TW5fYXdocjhqV01CWG5xMEFJY0taR2hSczFkanN4VkY5QTRPV0JNdnA5eHJMSUdLVnlWT0NZUFVNQWFrUmQ1c3ZpZmJZN0F1VjdxQkJtajMyUDZU?oc=5",
+      "source": "Le Dauphiné Libéré",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxOZWFqWngwTjBHMmlqSHo2MmZzN3NiWHJYSnhpSHMzazN5QVM5b0xfVkNEQ05YRmFiczNVU2NIY3BCWmpBSUFBRUNNTGRPZ2ExNFc3ZzJXOXRoTE0zR0FncGR2VmxqcG1oU1N0aHpGOTEyd2k4bVVGbkpTTThRSG9kdF9tUXkzLVBOZjE4OTRrMFk5OVowa0tTOEhlc1VOVFA4ZzQ1WVc3MzMxckJQWm1fWXZSTUE4UGE1TW5fYXdocjhqV01CWG5xME",
+      "publishedAt": "2026-12-02T11:46:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Primaire : quelles suites après le statu quo entre Edouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard ? - Europe 1",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMUJESDlCOWc0Z003c2FBWkY4MTY4QTI3UnR2ZE8wS1BnWnp3cl8zWHI3XzlHN1RMdXlCNU15eU5mRURjZFJNajFEbEhtOVdQeHRMenJjTUY0SjctVlhKVFl6ZjM5c2RaX3NQcWY5T3ZkSWxOV1g2b2N1TE1ybVpjXzRMSTZZeUcwODR3WW5sWDdvQWJVaS1wTTFjeGhDZzRDODhjSDRvX2xPLWZ6dUVHMVFBOUpsNDlxM0M2V2dwRjB0WC11ZUp4MEVtM3RBYS1KbUtnN1dYcTFOYjBON3FKUTRMbGtaTDVWN0E?oc=5",
+      "source": "Europe 1",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMUJESDlCOWc0Z003c2FBWkY4MTY4QTI3UnR2ZE8wS1BnWnp3cl8zWHI3XzlHN1RMdXlCNU15eU5mRURjZFJNajFEbEhtOVdQeHRMenJjTUY0SjctVlhKVFl6ZjM5c2RaX3NQcWY5T3ZkSWxOV1g2b2N1TE1ybVpjXzRMSTZZeUcwODR3WW5sWDdvQWJVaS1wTTFjeGhDZzRDODhjSDRvX2xPLWZ6dUVHMVFBOUpsNDlxM0M2V2dwRjB0WC11ZUp4ME",
+      "publishedAt": "2026-12-01T18:41:50.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : les « divergences » demeurent entre Gabriel Attal, Edouard Philippe, Bruno Retailleau et David Lisnard après une réunion au Sénat, constate Gérard Larcher - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPTWJWcW1ZZWRBSlRqVnFueURjUHBYbXZiSlFVVzMxdV83aFE2Q1pLeEo0Yk1DMkZZRzZnZFBDSkFad0xhMkhUM1RyaXEycHNadElNSjA0ZHVLUTA2RzVpZHlYRGlMWWpXeXUtcG15dkFheUh1N3FVdThyTm95S050cVppaHUzLTJkeVlySXB4X1JGdkpZMnFEakZKcXM1bXpoeXd2MGJDNHhqby1rcWtxS2UtLWJoeXVaaVFkOGlpa01ERHVaYUh3cjFWQW42RXNadEM3a3IzS2lmMlQ2dUN5MnBxUlhoXzB6XzVqU1R2V2FPcDQ4M1RXR0VyMS1PdTZ1SFhmUDJpaGNpektDcmEtS0I0YmJXWE54RndBaTd2cUVITDh1b3dRVjNMRjhVbV9Pd2JGSkpadw?oc=5",
+      "source": "Le Monde.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwJBVV95cUxPTWJWcW1ZZWRBSlRqVnFueURjUHBYbXZiSlFVVzMxdV83aFE2Q1pLeEo0Yk1DMkZZRzZnZFBDSkFad0xhMkhUM1RyaXEycHNadElNSjA0ZHVLUTA2RzVpZHlYRGlMWWpXeXUtcG15dkFheUh1N3FVdThyTm95S050cVppaHUzLTJkeVlySXB4X1JGdkpZMnFEakZKcXM1bXpoeXd2MGJDNHhqby1rcWtxS2UtLWJoeXVaaVFkOGlpa01ERHVaYUh3cj",
+      "publishedAt": "2026-12-01T02:31:56.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
@@ -184,14 +589,104 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "isNew": false
+    },
+    {
+      "title": "Primaire de la droite et du centre: \"On a jusqu'à Noël pour décider d'un mode de départage\", estime Gabriel Attal - Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQWVkMnhrcDAxVFdsTV9yUWJwRENKdXJQV2pORmxzUDVKX0FZOVlFOE9IbDZZc3dyVEFwVzgyOExFcmYtbERpRld2OE95OWpiTHRwTW1RTS1MUTlFbm9RMi1HaUxOWlZRY0V5ajJjWUplUXRuXzQ4Y3VETk5KM2tfTk9NQWREY2Q2QXJ6RG55MXAyaDdiVGhoUVFNcmg4YmZxY0lKNXA1bkNzZ1ZRS3VXUHBRQk91MEVaS2J4Znp3dVkwVFZJSXhuNFJHX09SR1FPck5WbHlKLVRnQm1SeVpkR2UtVmxwSFRaUnpPVkZDSmhrUVFVSWJGRHNB?oc=5",
+      "source": "Orange Actualités",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQWVkMnhrcDAxVFdsTV9yUWJwRENKdXJQV2pORmxzUDVKX0FZOVlFOE9IbDZZc3dyVEFwVzgyOExFcmYtbERpRld2OE95OWpiTHRwTW1RTS1MUTlFbm9RMi1HaUxOWlZRY0V5ajJjWUplUXRuXzQ4Y3VETk5KM2tfTk9NQWREY2Q2QXJ6RG55MXAyaDdiVGhoUVFNcmg4YmZxY0lKNXA1bkNzZ1ZRS3VXUHBRQk91MEVaS2J4Znp3dVkwVFZJSXhuNF",
+      "publishedAt": "2026-12-02T13:41:15.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Présidentielle 2027: de quoi vont parler Attal, Philippe, Retailleau et Lisnard autour de Larcher ce lundi soir? - LCP-Assemblée nationale",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORjhXZ2FMRjM3YmJzRGdQdDlWcmlGbHdEOWRMa1hRSTY4SC02LVpnbFE2OExGS2F4Sk52dEdHbnVTNUhYd2ZvZTZHV3lsMGpaRFFSN3Z3Q0pZQTFiQ19ob00weHk4LVdzRXVNSHE4al85Ym9vaHMtR3NmUjVaZ1FVRkRFeloyTlVUQTBEamktdDFkUWhHV2MwSEZJZlFINDFKOVlrSXBqRXBOVmlyalREZnJR?oc=5",
+      "title": "Les jeunes en marche de La Réunion collent leurs affiches pour Gabriel Attal et les États-Unis d'Europe - Imaz Press",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY1lzNmdHU0NpaWt3cTl1YjRMV25nUGpfakRQVE5QT3hsNXE4ZVR5WWZtNDc4eDRhT3loekZZa2xoeFBQZ0pNRld1UkVrYUFrUGVSVUtPVndlcHRMb0J4QXU2czFyaU53S3FrMWhFMFJjVjZ4Zzh0NWpZRkx3VzBSMUYyd0k1YWxNUDZTcklSRi1kQ3NpLURCcnhfNENpV0VWRTlUMGlQOHY4MG56VFZfU29TMGNacUhveHpvdE0zczVNajNuVzJhdnktdTVwaVJ5Y3FsUm4wZEh1RTJ2LVpF?oc=5",
+      "source": "Imaz Press",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY1lzNmdHU0NpaWt3cTl1YjRMV25nUGpfakRQVE5QT3hsNXE4ZVR5WWZtNDc4eDRhT3loekZZa2xoeFBQZ0pNRld1UkVrYUFrUGVSVUtPVndlcHRMb0J4QXU2czFyaU53S3FrMWhFMFJjVjZ4Zzh0NWpZRkx3VzBSMUYyd0k1YWxNUDZTcklSRi1kQ3NpLURCcnhfNENpV0VWRTlUMGlQOHY4MG56VFZfU29TMGNacUhveHpvdE0zczVNajNuVzJhdn",
+      "publishedAt": "2026-12-02T10:14:16.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "BAROMÈTRE DU REJET : Lisnard séduit, Attal repousse - www.politico.eu",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkprQ0daeG1PdlZhNnNwMi1hTlRxckotMnlPdXJKamJXWDBqWkRYMUZScmJrMUZrR2o4T09kZ3dIdlF1UWZGRmlIQjNPLTRPUE05Q1lpT3FVU2dQbmNUSkFQZGVGTnZxdUU1VXFfT3lTX3ZVejUzaDFDTHdzd1dXbmRzaWNUbkY0SUZmckFtaXNoUVNXY2FnQkdvWEhCejBuVE1rTWNKSlNXZnZqT0NTUWJhNUhRNFBsdG5JcnZ6eE9GU2JUMERKVVRtd0hyUHlQMTgtZ0lQSjBoZ3g2T3c?oc=5",
+      "source": "www.politico.eu",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkprQ0daeG1PdlZhNnNwMi1hTlRxckotMnlPdXJKamJXWDBqWkRYMUZScmJrMUZrR2o4T09kZ3dIdlF1UWZGRmlIQjNPLTRPUE05Q1lpT3FVU2dQbmNUSkFQZGVGTnZxdUU1VXFfT3lTX3ZVejUzaDFDTHdzd1dXbmRzaWNUbkY0SUZmckFtaXNoUVNXY2FnQkdvWEhCejBuVE1rTWNKSlNXZnZqT0NTUWJhNUhRNFBsdG5JcnZ6eE9GU2JUMERKVV",
+      "publishedAt": "2026-12-02T17:22:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Absence de Jean-Luc Mélenchon, présentatrice de CNN : quel est ce débat des candidats à la présidentielle 2027 diffusé sur BFMTV ce vendredi - Programme TV Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQV2x6dmdjUWpYWEttcWdIYnRSUUozeno4dksycVlYVmNncHRPMEJDSFdnUFEwczQtYURLSVNuQ1VGckVoTVBxdFNKQ1dVc0l0dW1pZjBXOW5EUmJ6d29Ia2FYMUFTMmhxRzNWZDVpbWdYcFdpZ2l6ZkZoNl9Kd2d1TVdiY1hIY2J6SEdaeTh5c1ZqNWgwemw5LVBlbVV3VWk1aHp5c1JSbDZxU2I5ZFllRmRNTDF3LUxxeUxRMGtqVi13alFVdi1zVFp0aDFfWktrZDA5c2dYd3pqaGw4ZGJGaUVqaW8ya0theFhsdDNfTVZQV25TekRKdFp4amVCR1hGb0x2WThYT1RNallIUU4zVG1LaGh3WFdPYzl0Y2NiSEs2ZTJWa0VZZkdiZFRlY1pHaVpORS1NRzkwLUFjZEVpQTBadWlvYzJqUW9RT0xhZmpkSWYtaW1NU3UyWTl5OVE?oc=5",
+      "source": "Programme TV Ouest-France",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3wJBVV95cUxQV2x6dmdjUWpYWEttcWdIYnRSUUozeno4dksycVlYVmNncHRPMEJDSFdnUFEwczQtYURLSVNuQ1VGckVoTVBxdFNKQ1dVc0l0dW1pZjBXOW5EUmJ6d29Ia2FYMUFTMmhxRzNWZDVpbWdYcFdpZ2l6ZkZoNl9Kd2d1TVdiY1hIY2J6SEdaeTh5c1ZqNWgwemw5LVBlbVV3VWk1aHp5c1JSbDZxU2I5ZFllRmRNTDF3LUxxeUxRMGtqVi13alFVdi1zVF",
+      "publishedAt": "2026-12-02T13:00:05.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Primaire de la droite et du centre : Bruno Retailleau appelle à avoir «un seul candidat, le meilleur possible, avec la plus belle dynamique» - Europe 1",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaGpaM0dwZW1VOWp4ZndmaHcyd2JVSnNWWU9fZFJkUFpxa041dmhOYXVUcENLMHNZUVBucGN6cWhfejlVNTYzdkIzaHh6dTJCUnJMa3JUT2Zya3o4eHBVd285OE51ZVUtZWhEV0NJZnhOdlRlMk5SbVZKYjBhSFlTLS0yV2VOWlY3emhDVGdROTRpNmt4T3B3eDg0WTdEQlBzYjk4Ym14NEJUR190RnVtM1ZqX0RxVU5Mbzd2Ukw0OFIwQ25GMm1WUkZZLXNpRWFOc1BlTmNhU2ZRUjBEdHBVMHFoV0c4eXU1dTRqSy1WcXJvQTl6X2ZORk1ZZVpENzVJTzVPOTNR?oc=5",
+      "source": "Europe 1",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihgJBVV95cUxQaGpaM0dwZW1VOWp4ZndmaHcyd2JVSnNWWU9fZFJkUFpxa041dmhOYXVUcENLMHNZUVBucGN6cWhfejlVNTYzdkIzaHh6dTJCUnJMa3JUT2Zya3o4eHBVd285OE51ZVUtZWhEV0NJZnhOdlRlMk5SbVZKYjBhSFlTLS0yV2VOWlY3emhDVGdROTRpNmt4T3B3eDg0WTdEQlBzYjk4Ym14NEJUR190RnVtM1ZqX0RxVU5Mbzd2Ukw0OFIwQ25GMm1WUk",
+      "publishedAt": "2026-12-02T07:48:51.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : Édouard Philippe mise-t-il sur l'hypothèse d'une non-participation du RN ? - Europe 1",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUWhfTV9XMmVXZEREOVFPSzczeEt5VERHSm9qTzd4U1picm9LaWNadkxlcjRfdVRoQVgzYlVWRmtsNjRiLTJPTlBIVmJhR0wybUJlTmhXLXFpU3F1Yk1XV0pRSHdaN3IzSTVDRVI2dnZqNUlmZ3Z1ekVPU1Y1S0ZCdk4xWTVnbVk3V0lHOXFEbTRHbk9URGZXaGpDd1FFLUZYaTFYWGtFZzhQbGJxb1FhcEhWYW1BTGpzZjdmb0d3OGZrVUR4UVZ0YVNuUQ?oc=5",
+      "source": "Europe 1",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOUWhfTV9XMmVXZEREOVFPSzczeEt5VERHSm9qTzd4U1picm9LaWNadkxlcjRfdVRoQVgzYlVWRmtsNjRiLTJPTlBIVmJhR0wybUJlTmhXLXFpU3F1Yk1XV0pRSHdaN3IzSTVDRVI2dnZqNUlmZ3Z1ekVPU1Y1S0ZCdk4xWTVnbVk3V0lHOXFEbTRHbk9URGZXaGpDd1FFLUZYaTFYWGtFZzhQbGJxb1FhcEhWYW1BTGpzZjdmb0d3OGZrVUR4UVZ0YV",
+      "publishedAt": "2026-12-02T05:12:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle: pourquoi rien n'a avancé sur le mode de sélection d'un candidat de la droite et du centre, lors du dîner autour de Gérard Larcher - LCP-Assemblée nationale",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGRlSFE2MU5JOFo5QjVLWGlKa0Q4V0NIc19xWm5GS2NfU2MyV3pfdC1zcjBybFF6cEZ5alBMMW9RYUZ5Vkp1NWxhTmEtTmwtR2ZsRVpuX1VhblVSMUtFYjUwUWVKMzU4V3pMSkg2cU93Sy1IQnZTSkV1WldwQndCb1EyQzNzRGRBT014cjlsQU1Wa0RrSlFvN0N4bHVYWlgtMTFuNlFLdHd3eDI4X2Fv?oc=5",
       "source": "LCP-Assemblée nationale",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxORjhXZ2FMRjM3YmJzRGdQdDlWcmlGbHdEOWRMa1hRSTY4SC02LVpnbFE2OExGS2F4Sk52dEdHbnVTNUhYd2ZvZTZHV3lsMGpaRFFSN3Z3Q0pZQTFiQ19ob00weHk4LVdzRXVNSHE4al85Ym9vaHMtR3NmUjVaZ1FVRkRFeloyTlVUQTBEamktdDFkUWhHV2MwSEZJZlFINDFKOVlrSXBqRXBOVmlyalREZnJR?oc=5\" target=\"_blank\">Préside",
-      "publishedAt": "2026-11-30T11:44:24.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGRlSFE2MU5JOFo5QjVLWGlKa0Q4V0NIc19xWm5GS2NfU2MyV3pfdC1zcjBybFF6cEZ5alBMMW9RYUZ5Vkp1NWxhTmEtTmwtR2ZsRVpuX1VhblVSMUtFYjUwUWVKMzU4V3pMSkg2cU93Sy1IQnZTSkV1WldwQndCb1EyQzNzRGRBT014cjlsQU1Wa0RrSlFvN0N4bHVYWlgtMTFuNlFLdHd3eDI4X2Fv?oc=5\" target=\"_blank\">Présidentie",
+      "publishedAt": "2026-12-01T11:41:14.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -199,51 +694,36 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "isNew": false
+    },
+    {
+      "title": "\"Je pense que la primaire ne se fera pas\" : pourquoi la droite et le centre restent dans l'impasse pour la présidentielle 2027 - RTL",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSldjdXZnanBrS2t2Y0duNnQxTVpFczN3UlBXc1VYeHRPRm03TzUwbHhxWnNKR2dxTGVGaDZOWGxOZnVfcGZHTWQzLXhlYzhxQVVsbmtzX01uMVM4ZXBJRnpTbUhoWXZJaXY4alBiV0dNWmN4T1FUaDl3ZVRPcHF6Q0ZQQkpnRE4tZG5WYTcyWmZrRUF4cWlLVGJmVFUzby1jb285UG5hb2pTRVlfNXBscC1iTVpEQUN1UkgzME95ejFEVEdnWHI5MlJGYVJzV3dNQmRXdERiVFlpTEFZdnBXR1lTSE9BV05qM05MMzFKeDdFYVJHbjB3emY5NA?oc=5",
+      "source": "RTL",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSldjdXZnanBrS2t2Y0duNnQxTVpFczN3UlBXc1VYeHRPRm03TzUwbHhxWnNKR2dxTGVGaDZOWGxOZnVfcGZHTWQzLXhlYzhxQVVsbmtzX01uMVM4ZXBJRnpTbUhoWXZJaXY4alBiV0dNWmN4T1FUaDl3ZVRPcHF6Q0ZQQkpnRE4tZG5WYTcyWmZrRUF4cWlLVGJmVFUzby1jb285UG5hb2pTRVlfNXBscC1iTVpEQUN1UkgzME95ejFEVEdnWHI5Ml",
+      "publishedAt": "2026-12-02T05:45:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Rififi sur la Côte d'Azur : Éric Ciotti juge \"pathétique\" la présence de David Lisnard à un dîner - Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObFd4VV9mQmJoYi11NGd4U0FjQlJmcmJZYl9WdmJPR0o0R1JIMzRlTGJNLTlQSGNXeU9CSVFVQThVSGNDalZYMUVUaXhSU2liMVRqc25ucHRsREVvbkkwbVVwR2NCVjBIOEExVExQakpqNHJTZi11d3RiVzRMeGhkd2FiSkx3RlB2eTktWHJkUEFWaXR6a1MtdG1aQ3M2T2xsNlRmbGN5LUN3YW9lU2FxUFpIemhrdGdDdFhpT09FbzFoZ19KOV9xYTBHTi1UZ3hSUW5LY1IxOXpDaXV3ZzY0WEpCRVJPTVk5aWFxRkg1SEJ0dFE?oc=5",
-      "source": "Actu.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxObFd4VV9mQmJoYi11NGd4U0FjQlJmcmJZYl9WdmJPR0o0R1JIMzRlTGJNLTlQSGNXeU9CSVFVQThVSGNDalZYMUVUaXhSU2liMVRqc25ucHRsREVvbkkwbVVwR2NCVjBIOEExVExQakpqNHJTZi11d3RiVzRMeGhkd2FiSkx3RlB2eTktWHJkUEFWaXR6a1MtdG1aQ3M2T2xsNlRmbGN5LUN3YW9lU2FxUFpIemhrdGdDdFhpT09FbzFoZ19KOV9xYT",
-      "publishedAt": "2026-12-01T08:56:37.000Z",
+      "title": "Présidentielle 2027 : chez Gérard Larcher, un dîner presque pour rien entre Gabriel Attal, David Lisnard, Edouard Philippe et Bruno Retailleau - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNdmVlTm5RUngzd1BJcHhLZGZFZjlSVVA4Z1NVaV9aX2d3Q21mMDlFWTVobjhKQVNWTUR3N0t2S1RDZGNPSTFUSV9XNlZfM2d1d2ZCYnBqR2diamxXMURTWl9RbGRLRjlmY2E3Nko5dVN4X2liNTd2cGVZOXpBSjhQRU1NeWNoR0dubVBVcnlLRWp0X19UVUo0bHdsTTVURnUxZWN4dm1TRjNhak1hS1NqSUlrRFBoaVBfM29BWjVCbllOSnVwUm05ejVtY0RaUEtMQm1XRVlnRGdyc1pURkJiallTbHZwSnJ6OHBMZHlwRmRmdk5Wb3BBN3BYNVJBb01FdlZHTnJpN2h5azFaamxqcExCS3lOYk50WUpn?oc=5",
+      "source": "Le Monde.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwJBVV95cUxNdmVlTm5RUngzd1BJcHhLZGZFZjlSVVA4Z1NVaV9aX2d3Q21mMDlFWTVobjhKQVNWTUR3N0t2S1RDZGNPSTFUSV9XNlZfM2d1d2ZCYnBqR2diamxXMURTWl9RbGRLRjlmY2E3Nko5dVN4X2liNTd2cGVZOXpBSjhQRU1NeWNoR0dubVBVcnlLRWp0X19UVUo0bHdsTTVURnUxZWN4dm1TRjNhak1hS1NqSUlrRFBoaVBfM29BWjVCbllOSnVwUm05ej",
+      "publishedAt": "2026-12-01T07:24:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Gabriel Attal présente son projet pour la France à Paris - Presse Agence",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRXZvNUVlckNFdlYyeWdCcWRGc2hjWDZINllOc0pTZEpiX2t1NHF0QmpLUkN2Qi1UZGdKSFR5d3lfQndMYTgyWENPRzlVWENxMm1FTVduMjhrSFllVkdDeXBYX1VJcUxoNl9JODJkVzZmal9LeE5maHk0V3VUbGMyZDMyVDk1VUlGUkdlQllreThUR0JsX0Z3RWlxVEN1ZE1oSnduNWN6c2w?oc=5",
-      "source": "Presse Agence",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRXZvNUVlckNFdlYyeWdCcWRGc2hjWDZINllOc0pTZEpiX2t1NHF0QmpLUkN2Qi1UZGdKSFR5d3lfQndMYTgyWENPRzlVWENxMm1FTVduMjhrSFllVkdDeXBYX1VJcUxoNl9JODJkVzZmal9LeE5maHk0V3VUbGMyZDMyVDk1VUlGUkdlQllreThUR0JsX0Z3RWlxVEN1ZE1oSnduNWN6c2w?oc=5\" target=\"_blank\">Gabriel Attal présen",
-      "publishedAt": "2026-11-30T18:00:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027 : \"Une ambiance d’échanges francs\"… que retenir du dîner organisé par Gérard Larcher avec Attal, Philippe, Lisnard et Retailleau - Midi Libre",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZkkzWTBWS3F0cWZ5YVVTU0tiWXJrdlFTRWhfUWFqcDdmcGcxZmFaVlpfT2Nyd1RzaFhOaUIxNUJvSFFkQ1IwTkMtZURmUGJhRU1MTlhZLTFEODF1Z0xMYzhvazdRTU1DRzFXdDY3NDRXMkpjRGNVWkNENEZaYTRIQ2Rfd29ZRzItV2Nhb2FXRnRHY3pLOGQ5ZWtVQkg2N1llTTVJYmxpbk92ZUtSU0trbEZWRVNOdnR1WjlQdmFaVFJDdklhVm02eWVIZ2tFUVZaSXZvbVphM1Y3SWp5UDdtSXlWNVh0X2tJRkpqM2pKZ3BfZDBQVjVYcVd4eDE5VDM1ZmFKMTZ2Mm9QY2pINU4xbnlkTS1ZS2hl?oc=5",
-      "source": "Midi Libre",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxQZkkzWTBWS3F0cWZ5YVVTU0tiWXJrdlFTRWhfUWFqcDdmcGcxZmFaVlpfT2Nyd1RzaFhOaUIxNUJvSFFkQ1IwTkMtZURmUGJhRU1MTlhZLTFEODF1Z0xMYzhvazdRTU1DRzFXdDY3NDRXMkpjRGNVWkNENEZaYTRIQ2Rfd29ZRzItV2Nhb2FXRnRHY3pLOGQ5ZWtVQkg2N1llTTVJYmxpbk92ZUtSU0trbEZWRVNOdnR1WjlQdmFaVFJDdklhVm02eW",
-      "publishedAt": "2026-12-01T06:51:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
@@ -259,164 +739,59 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "Éric Ciotti juge \"un peu pathétique\" le dîner autour de Gérard Larcher entre les candidats de la droite et du centre - BFM",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQV3lkeU9hV2FaZ3V5ak8zamx6U0Q3YThfQ0tYTTZkM2F6NWROYTVLRTk3bXQ5UmNaNnl5d1ROd2JCcXUyckpVSVRJQkFSZXRxV3dkN0RnLW9adWktQUpOUm1KVE5RUjI0ai1KRGlxa3BVU2hDWXRYRW9RY05zaGZ2S2htUVFHc0NKUUZMY3d2LVpFaEF0TVI1eEtrSU1BRV9lR1M2WW9FUWl2b0xNbTZSc1lqTllnRDNYUmJjX01CVkFNY1ZIQWlsRGt3X0pMakxZODNUUXRjVXUtbTd2Y3JJa3RhUFlXR0N2OV9Wb0J1UUVQNWlId3YtVTlmZUo5TkR0TTFoOTllSHRsanc3QlVVZUxHbXhQanJKemV4aA?oc=5",
+      "title": "IA et numérique: \"Si on veut rivaliser avec les États-Unis et la Chine, il va falloir qu'on fasse disparaître les frontières économiques entre les pays membre de l'UE\", déclare Gabriel Attal - BFM",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQOXFpejZnNkpHMmxIODktUzJiR093U1NZZXdBUUtPeFdtcU1pOVZhLWdMdl9jYjFBcFd4WmNhRjd6dTJ1Rkl6ZlZzaWdNbm5hVnItZzJSX0pUdW50SDNQRE5IajItc1E5Wm1zcGJVbjFMU2tkZGVsc3duUVRlRElZenBSWVBxOC0zUHBpcFIwNGJBUU5lSFozUVFEMUY2WW5jSW9ndTFQdU1nNWduM1NSYkNXdFFmRE5ZWVdjRU9QUHB3UkdIQkw0QlZ6LVRyX01XYzV5VEZMcnpXNUcwR1hORTJXMDNZb3p0MDdLanNQX0pvYXZ1NWFPSTI0eTl4czZoejVRRmttbXpfX3ZHcEFubjlST2VBRXlrLTVYVDBPS1ZOazczU09jWFZ6RXBFSGhfc3E5TUI3U1dBV1dvWm5JUXVwZ1ZuWEZpRG9peG9sM1FCMXo1Z1dIbHZ2T3BZQ1hIYUlIS3JqajM1SnBUSkxQbm42TXk1X29TOXJLNHFWOHBhUGM?oc=5",
       "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinAJBVV95cUxQV3lkeU9hV2FaZ3V5ak8zamx6U0Q3YThfQ0tYTTZkM2F6NWROYTVLRTk3bXQ5UmNaNnl5d1ROd2JCcXUyckpVSVRJQkFSZXRxV3dkN0RnLW9adWktQUpOUm1KVE5RUjI0ai1KRGlxa3BVU2hDWXRYRW9RY05zaGZ2S2htUVFHc0NKUUZMY3d2LVpFaEF0TVI1eEtrSU1BRV9lR1M2WW9FUWl2b0xNbTZSc1lqTllnRDNYUmJjX01CVkFNY1ZIQWlsRG",
-      "publishedAt": "2026-12-01T09:06:03.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwNBVV95cUxQOXFpejZnNkpHMmxIODktUzJiR093U1NZZXdBUUtPeFdtcU1pOVZhLWdMdl9jYjFBcFd4WmNhRjd6dTJ1Rkl6ZlZzaWdNbm5hVnItZzJSX0pUdW50SDNQRE5IajItc1E5Wm1zcGJVbjFMU2tkZGVsc3duUVRlRElZenBSWVBxOC0zUHBpcFIwNGJBUU5lSFozUVFEMUY2WW5jSW9ndTFQdU1nNWduM1NSYkNXdFFmRE5ZWVdjRU9QUHB3UkdIQkw0Ql",
+      "publishedAt": "2026-12-01T15:41:48.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Échec de la réunion organisée hier soir par Gérard Larcher avec Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard – Aucun accord sur une primaire ni même sur l'organisation de débats télévisés - Jean-Marc Morandini",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPWElrbjFFVmJaUmtMSTZFWVVUcGk5MDlYRUhZMmNYX2VUU2ZMYnJxcjRIbVNuX2c0SXBoNGNGa0NDUlpvaDhOX2tSRkFVZ2FjTGoxMGN2dWV5ZGNnamRWQ2JtYkhFZkhZQ1NVanRTaC15TjVVSGVyMVFDcXZ2WE9yR3hLZ2RRcUdZakxUUksxTWo4SDJnMkdkRkRRWTRlU2dhd2ZFNGxMSGtYQmR5dVFJRlJuU1prWFZDcjVmaVBHbkxrZ3NHcUdVTXJhYklsYzBSUFR3dXRzWV9iNG9VOWJiME1PQUZ1d2RaeHZPaW5vaVNrZjJ6OUhIbHhYYldDNnZZWkNLNjVqWVRLWjBzOXFhSkFtSnc5Zlh0MW85RlVoU2M2YTR5TTB2TzNhVUxESmFoUGthX0IxTTN4TDBORUpNY1hrUHUyMS11Rml4cFNtZHpYcFh1eDZjaXRacE5IN2NtVnVmeDRsRVVCUFlMYjVkY21UcE0zUQ?oc=5",
-      "source": "Jean-Marc Morandini",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi9gJBVV95cUxPWElrbjFFVmJaUmtMSTZFWVVUcGk5MDlYRUhZMmNYX2VUU2ZMYnJxcjRIbVNuX2c0SXBoNGNGa0NDUlpvaDhOX2tSRkFVZ2FjTGoxMGN2dWV5ZGNnamRWQ2JtYkhFZkhZQ1NVanRTaC15TjVVSGVyMVFDcXZ2WE9yR3hLZ2RRcUdZakxUUksxTWo4SDJnMkdkRkRRWTRlU2dhd2ZFNGxMSGtYQmR5dVFJRlJuU1prWFZDcjVmaVBHbkxrZ3NHcUdVTX",
-      "publishedAt": "2026-12-01T11:27:25.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Gérard Larcher réunit Gabriel Attal, Édouard Philippe, Bruno Retailleau et David Lisnard ce lundi pour tenter de parvenir à une candidature unique en 2027 - Gentside",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc2FreUM4QWc2S0Q5emRNQmlmbWg3bVBzYTFqZk9SWHpsdmFBYW01LW9GNmp4bXBWMzhKS1ltd2VvSnRCeEtwbC1sZXQ5VE9BbkpsUWEzMGNYcUc0dkVKakRmbEhfNzJtRC01TjJ2YzhROU1Va05CS0RsejRaRXJYRFhXQnZjeG5hTVlncFhwd1BxeHlwYmF3V0lXOU9pZ3FiSGctZ3h1NVFHV2VMSnliZzRjeS1XdHJfQ1FNeEliTmdWZ1lKVWNvcVhpb0JvZFd6MkhKX0tMWndKZXlT?oc=5",
-      "source": "Gentside",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc2FreUM4QWc2S0Q5emRNQmlmbWg3bVBzYTFqZk9SWHpsdmFBYW01LW9GNmp4bXBWMzhKS1ltd2VvSnRCeEtwbC1sZXQ5VE9BbkpsUWEzMGNYcUc0dkVKakRmbEhfNzJtRC01TjJ2YzhROU1Va05CS0RsejRaRXJYRFhXQnZjeG5hTVlncFhwd1BxeHlwYmF3V0lXOU9pZ3FiSGctZ3h1NVFHV2VMSnliZzRjeS1XdHJfQ1FNeEliTmdWZ1lKVWNvcV",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Un dîner pour rien ? Christophe Barbier décrypte ce rendez-vous à l'enjeu \"colossal\" entre les candidats de la droite et du centre pour 2027 - TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxORXc1U0tXRlNMWW1rS3ZwTG9WZUhGN0JhanM5ZXpUTXJ3YVRYNWNhZFhSLWpXTEVXTWRRRktZX2wtSXBvTzhQOHJ6Rmd2UTM0S2tma2FCTDU3ZTNvU1k5T2pSNFlvblpEcHd2TlNxSTNhRUQ3YnB2MVhFZ0RhQXl5U3lRRzktQmNLZGd6Y3BmbU1RTWhpUlFoRnU0X2psQU5UQVhuTUFIVmpCMXBDUVlYLV96OGRMb0VleTdqbzNGdS1xWXpXUFd1a0NBRDQ0QVVJTHh2NF9BZ05hSDM1Qy1oakNtU3JPU285NVNTb1hna3QwT1VLN3pob2VGTlROdjdYSTJjdlRoSXhrTnJzWGt6VV9YOGhfeFlqSmtoY1U4cw?oc=5",
-      "source": "TF1 Info",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinwJBVV95cUxORXc1U0tXRlNMWW1rS3ZwTG9WZUhGN0JhanM5ZXpUTXJ3YVRYNWNhZFhSLWpXTEVXTWRRRktZX2wtSXBvTzhQOHJ6Rmd2UTM0S2tma2FCTDU3ZTNvU1k5T2pSNFlvblpEcHd2TlNxSTNhRUQ3YnB2MVhFZ0RhQXl5U3lRRzktQmNLZGd6Y3BmbU1RTWhpUlFoRnU0X2psQU5UQVhuTUFIVmpCMXBDUVlYLV96OGRMb0VleTdqbzNGdS1xWXpXUFd1a0",
-      "publishedAt": "2026-12-01T09:50:16.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "«Jusqu'à 270 euros net par mois pour les personnes qui travaillent» Gabriel Attal promet de supprimer la CSG sur les salaires - Gentside",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORURZaUNHQkYzamxlMmZaWmhkNHVZdEpsWWxhWnhRZDRtbDhVTUliSXBRaDQ1ZERpRjR2VEZabzhMclZscmc1amlxNHlqaDZaZ1VEZUdlUmlUVlc2d01MZkNzZVBvLUlxRFRJN0NnQTI2MElpVUNGTG1tQnp2TXJWcUE1R3pTcXNBdkVVbEphLWtNdXh1d0pzNDVpcEJsbGM3bkplbGRUeWdPSEdhTlR5TlhyT3ZfQV81XzNVQTBLdHJsekxncnlaNEVXTHhUUzZVV3p6eFhMNDRSNHM?oc=5",
-      "source": "Gentside",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxORURZaUNHQkYzamxlMmZaWmhkNHVZdEpsWWxhWnhRZDRtbDhVTUliSXBRaDQ1ZERpRjR2VEZabzhMclZscmc1amlxNHlqaDZaZ1VEZUdlUmlUVlc2d01MZkNzZVBvLUlxRFRJN0NnQTI2MElpVUNGTG1tQnp2TXJWcUE1R3pTcXNBdkVVbEphLWtNdXh1d0pzNDVpcEJsbGM3bkplbGRUeWdPSEdhTlR5TlhyT3ZfQV81XzNVQTBLdHJsekxncnlaNE",
-      "publishedAt": "2026-11-30T13:00:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027 : Mélenchon, Bardella, Attal… Nos 25 photos qui ont marqué le début de campagne - Le Parisien",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOb2lPMUxWc0pPMmhDTkhaalY0ZkJNZGU3c0RCdmxRMllSV09FM1g0cU9qSkN4Z3RfRFRVMFBnOHphb193cmJGNGZqRUtyZTVuYldWTC16MVpGSzRZTUtsM3BXekw4MEc3V2VfNjM5NDd4bGFya3YtNnNvTXVpd0ZNZExPMk5lcDdpN1JHOWNxbG9iYmVyV0VuX3VZa1RidU9ZWlFhZlA3OW1UczJabWxVNVlXUjc5emRUZ25zWlgtMGJvblA3V0FFMWktYnotX1lNb0l1bmJBOWU4VFpWaEVfZHZvdFdMU1kyYWlxeFJfcGxCcFVndUFBZ1Fjc2t1c3FIaGJNbExmNmdnX0pVWGFpbnZwM2xGUQ?oc=5",
+      "title": "Présidentielle 2027 : qui a payé le dîner avec Philippe, Retailleau, Lisnard et Attal au Sénat ? « C’est moi » assure Gérard Larcher - Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxORHMyYzh3RUVjRlU4NVc1MVNfSUJRc2FGMjZHYlF1OTlwOVVjeHN5Q0N2bE9PbG5GaEUtNXFmTmlFV1JOOE9lR3dMakJmamdFempOZlNJNTFvUC02b2ExUEtUX2hhUVFGb3FfVm5vajJhY2lZMUUwQmZZVnhkVnlPTjRIM0RXYkM5RDZuZkptTUxnNHVwLXkyUGdPd2NQLWhqWlY2NWtjY0FhOTZvWi1VQ0M5clFPR3ZmMmNwOTNQTmY2TVZPdWdpTHp0aUVxbC1yQUJwNHR1RVYwNEJydnRHWVVWWkI3eW5jMUVlSU1nQmc1Q0pTWUN5N2gyRWZ1OWprRHo1dVFpNXQxYWU2TDgyd3R2VzNCdm9fVlMyYVdkckRydTBOR21WVXlwWEd0dzFFdkpYRnd4UXpGQQ?oc=5",
       "source": "Le Parisien",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgJBVV95cUxOb2lPMUxWc0pPMmhDTkhaalY0ZkJNZGU3c0RCdmxRMllSV09FM1g0cU9qSkN4Z3RfRFRVMFBnOHphb193cmJGNGZqRUtyZTVuYldWTC16MVpGSzRZTUtsM3BXekw4MEc3V2VfNjM5NDd4bGFya3YtNnNvTXVpd0ZNZExPMk5lcDdpN1JHOWNxbG9iYmVyV0VuX3VZa1RidU9ZWlFhZlA3OW1UczJabWxVNVlXUjc5emRUZ25zWlgtMGJvblA3V0FFMW",
-      "publishedAt": "2026-12-01T11:16:20.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiugJBVV95cUxORHMyYzh3RUVjRlU4NVc1MVNfSUJRc2FGMjZHYlF1OTlwOVVjeHN5Q0N2bE9PbG5GaEUtNXFmTmlFV1JOOE9lR3dMakJmamdFempOZlNJNTFvUC02b2ExUEtUX2hhUVFGb3FfVm5vajJhY2lZMUUwQmZZVnhkVnlPTjRIM0RXYkM5RDZuZkptTUxnNHVwLXkyUGdPd2NQLWhqWlY2NWtjY0FhOTZvWi1VQ0M5clFPR3ZmMmNwOTNQTmY2TVZPdWdpTH",
+      "publishedAt": "2026-12-02T10:30:49.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Présidentielle 2027 : le dîner de la droite chez Gérard Larcher s'achève sur une impasse - Orange Actualités",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPemxHd0k0VE1PcFhvNHJuWW5kdGE5Q3dsS19FNVFFNWZSSElIdVFvVWgtNUlLMXIxdFJrRmFDd1VpdnIwX29mVXlqRkZtd2lEZThqUWdMVGZuTk5XZlJpbnRMZUJ0d01nQVdlYWduQUtQME9vQ0ZPbEl5dkpkVlZQZXF5MERXYWQ3OGVuNEd1ZjJLLTdUYUlyYW1hWGpTREhFdzk3empTaEFuZTcxRUJvZGFKNFhlWFBkWHhWdndXbmppcG4zUDFmRS1wWl9YQjFybHFTZ1k4UDRXdw?oc=5",
-      "source": "Orange Actualités",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPemxHd0k0VE1PcFhvNHJuWW5kdGE5Q3dsS19FNVFFNWZSSElIdVFvVWgtNUlLMXIxdFJrRmFDd1VpdnIwX29mVXlqRkZtd2lEZThqUWdMVGZuTk5XZlJpbnRMZUJ0d01nQVdlYWduQUtQME9vQ0ZPbEl5dkpkVlZQZXF5MERXYWQ3OGVuNEd1ZjJLLTdUYUlyYW1hWGpTREhFdzk3empTaEFuZTcxRUJvZGFKNFhlWFBkWHhWdndXbmppcG4zUDFmRS",
-      "publishedAt": "2026-12-01T10:36:07.000Z",
+      "title": "« Plus le temps passe, plus on voit qu’il n’y a pas d’issue » : la situation de blocage entre Philippe, Lisnard, Retailleau et Attal « inquiète » à droite - Public Sénat",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNOGQxSTZxaDNJNzhCaFVFcU11UmNlUGFPNDl6ZzYtNWlmRndrOE1OY1E5UWZ6cnA3c2tpd3dZamR5YWNWV0dlYmhXRURBVjV1VEl4djVXckRSVGxMTm5iZmJjLU9seEZhWWR2RnhEZmtvZlNXNXFVbm9YU0tTVjBHa3hTRVBHWUtXWTBCZXRTcmpXU1J4M3pwcDk2emt4YzRxZl94clBmVXc0d2VfeFBfS0w4cE9oWW9QVXVSNGxmV1JtRkhSYVZwQWJYWnp2ZW5VRko3MjZKMXI0a1Ayd25wV0xWU3RpS3RJU2F5WkJ6cHFibzhJSjBueVJlMTBRNTNsZmViS3B3?oc=5",
+      "source": "Public Sénat",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihgJBVV95cUxNOGQxSTZxaDNJNzhCaFVFcU11UmNlUGFPNDl6ZzYtNWlmRndrOE1OY1E5UWZ6cnA3c2tpd3dZamR5YWNWV0dlYmhXRURBVjV1VEl4djVXckRSVGxMTm5iZmJjLU9seEZhWWR2RnhEZmtvZlNXNXFVbm9YU0tTVjBHa3hTRVBHWUtXWTBCZXRTcmpXU1J4M3pwcDk2emt4YzRxZl94clBmVXc0d2VfeFBfS0w4cE9oWW9QVXVSNGxmV1JtRkhSYVZwQW",
+      "publishedAt": "2026-12-01T17:58:49.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Présidentielle 2027 : Gérard Larcher réunit Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour s’accorder sur un candidat unique - Midi Libre",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNQTFaaEFHQ3d0LVRTYUdkS2ZnczlLT2pJS0U3N2k5akVkYVJ6X29xdVQwUER2VnpTd21zQ29GV3poajBxWF9qTU5HQkg0eDVSbGNPcmRIVzlMVE9HcEVQWXh2U0ZOd2FRVUJFRXFTQUxXMzVnc2g4T19pSXZKbnV5QnVpTE5MaGdxdE9lby1BSTZYalV5RmYxTWdyUGpGdHQ5MU1DZmtMenVWSm9LeG9KRGRGNVlGbXpYZHVQZGFHbzdncEhQREZ4RTRGWDBuTGE5dV9xdTZhTm8xdnN4WTVUbWFIdGVTX3Q4YWt2d1gtOVFqWVdrOWhTU091dnFZWV9Oa3YyOVJNQU16Tl9wbThRRE5GYTBJS3ZGeldBY1JB?oc=5",
-      "source": "Midi Libre",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingJBVV95cUxNQTFaaEFHQ3d0LVRTYUdkS2ZnczlLT2pJS0U3N2k5akVkYVJ6X29xdVQwUER2VnpTd21zQ29GV3poajBxWF9qTU5HQkg0eDVSbGNPcmRIVzlMVE9HcEVQWXh2U0ZOd2FRVUJFRXFTQUxXMzVnc2g4T19pSXZKbnV5QnVpTE5MaGdxdE9lby1BSTZYalV5RmYxTWdyUGpGdHQ5MU1DZmtMenVWSm9LeG9KRGRGNVlGbXpYZHVQZGFHbzdncEhQREZ4RT",
-      "publishedAt": "2026-11-30T08:28:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "\"Se parler les yeux dans les yeux\": dîner de la dernière chance pour Lisnard, Philippe, Retailleau et Attal en vue de 2027? - RMC",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRUtockZlT3QyM1lTWGNqeFljT0xIRE13b2ZTY3hES0JIR1lyZ05oaU82R25NR2U2RHZzeTdYNFBod0duN3BpSGMza2tOQ0FEaGlnak5CRG5DM3EzYVBBN3ZjSFdYdE5xOGJ4LXFKc1gzNGIzdjNoeWtEbUdpMDc3SnNjU0hzZHVsdUp0QWtpM2lmcDVVa1pfeWVKcjZOOEU0SEdsbThYeGRybUEyZDN0R2ZUaGZMczdZeHhDRGdfLXVDNHJscGloTFpzdVd3VFRndHpxVmlWWHZKaGFla2FzWFdYNjd4d0o1R1dSRXB5OWdOZlRncnNGNlVUMkc2dF9iMm1sd1V4MXJHNl9lRlViMjczdjZtOVVH?oc=5",
-      "source": "RMC",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxPRUtockZlT3QyM1lTWGNqeFljT0xIRE13b2ZTY3hES0JIR1lyZ05oaU82R25NR2U2RHZzeTdYNFBod0duN3BpSGMza2tOQ0FEaGlnak5CRG5DM3EzYVBBN3ZjSFdYdE5xOGJ4LXFKc1gzNGIzdjNoeWtEbUdpMDc3SnNjU0hzZHVsdUp0QWtpM2lmcDVVa1pfeWVKcjZOOEU0SEdsbThYeGRybUEyZDN0R2ZUaGZMczdZeHhDRGdfLXVDNHJscGloTF",
-      "publishedAt": "2026-11-30T06:01:13.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "«C’est clairement un échec» : après le dîner des candidats de la droite et du centre autour de Gérard Larcher, l’impasse demeure - Le Figaro",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQm9oeWZHR2NpN2RTZ0NKX3c5LTdPejVBMzZCQVRIYXh1bzNWUkVVTzhwUDBGYkNabFlubzVXS1lqek5Gb0VlazhIa2Qtb0RUYks2Z21EZXNoVGRHLWxJUDlsVFdxbngxdzkxZkd6VThMYXBFZTVzSEJCS242QlM3bzd6cGF6TGdLcnVJVVVla1BmbGIzYkNiajhOYlFzUzZSd0ZhRFJjYU5LdnBCdHdncFl6VmdPc3dPdm1SNEJHWThpaUxqalRhandIODhXcWVMTHVob2JFVmpyTUE4ajVkUGRXeE1GS1NReTZZSG5EZGhYTWg4QmdFUE53UEt4VzFfcXdLYkdaTzJ3YVBKSFVz?oc=5",
-      "source": "Le Figaro",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwJBVV95cUxNQm9oeWZHR2NpN2RTZ0NKX3c5LTdPejVBMzZCQVRIYXh1bzNWUkVVTzhwUDBGYkNabFlubzVXS1lqek5Gb0VlazhIa2Qtb0RUYks2Z21EZXNoVGRHLWxJUDlsVFdxbngxdzkxZkd6VThMYXBFZTVzSEJCS242QlM3bzd6cGF6TGdLcnVJVVVla1BmbGIzYkNiajhOYlFzUzZSd0ZhRFJjYU5LdnBCdHdncFl6VmdPc3dPdm1SNEJHWThpaUxqalRhan",
-      "publishedAt": "2026-11-30T22:55:12.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027: Gérard Larcher acte que les \"divergences\" sur une possible primaire \"demeurent\" entre candidats de la droite et du centre - BFM",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQTmxjMEZwTllqbzRoVUNYOE1rVXNidkF0YUVJLWV3UHMtXzNPQmU0TG5QaWxoQ2VtZnlodTVkVVIxWUw5bGlZZXBzUXNKM2ZuUGxqMzBOUy01ZDVTci1nSmxUZVNER3hLNnZ3U0x5MEcxdVc3ZDRVYWV4WDRsUU9lbVdCVE5BRnVzNEJwbzZhX0FQOFZiWll2SThrRlZEWVE1cF84OUxZR1M5cDE2WTY2cU1iZ2RtZ2t3TWFUdHp6TVA3M1VfMVc4WVJBV2V5VEJFUjJUNkltTlFfZ2xUV1h3cWFjVF9rX2FRVl9CZGlIMThBS2tsSnI5eklEWTBwek1zanM5WEdnaU1NX2l4WjNyOFJIWktxWEx6Sy1CNnJfbTZtMlo3Yk9BWlBmZkllZ3d6NWc?oc=5",
+      "title": "Présidentielle 2027: Éric Ciotti (UDR) qualifie de \"dîner pathétique\" le repas entre Gérard Larcher, Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard - BFM",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPaHFtWUNsbkdRbFk3THI4ZEVHdTA1SXhfaFJoZWc4bU1nLUp0bzBYNWx1VzRfLU9oejFsNUJuQVNzT0F5bEtMWGJRWkRZZnV1LTRTRFB0SjRYM2RnbU1yYTNJVkw5S2JvXzRTTEItQWEyS29JT004aGNfTWpNR2REWWx2Q1dMTGt5U2Nna1pfUlJsaXYwR05yNE9CRTVCeWFCbWdETnM0d0dlR0ZuUkxaQ3JVT2pfSlprRHdoYUx6NzJfMVNBbzlFRDJQakJBdktlVGhUZ2MxclozcXhFdHhjX2xRWE4xWVZEMDdpY29hbXR2cTFlaFZETFB4SnN1RHlDM2pudHVqaEFEWTlRbzVpeExZZExlcHA3Rk9CdlF1MGkwNWlhd1J0MzRqTFFCN1Jlc2VGWXdGWXZCcmtnLUF3?oc=5",
       "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisgJBVV95cUxQTmxjMEZwTllqbzRoVUNYOE1rVXNidkF0YUVJLWV3UHMtXzNPQmU0TG5QaWxoQ2VtZnlodTVkVVIxWUw5bGlZZXBzUXNKM2ZuUGxqMzBOUy01ZDVTci1nSmxUZVNER3hLNnZ3U0x5MEcxdVc3ZDRVYWV4WDRsUU9lbVdCVE5BRnVzNEJwbzZhX0FQOFZiWll2SThrRlZEWVE1cF84OUxZR1M5cDE2WTY2cU1iZ2RtZ2t3TWFUdHp6TVA3M1VfMVc4WV",
-      "publishedAt": "2026-11-30T22:52:08.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivwJBVV95cUxPaHFtWUNsbkdRbFk3THI4ZEVHdTA1SXhfaFJoZWc4bU1nLUp0bzBYNWx1VzRfLU9oejFsNUJuQVNzT0F5bEtMWGJRWkRZZnV1LTRTRFB0SjRYM2RnbU1yYTNJVkw5S2JvXzRTTEItQWEyS29JT004aGNfTWpNR2REWWx2Q1dMTGt5U2Nna1pfUlJsaXYwR05yNE9CRTVCeWFCbWdETnM0d0dlR0ZuUkxaQ3JVT2pfSlprRHdoYUx6NzJfMVNBbzlFRD",
+      "publishedAt": "2026-12-01T07:45:33.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -424,194 +799,194 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Les Jeunes en Marche de Saône et Loire affichent leur soutien à Gabriel Attal - Info-Chalon.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVhRamxiODFrQWlIcGxDcjJqZXIwbE1rNkNmcVRlSUlhTUg1N2w0MFg3SHJnOWM5RF91dnRYVlZoeGstTEFzbFN5b2pTUXBjYkdtT3hhRlZScVZ5czNRWWxMSFphX3YwMUlpRGlUdUx3ZXhjQXA3dmV5bTRoNnYtNEEyUW9ocGRaWUtoWlI1MzlFdWR2b19oSUt0cFRMOU9FbUt6d3RRdk82MWFpXzBGcm9yeTNpWHRFX3RBamRsSk4tbkU0MlExek14d3dmdw?oc=5",
-      "source": "Info-Chalon.com",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVhRamxiODFrQWlIcGxDcjJqZXIwbE1rNkNmcVRlSUlhTUg1N2w0MFg3SHJnOWM5RF91dnRYVlZoeGstTEFzbFN5b2pTUXBjYkdtT3hhRlZScVZ5czNRWWxMSFphX3YwMUlpRGlUdUx3ZXhjQXA3dmV5bTRoNnYtNEEyUW9ocGRaWUtoWlI1MzlFdWR2b19oSUt0cFRMOU9FbUt6d3RRdk82MWFpXzBGcm9yeTNpWHRFX3RBamRsSk4tbkU0MlExek",
-      "publishedAt": "2026-11-29T16:16:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-11-30T04:34:38.830Z",
       "isNew": false
     },
     {
-      "title": "Présidentielle 2027 : droite et centre repartent sans accord du dîner de Gérard Larcher - Zinfos974",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWltc2UzYjBTQ3hNYUlBMmlrbWFRZlh5ZXZBUkhWREhnQUg0SE96UUJsMDdheUl5TkFRSHpkRWQ5UHRnVVBjbDlrUk5fVUlZR1d5QUFfWGpaOXV1alRXbmtPeUV3QmRmaVdCTUNrOWlkQi14bjZXeFZ2dWh6Q01ja28yRnFXOS03ZTl2MzFXbTRQcUxfbTZNZ0ZjZkVGZWUzSXZnT29YRW04RjdaMnZtaFVR?oc=5",
-      "source": "Zinfos974",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQcWltc2UzYjBTQ3hNYUlBMmlrbWFRZlh5ZXZBUkhWREhnQUg0SE96UUJsMDdheUl5TkFRSHpkRWQ5UHRnVVBjbDlrUk5fVUlZR1d5QUFfWGpaOXV1alRXbmtPeUV3QmRmaVdCTUNrOWlkQi14bjZXeFZ2dWh6Q01ja28yRnFXOS03ZTl2MzFXbTRQcUxfbTZNZ0ZjZkVGZWUzSXZnT29YRW04RjdaMnZtaFVR?oc=5\" target=\"_blank\">Préside",
-      "publishedAt": "2026-12-01T06:06:03.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027. Primaire droite-centre : le dîner organisé par Larcher fait pschitt, « les divergences demeurent » - Le Dauphiné Libéré",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRXZETnkyZkFHeWFhcDFsMmpJdS1zbTVNcV96V0Y1OTFEQzZXS3NxRVZUTC0wX2ZkWG52bFUtT1U2dTFpR05IUlRJSml2OFpBN0JXQlI3UmgyNWE3NFFUNW1FejVjWGE4TnYtWnF4X25Id2laWnRqdFhvbjJ4aFlDb09EWllsWWhqMTF6R01QT3hOd25BbGtPQWh5ZnNKYnVPcUxhZml1OTFuMVpvNUpWRkM2WTdWd0RUZjBYX1RPc1ZlMmI1YVBOTUYyY3B5bUo4bHQtaWJR?oc=5",
-      "source": "Le Dauphiné Libéré",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRXZETnkyZkFHeWFhcDFsMmpJdS1zbTVNcV96V0Y1OTFEQzZXS3NxRVZUTC0wX2ZkWG52bFUtT1U2dTFpR05IUlRJSml2OFpBN0JXQlI3UmgyNWE3NFFUNW1FejVjWGE4TnYtWnF4X25Id2laWnRqdFhvbjJ4aFlDb09EWllsWWhqMTF6R01QT3hOd25BbGtPQWh5ZnNKYnVPcUxhZml1OTFuMVpvNUpWRkM2WTdWd0RUZjBYX1RPc1ZlMmI1YVBOTU",
-      "publishedAt": "2026-12-01T11:03:45.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Jad Zahab, porte-parole de Gabriel Attal: \"Tous ceux qui refusent la primaire sont irresponsables\" - Orange Actualités",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVUlOMmdRY21mNkFVeUhkaFNiZmhxMVVhU2ttZ1ZxYVlOdDVjbjAyNDY5MHRXT3BEcFI4aFdXWjEtWVlYdm8ySGRrdDJSNVBOd09qOUViODNiX0NZTXpwdEVZWWZNRGV4NmNMNEZXTjJWcm5obDYzcC01WjZaSmlCVGRZdTBJcDlHNUVNOFFRVmdqVGVCTlRMbEE4RFFMTlRyRmRrNFp2Z2MyTHNGTlo1TGljMVBQMlRaYkJFSWdKWVZ3MWNnSmNwbVptSTZWTXg4Sk5rT3lCR212N1B2S01JdU5xRlZaUQ?oc=5",
-      "source": "Orange Actualités",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVUlOMmdRY21mNkFVeUhkaFNiZmhxMVVhU2ttZ1ZxYVlOdDVjbjAyNDY5MHRXT3BEcFI4aFdXWjEtWVlYdm8ySGRrdDJSNVBOd09qOUViODNiX0NZTXpwdEVZWWZNRGV4NmNMNEZXTjJWcm5obDYzcC01WjZaSmlCVGRZdTBJcDlHNUVNOFFRVmdqVGVCTlRMbEE4RFFMTlRyRmRrNFp2Z2MyTHNGTlo1TGljMVBQMlRaYkJFSWdKWVZ3MWNnSmNwbV",
-      "publishedAt": "2026-11-29T16:33:05.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-11-30T04:34:38.830Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle 2027 : Édouard Philippe refuse toujours la primaire mais propose un « système de départage » pour la droite et le centre - Sud Ouest",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTlhLY2xJb1NtMEZ3UXJFNFFGeElFc3lVeHU2QXREMzFNeHQ2SWR6cFJRU0lncWc3RWNvRVpvWnVmMm9peG5aSjBOWUUtUG41V09FVEc2NTZ5YjE2eXRRSFlIOGpaQlJGV3c5UFFRa1Jxa3gxaEdDSGNDV2pPTEpMRTZzT1JveXN1Xy02NkZwQmVES1JYakhib1Bob25zalN5M0ItWXE5bktCREhMWFkyLU42eGk1MGpscjVIYTNReDJSNmJvOUVVQi1uOUp2SkwxUTJ2ZHlWSGt6ak1MTWxjbzRRSUZGUXFJU284SjMzY0d1UUFUUU9nVlcxei10am9nRkxGNzUyQTZscUFiU3V1YTJzaXVqSmd2dGNV?oc=5",
-      "source": "Sud Ouest",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwJBVV95cUxNTlhLY2xJb1NtMEZ3UXJFNFFGeElFc3lVeHU2QXREMzFNeHQ2SWR6cFJRU0lncWc3RWNvRVpvWnVmMm9peG5aSjBOWUUtUG41V09FVEc2NTZ5YjE2eXRRSFlIOGpaQlJGV3c5UFFRa1Jxa3gxaEdDSGNDV2pPTEpMRTZzT1JveXN1Xy02NkZwQmVES1JYakhib1Bob25zalN5M0ItWXE5bktCREhMWFkyLU42eGk1MGpscjVIYTNReDJSNmJvOUVVQi",
-      "publishedAt": "2026-11-30T20:29:04.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027 : Gérard Larcher invite ce soir les candidats de la droite et du centre pour trouver un mode de départage - CNews",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN084WEJ2TU9sdTk0U2hidms5a1VqYWIzaEtMYzZ1MlFiQ18wYXFEb3M4YkcyOWptVW0zdnVYZ0hROF93dEYzOHh2bmpLNHBLYV9NWG9fSmRwQklQMTRlZHZ0Tkl4UzNHdTZtLVp3Z2hvYlp1ZE80cE5rWW80Z0NfNWR6dWp2REdqY2dCSThJaXQwaDNsdUhReXQ3WTd0TGJIZjBta0ZNeUZsbnhUdjQtZ0xtaWtZd2RCaVHSAb8BQVVfeXFMTVdKYU80OXFPZ2tUYml6VUhVdVZkdjRQS3owbGJPOFBTQ2RXdFFUSDVocnA1cDMxaEN2VGIwcjBsSjRuLV9fdEpnem41NGt2MkNYVm9mdlctQ0o0SHhYVmZuU0JvbF9xLW9PUGhpcUMzVzREREptZC1McHg5YUVXYktvaG5GSXl4UkwtTWQ5VGhMaXlZckZDQW1DeElTYmxETkIzU2htbjBXeEd4eXFPY19lM1FPU3E3VkpqREFYM1U?oc=5",
+      "title": "En direct Présidentielle 2027 : Emmanuel Macron admet ne pas avoir «réussi à convaincre» ses concitoyens - CNews",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0RIV0JkazhlTXN0UElnSU5FMmZ3X1JRcDNiY1FVVGNjeGlsazZBWFRaQkVRSGdyMG91cTJaUGgydjk2M3BPMFJNLUw1QzNHa2pnNWNMQTdieE9JRmU0UUZHVTE1Y082Wk9heU5XQXROMlNwcmQ3TlgzN3czeTRIcHkzMkFwNHlDMEJBRmJlSHNSZndNcXp4U0ZGXzVxVGl4NVkwWGFSLU9vQ0pGNFRXY2lNVFN0QQ?oc=5",
       "source": "CNews",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNN084WEJ2TU9sdTk0U2hidms5a1VqYWIzaEtMYzZ1MlFiQ18wYXFEb3M4YkcyOWptVW0zdnVYZ0hROF93dEYzOHh2bmpLNHBLYV9NWG9fSmRwQklQMTRlZHZ0Tkl4UzNHdTZtLVp3Z2hvYlp1ZE80cE5rWW80Z0NfNWR6dWp2REdqY2dCSThJaXQwaDNsdUhReXQ3WTd0TGJIZjBta0ZNeUZsbnhUdjQtZ0xtaWtZd2RCaVHSAb8BQVVfeXFMTVdKYU",
-      "publishedAt": "2026-11-30T08:58:57.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0RIV0JkazhlTXN0UElnSU5FMmZ3X1JRcDNiY1FVVGNjeGlsazZBWFRaQkVRSGdyMG91cTJaUGgydjk2M3BPMFJNLUw1QzNHa2pnNWNMQTdieE9JRmU0UUZHVTE1Y082Wk9heU5XQXROMlNwcmQ3TlgzN3czeTRIcHkzMkFwNHlDMEJBRmJlSHNSZndNcXp4U0ZGXzVxVGl4NVkwWGFSLU9vQ0pGNFRXY2lNVFN0QQ?oc=5\" target=\"_blank\">E",
+      "publishedAt": "2026-12-02T09:38:35.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "« J’ai toujours soutenu Emmanuel Macron » : le mouvement Les Jeunes en marche désigne un Lavallois comme nouveau référent en Mayenne - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQSzgtdmFaUU1JUmxYTV80TVRxVVh6NjBuamRCRVZhdF9hc29pSnYwZlJCSDNGX1RFZVdXS2hrdk1LdjJVRVlzTnhVbEs4Z3F1al9tVUJ4Wl9PWldkT2lTYWNFcTFmcXJ3QkoxWDRZNTZqOC0yaEVZM0FBT2s0T28yTENvSzVtd1ZmRUR1WnBfanRIY0IwM2daMWJqRWlZVGtBSnVfNTBvSXJzZHhwNm53WV9aRld1S3NUa3lnWXYzd0tiQmZhYWpYZHl5VHRRbUxpMHViTTF2TV9pY3hWNC1XTGZtcnN5UzJoWVI3bGI5VC1KSjFMY2NRemo2X0syRVIxYXl5UWpqU3dXX3M4NGloOFBCUEtPSTFrWV92MndFaXo?oc=5",
-      "source": "Ouest-France",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMioAJBVV95cUxQSzgtdmFaUU1JUmxYTV80TVRxVVh6NjBuamRCRVZhdF9hc29pSnYwZlJCSDNGX1RFZVdXS2hrdk1LdjJVRVlzTnhVbEs4Z3F1al9tVUJ4Wl9PWldkT2lTYWNFcTFmcXJ3QkoxWDRZNTZqOC0yaEVZM0FBT2s0T28yTENvSzVtd1ZmRUR1WnBfanRIY0IwM2daMWJqRWlZVGtBSnVfNTBvSXJzZHhwNm53WV9aRld1S3NUa3lnWXYzd0tiQmZhYWpYZH",
-      "publishedAt": "2026-11-30T11:10:42.000Z",
+      "title": "«C'est moi qui règle» Gérard Larcher assure avoir payé de sa poche le dîner réunissant Retailleau, Philippe, Attal et Lisnard - Gentside",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTzVsWnMwOC1hR2h3cnQzNGNEbFJyMmRwQ1huajFORElrdWtaRFl4TGl5bWlCR0dGMThfbWF2QkhWUlZDd2JzSnhvR0ZwTUZ4WVM0T2JQZDJjaHlXVC1JTVdXa3ZtZERUZWNQTUZfWUVoaFIySFZzTmNSUEJ4SzlNbEJwYUp0aXQ5Q3lHb2FsaV9Wa0l4azl2WjN6MTltZkhEczUxSzBoNG9FdThPMlJyR1RfcGx4anp6RGZBOWJGbGVEeTV3bGJfaVNXbkJIazI3dV9CQg?oc=5",
+      "source": "Gentside",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTzVsWnMwOC1hR2h3cnQzNGNEbFJyMmRwQ1huajFORElrdWtaRFl4TGl5bWlCR0dGMThfbWF2QkhWUlZDd2JzSnhvR0ZwTUZ4WVM0T2JQZDJjaHlXVC1JTVdXa3ZtZERUZWNQTUZfWUVoaFIySFZzTmNSUEJ4SzlNbEJwYUp0aXQ5Q3lHb2FsaV9Wa0l4azl2WjN6MTltZkhEczUxSzBoNG9FdThPMlJyR1RfcGx4anp6RGZBOWJGbGVEeTV3bGJfaV",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Le grand manitou Larcher réussira-t-il à mettre d’accord Philippe, Retailleau, Lisnard et Attal ? - Le Point",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdmFHTDFKaTFidkdvODM1M3VnZGJaRVhnaDMzRDZxLXZ3M1BEZTJSQkRmMlU1aDliWnA4c2JzSG5hMndjM2Rqa283dDVxa3lKM0xBR3ZkLVpRM0FRc0I5bnZOV1hUaWRydUFEdUh0Z00xTXUtWG10QndLY19QbmZvX0dQaDR0SmNVOEFSeThTQTZRY25OZzZNM0FoTTlha2ZvSDVmeVFPTWZHanFhUFpBM0t3UlhMd0pfaWtVQUJDYjRvQy1PM3cyQmIwYlVtaDJiWEpBU0NWbnhfS1F5QWdVVjZRbG5lUzlI?oc=5",
-      "source": "Le Point",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdmFHTDFKaTFidkdvODM1M3VnZGJaRVhnaDMzRDZxLXZ3M1BEZTJSQkRmMlU1aDliWnA4c2JzSG5hMndjM2Rqa283dDVxa3lKM0xBR3ZkLVpRM0FRc0I5bnZOV1hUaWRydUFEdUh0Z00xTXUtWG10QndLY19QbmZvX0dQaDR0SmNVOEFSeThTQTZRY25OZzZNM0FoTTlha2ZvSDVmeVFPTWZHanFhUFpBM0t3UlhMd0pfaWtVQUJDYjRvQy1PM3cyQm",
-      "publishedAt": "2026-11-30T06:30:00.000Z",
+      "title": "Présidentielle 2027 Sans Philippe, Attal et Retailleau, David Lisnard irait au second tour, selon un sondage - Le Dauphiné Libéré",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMWo0dlpRTXZZNUpfMGIyTmVWR3Y0ME4xc0FoRzZLNHJ0bmN2QWdYVlp0QnFaaEZOT09RU0ZzWGU1aGhhNUdhZVNVTWdXRldDQWZyaGR0YjlwaFJObE11ZDdPVjBhSDNGWGtmT091QnkwQl9LZm9zOUtEd09pYnZIVjVyM0Myajdqd3FzQjd3Q1Joc2MtaU1kc1VlVWc5d3RCZXh1eUVqWWE0X3JHdEVkQU14R3hSeWtoYUZiSzBMenRCcndjN3diNFhYS0J6N1czVkhUYVBrZHExa2NSRFBkVGtKOFZFaTB1?oc=5",
+      "source": "Le Dauphiné Libéré",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMWo0dlpRTXZZNUpfMGIyTmVWR3Y0ME4xc0FoRzZLNHJ0bmN2QWdYVlp0QnFaaEZOT09RU0ZzWGU1aGhhNUdhZVNVTWdXRldDQWZyaGR0YjlwaFJObE11ZDdPVjBhSDNGWGtmT091QnkwQl9LZm9zOUtEd09pYnZIVjVyM0Myajdqd3FzQjd3Q1Joc2MtaU1kc1VlVWc5d3RCZXh1eUVqWWE0X3JHdEVkQU14R3hSeWtoYUZiSzBMenRCcndjN3diNF",
+      "publishedAt": "2026-12-02T16:10:15.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Présidentielle 2027 : Gérard Larcher, inamovible figure de la conciliation pour une primaire de la droite et du centre - Le Figaro",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcmhXc0dzM1V6eHBNOWhMLVBGRkdHUVVhaFhfWnJHMjdocUMtaExCR1dYWkE3SkRtWW84NzNpeEcxSVhia1BoWUZHOXduR2NYNGZrQW9iS2xzSUpUN3VGT3JxNDVnenBhTnJob2UwSlNfV1FWeW1NTEhvZ3BjNmNxRmxqVkc2c002T3Q0MzNTcHc1ajJkRDdzSGJnbExGRm5uVEdEWWhGb2tQNzROSVNqUlNvdXFrODlNelZWNWFDb0lWZEprdW9EN2xhM0hPaU0tdXpKQXkteGRWUU5ERG5vYkU2Z2tUN2JraTc2dVJkdmFvZjdzRFZ1d19yU0xXYklKRHk2aQ?oc=5",
-      "source": "Le Figaro",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxOcmhXc0dzM1V6eHBNOWhMLVBGRkdHUVVhaFhfWnJHMjdocUMtaExCR1dYWkE3SkRtWW84NzNpeEcxSVhia1BoWUZHOXduR2NYNGZrQW9iS2xzSUpUN3VGT3JxNDVnenBhTnJob2UwSlNfV1FWeW1NTEhvZ3BjNmNxRmxqVkc2c002T3Q0MzNTcHc1ajJkRDdzSGJnbExGRm5uVEdEWWhGb2tQNzROSVNqUlNvdXFrODlNelZWNWFDb0lWZEprdW9EN2",
-      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "title": "Gabriel Attal présente son projet pour la France à Paris - Presse Agence",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQzY5eUF5SHJ1VnJickcwYlhzTFlTUFlpRjBFcHFIZUtyUHhUbkVDZnBTLXNJRWxrRUZTeFYzWHNXOVBiOHFjeDEwSlNNQjhNcWYtR3lNY2FJQkE4Vi1MVGU2Y0dBVm45ellZTHNuNDdlQUJ4YTRCSVkwT05NTkQwSkdrOXBnSFlwclQxeS1ERmctYlN4M0VWQTdZaFA0d1BJcDlxbDc3TGY?oc=5",
+      "source": "Presse Agence",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQzY5eUF5SHJ1VnJickcwYlhzTFlTUFlpRjBFcHFIZUtyUHhUbkVDZnBTLXNJRWxrRUZTeFYzWHNXOVBiOHFjeDEwSlNNQjhNcWYtR3lNY2FJQkE4Vi1MVGU2Y0dBVm45ellZTHNuNDdlQUJ4YTRCSVkwT05NTkQwSkdrOXBnSFlwclQxeS1ERmctYlN4M0VWQTdZaFA0d1BJcDlxbDc3TGY?oc=5\" target=\"_blank\">Gabriel Attal présen",
+      "publishedAt": "2026-12-01T13:00:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Présidentielle 2027 : Larcher réunit les prétendants du centre et de la droite en quête d’une candidature unique - Le Figaro",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNXVNSFFjZTdhUXU2aGNHMzNnU09zUDg2b2VFeEdCU1p5UGN6VVJLYUx5Z1h2Zk1sR3dmRnAxV0JSVGpobUNUOXo5a01EZEFRMENMOEw0MEx3ZGdFRnZGQW8ybHRGQ21yZlNlNkRZVENjaTJGMmdJejg2M1FiRkFNZ1lHTERRTG9XRW01QzRBUEYyQ19wQjAzWDRYQXYwNWlYYkhpckRoSi1iUkJIV1hlN3Npd3VYTlZnRldkclVlY29qcm9IT0xXdWpNSE5TejZkbVZNbm4zWEEwZVpiRm9wQzhxU2dOSzZPeWZ1eEtvUjFiQS1Hak95YmdUZ3JoZw?oc=5",
-      "source": "Le Figaro",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNXVNSFFjZTdhUXU2aGNHMzNnU09zUDg2b2VFeEdCU1p5UGN6VVJLYUx5Z1h2Zk1sR3dmRnAxV0JSVGpobUNUOXo5a01EZEFRMENMOEw0MEx3ZGdFRnZGQW8ybHRGQ21yZlNlNkRZVENjaTJGMmdJejg2M1FiRkFNZ1lHTERRTG9XRW01QzRBUEYyQ19wQjAzWDRYQXYwNWlYYkhpckRoSi1iUkJIV1hlN3Npd3VYTlZnRldkclVlY29qcm9IT0xXdW",
-      "publishedAt": "2026-11-30T08:11:15.000Z",
+      "title": "Primaire de la droite et du centre: \"L'enjeu aujourd'hui ce n'est pas de montrer qu'on est des opposants politiques mais que nos opposants politiques premiers sont le RN et LFI\", rappelle Prisca Thevenot, soutien de Gabriel Attal - BFM",
+      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPeDNvSTd5amNPNmxKT3duTTBseUhZdDJJNnpLdFg3OUR6ejRSMlhzTGVUdUZGdXM3VHRnaU1xbGFzdW9UeWFWbkc1Smt3UERCV1VMZnZ2Wi1kN3ZWbENLTC1XUktYeFB1MFIyck90NkJTZ1NzOUlCcFJtVHNxSzU0ZjZTNmVtS0V3aG8tYXlvWDdXZy1jUjhFZXFGak9KTUxkTnhlcnpNUV9iZENyeVFfRmVvQ3FnbzVnMEFpMXpOWWxZMnBQNHV3UWFyaTFiNUR0YzV6S1ZWYnRCY1lEaGNEQnBDUzRMaDZFVXFUQkc0VVJuSWVQSjlpV0FfZGQwYW83SFlSd0ExTWxvdHZhVDR5M1kxdklfblhvM3REdVdzeUxOR0dfMkZsUG5pVmVTb1Z0aGRNd2JRclplNkNGMlBqMUZJMVlkRTlOY1R2R0ktWmx0UDUySmVyQWdwcXZaVWxDT29wNVZqTnpQd25uUXpZMERyZG9pR3RERHhPUGNzUzRTZjk4a1ZvQ3ZnLTFlbXBaVzA1SVozcDBMMEZmNlhMVlhVdVhjcGtzSHZVUE9laU9jQWd2dFJB?oc=5",
+      "source": "BFM",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwNBVV95cUxPeDNvSTd5amNPNmxKT3duTTBseUhZdDJJNnpLdFg3OUR6ejRSMlhzTGVUdUZGdXM3VHRnaU1xbGFzdW9UeWFWbkc1Smt3UERCV1VMZnZ2Wi1kN3ZWbENLTC1XUktYeFB1MFIyck90NkJTZ1NzOUlCcFJtVHNxSzU0ZjZTNmVtS0V3aG8tYXlvWDdXZy1jUjhFZXFGak9KTUxkTnhlcnpNUV9iZENyeVFfRmVvQ3FnbzVnMEFpMXpOWWxZMnBQNHV3UW",
+      "publishedAt": "2026-12-01T17:23:43.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Après Macron, qui peut convaincre ses électeurs de rester au centre pour la présidentielle de 2027 ? - https://www.parlons-politique.fr/",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORkhVMk5xNGoyRTlrNk9RaXJpOGdnZGk0bFlraWxJTjRYNS0waURSS3Q2b2gwbWJIMjBxM21rM0JUaE5ld3VFbE1QeXR2eXVpNHJQWkxfRVlwbHVBc09Vb3Ftcm9Ud3RkX3BhTmxtTVFLYmhDeVhrR09FVE13bUJDQXRWQTZVcnUwbTV2aWZhakU3S2JFc243SGNIMjVQdHZKUlIweVJHM2EyM29DNkh4c2lsdXV1V1Y2VUlYb2ZIcDhIdzIyR0hyLUZPak1Xd2NPYW9yTG9faDlRYUNONkdhUw?oc=5",
-      "source": "https://www.parlons-politique.fr/",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxORkhVMk5xNGoyRTlrNk9RaXJpOGdnZGk0bFlraWxJTjRYNS0waURSS3Q2b2gwbWJIMjBxM21rM0JUaE5ld3VFbE1QeXR2eXVpNHJQWkxfRVlwbHVBc09Vb3Ftcm9Ud3RkX3BhTmxtTVFLYmhDeVhrR09FVE13bUJDQXRWQTZVcnUwbTV2aWZhakU3S2JFc243SGNIMjVQdHZKUlIweVJHM2EyM29DNkh4c2lsdXV1V1Y2VUlYb2ZIcDhIdzIyR0hyLU",
-      "publishedAt": "2026-11-30T07:50:31.000Z",
+      "title": "«C'est moi qui règle, personnellement», Gérard Larcher explique avoir réglé la note du dîner entre Lisnard, Philippe, Retailleau, Attal au Sénat - Capital.fr",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVkxVbXhJbHNUYjE5T2lEUVB0b2ZRY3RPZmM4RzI0akpLbHRpeXpTdXpVN2tDZHZoLWhmN2lDSXR1dmU0UzhsZWROQkZnU1Rma29Dd1ZiMDhuZV81WVlsMXpDMWhnOVpYajlhY3dhWWVrVGNCNjhYYUVzUUdsd0w3dWFpS1dPeEJlRmZleFNYY3p2aHQwWmI0SFVERW1TOXJjdGVkWDR1UTE3OVlBOGhQWjVpaVhyVVB0R2tIR3N4ZVEtWmdJR3liNjFJeHBHNnVoa29ZTVpVTU5rX3J6bHpTNjdRSnJIcDhVRDdmTFFyWEVlMkVlVXEzckZYT3NlbTJ5VFBpbXJ4b1dxa1p0aml2ZExpa3g5dw?oc=5",
+      "source": "Capital.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgJBVV95cUxPVkxVbXhJbHNUYjE5T2lEUVB0b2ZRY3RPZmM4RzI0akpLbHRpeXpTdXpVN2tDZHZoLWhmN2lDSXR1dmU0UzhsZWROQkZnU1Rma29Dd1ZiMDhuZV81WVlsMXpDMWhnOVpYajlhY3dhWWVrVGNCNjhYYUVzUUdsd0w3dWFpS1dPeEJlRmZleFNYY3p2aHQwWmI0SFVERW1TOXJjdGVkWDR1UTE3OVlBOGhQWjVpaVhyVVB0R2tIR3N4ZVEtWmdJR3liNj",
+      "publishedAt": "2026-12-02T09:29:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     },
     {
-      "title": "Sondage exclusif pour Politico Présidentielle 2027 : David Lisnard se place en troisième homme, devant Édouard Philippe - Cluster17",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVVkaE1TcmMwVGdqck5nTjRKUlhVQUYyUkZLLVpfb20zUUQ0SzBkSXBqMm5EX1VGOTdoYnhpZlMzc003V0JrMllnRlAyRHB6U1g5VUxGQVNCbmdDUTQ0MTVYWEhHRGFHVWRjM3BHQnpXU2tLUThhR1QtazNpVm0yWnEzWnpVRWpCSlNxZXI4R1BxYXVmaUR3cUtPSGRiZThPOV9fXzV6eHppaUQ3ZUxVbzdQeGstbjVuazduMzFiZzc5UHVmT250eVJlYldTR2ZIcHQwRHp3?oc=5",
-      "source": "Cluster17",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVVkaE1TcmMwVGdqck5nTjRKUlhVQUYyUkZLLVpfb20zUUQ0SzBkSXBqMm5EX1VGOTdoYnhpZlMzc003V0JrMllnRlAyRHB6U1g5VUxGQVNCbmdDUTQ0MTVYWEhHRGFHVWRjM3BHQnpXU2tLUThhR1QtazNpVm0yWnEzWnpVRWpCSlNxZXI4R1BxYXVmaUR3cUtPSGRiZThPOV9fXzV6eHppaUQ3ZUxVbzdQeGstbjVuazduMzFiZzc5UHVmT250eV",
-      "publishedAt": "2026-11-30T11:01:11.000Z",
+      "title": "Autour de Larcher, un dîner entre les prétendants du centre et de la droite qui n’a fait qu’acter des “divergences” - Le Nouvel Obs",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRUVwQTNMZ2RTS0pKTHZaNUhXU1ItdmQ3S1d4Z3Q2dk5NNmthNTRwcFllOXk0NjhHTzB4Unc1VFQxSkUyR3B6U0x2aGFueUNUVUR4Vy10UkpIN01vVS0xSXFMcGk1SzA0NktxVkxwQ181ZFVfekpKZG9IQzJ5T1ZQZ2g0OEFOeUNLUkNDekxtNU9BOW5PeHdFR2dyMmJ5N0JONkdnSVRVa2NBZE0zX3JLNzcwYmJIcGlnZFBYUklVWmZiLVg4eGhTWll5OENWN3JqV1lVeVA1N3Rqb2NKdVZIMEc2U2hMbllOVGJ5TUdPcl9lZ2lhTFc4amFwdlJhU3FSdGc?oc=5",
+      "source": "Le Nouvel Obs",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxQRUVwQTNMZ2RTS0pKTHZaNUhXU1ItdmQ3S1d4Z3Q2dk5NNmthNTRwcFllOXk0NjhHTzB4Unc1VFQxSkUyR3B6U0x2aGFueUNUVUR4Vy10UkpIN01vVS0xSXFMcGk1SzA0NktxVkxwQ181ZFVfekpKZG9IQzJ5T1ZQZ2g0OEFOeUNLUkNDekxtNU9BOW5PeHdFR2dyMmJ5N0JONkdnSVRVa2NBZE0zX3JLNzcwYmJIcGlnZFBYUklVWmZiLVg4eGhTWl",
+      "publishedAt": "2026-12-01T14:01:19.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-01T12:24:20.110Z",
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "\"Plusieurs gueulantes\" de Gérard Larcher n'auront pas suffi: aucun accord en vue pour Lisnard-Philippe-Attal-Retailleau - RMC",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSzVYYXN0cEYtcHphU2pMTmp6ckRWU3RnX2ROMDdySzBaOHRxMFI3dEFndVkzLXcweUwwNnJVX29pSHkxM244a092MHpiUVBxLW9jQXZ4QUNvb3JMV0o4c3VKX3lWSDFLTFNXTkpvYUZKNzFXeGJZR2FmZDNfenpxOFdnQXVneVJCMjZMOXNfQW5lcTNzMzJCNnVWTTN6bEtrUi1MeHZVVWU1cDg0Y0tlaDJIT3diRnRLUzg1UGJnMkE1bWlJRWlpVjZCbEk5SDNyU0tnanFJMTNHNVRXUlNSaElXS1BYN1hnNEpZbGJyaGw2UVduZ0dMNUNwQ19OdTBvbEFBbUtHeFh6TjBO?oc=5",
+      "source": "RMC",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxPSzVYYXN0cEYtcHphU2pMTmp6ckRWU3RnX2ROMDdySzBaOHRxMFI3dEFndVkzLXcweUwwNnJVX29pSHkxM244a092MHpiUVBxLW9jQXZ4QUNvb3JMV0o4c3VKX3lWSDFLTFNXTkpvYUZKNzFXeGJZR2FmZDNfenpxOFdnQXVneVJCMjZMOXNfQW5lcTNzMzJCNnVWTTN6bEtrUi1MeHZVVWU1cDg0Y0tlaDJIT3diRnRLUzg1UGJnMkE1bWlJRWlpVj",
+      "publishedAt": "2026-12-01T14:01:20.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "France Elections - Daily News-Record",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc05tSGZkYmhDd0tFQ1BNMlBYRDZpX3hJU3IwSGszdTMzaUdMYTh6dGNTMjVFX24tejFWajB2SFN3eUJQbmtLWFprV0JFTHJqMVMwSHctNjk0LUt4UXRrbUsyMWxhTW5PNm8tMnp6V21UcHdlRC1qX0kyb3NRWFIzdjc1MUx0RmJoSXNqejdjZVpaRjZmbkoyRGh3bmxNaTFIVXRuOGJCN3hyUjNhN1RJQzZwbDNMTDZqRUVxQ3NR?oc=5",
+      "source": "Daily News-Record",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPc05tSGZkYmhDd0tFQ1BNMlBYRDZpX3hJU3IwSGszdTMzaUdMYTh6dGNTMjVFX24tejFWajB2SFN3eUJQbmtLWFprV0JFTHJqMVMwSHctNjk0LUt4UXRrbUsyMWxhTW5PNm8tMnp6V21UcHdlRC1qX0kyb3NRWFIzdjc1MUx0RmJoSXNqejdjZVpaRjZmbkoyRGh3bmxNaTFIVXRuOGJCN3hyUjNhN1RJQzZwbDNMTDZqRUVxQ3NR?oc=5\" target=",
+      "publishedAt": "2026-12-02T12:43:04.000Z",
+      "lang": "en",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "France Elections - Goshen News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzBVcWlHNHdHbkJqV1VScVZlZzVzY0pYN1daWmhRM3hrY1NjSUpSWHhYN1h1RzZOOVhwYUF5Z1V5cVZWTmY3eVV1R0pjeHFLcFdiNmVhY1pmR19mcjVYMEY0R1Babmw4WkhVelJTVDFkaHk4dXlhUS1FYVRRMnRNektkQjgxVDlGWEh4aVI2Z1RqNnBnUXVza1AybTVfSkt1dU83WWpGa0lVdVZ6bFNJ?oc=5",
+      "source": "Goshen News",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzBVcWlHNHdHbkJqV1VScVZlZzVzY0pYN1daWmhRM3hrY1NjSUpSWHhYN1h1RzZOOVhwYUF5Z1V5cVZWTmY3eVV1R0pjeHFLcFdiNmVhY1pmR19mcjVYMEY0R1Babmw4WkhVelJTVDFkaHk4dXlhUS1FYVRRMnRNektkQjgxVDlGWEh4aVI2Z1RqNnBnUXVza1AybTVfSkt1dU83WWpGa0lVdVZ6bFNJ?oc=5\" target=\"_blank\">France Elec",
+      "publishedAt": "2026-12-02T12:43:04.000Z",
+      "lang": "en",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "France Elections - The Batesville Daily Guard",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPczhscElfYTFYVWs4ajZydDFkcjZMbDJyOXNCQVp6YkdEbUY5M1VBN0l5OE9RSEhaNkdCSHh4QThEYXdfX1lyRXZrWUNNbEtnRDZ1a05EdDRTbHR2Z1F2VHlJWWExZkNRQ0tnSS12NzVIbWNjS2I0ZHc2Q3VzWXRnZ0M1UDB6SkF5UzZmcVdaOERZTUxTZFluTUJhT3ZVYnBjakpWdVRB?oc=5",
+      "source": "The Batesville Daily Guard",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPczhscElfYTFYVWs4ajZydDFkcjZMbDJyOXNCQVp6YkdEbUY5M1VBN0l5OE9RSEhaNkdCSHh4QThEYXdfX1lyRXZrWUNNbEtnRDZ1a05EdDRTbHR2Z1F2VHlJWWExZkNRQ0tnSS12NzVIbWNjS2I0ZHc2Q3VzWXRnZ0M1UDB6SkF5UzZmcVdaOERZTUxTZFluTUJhT3ZVYnBjakpWdVRB?oc=5\" target=\"_blank\">France Elections</a>&nb",
+      "publishedAt": "2026-12-02T12:43:04.000Z",
+      "lang": "en",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
+      "isNew": true
+    },
+    {
+      "title": "Lisnard, the \"Macron of the Croisette\" who could make it to the run-off - Il Foglio",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEpJOXBOYURZbEdzUEN3WUlVNWlwaXY0czByZWlKeWtuT2VpTFg5NUZGaTAwRVRBR2Q5eUNpbjFsbFJSVEdRaHFSdDdpaWZva2hsb2NDZmZsV2hnY1FTcUYwcWR3N3B5ZTdmZGpHVHktaUtwbTlSREphRFVqTDY4UGpQN28ydUpaTnhTNkJWczJJY3hxb3JHR3N3eW9KZ3BpcHFrN1g1Qk84VjB3ZnFiaHU5YTdJUXQ2SV9vSTZR?oc=5",
+      "source": "Il Foglio",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEpJOXBOYURZbEdzUEN3WUlVNWlwaXY0czByZWlKeWtuT2VpTFg5NUZGaTAwRVRBR2Q5eUNpbjFsbFJSVEdRaHFSdDdpaWZva2hsb2NDZmZsV2hnY1FTcUYwcWR3N3B5ZTdmZGpHVHktaUtwbTlSREphRFVqTDY4UGpQN28ydUpaTnhTNkJWczJJY3hxb3JHR3N3eW9KZ3BpcHFrN1g1Qk84VjB3ZnFiaHU5YTdJUXQ2SV9vSTZR?oc=5\" target=",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "lang": "en",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-02T18:37:31.468Z",
       "isNew": true
     }
   ],
   "stats": {
-    "total": 40,
-    "new": 38,
-    "carried": 2,
-    "media": 40,
+    "total": 65,
+    "new": 61,
+    "carried": 4,
+    "media": 65,
     "agenda": 0,
     "official": 0,
     "coOccurrence": 0
