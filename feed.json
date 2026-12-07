@@ -1,11 +1,26 @@
 {
-  "generatedAt": "2026-12-06T04:21:17.853Z",
+  "generatedAt": "2026-12-07T04:43:36.341Z",
   "persons": [
     "attal",
     "sejourne"
   ],
   "lookbackHours": 48,
   "items": [
+    {
+      "title": "Présidentielle 2027: Édouard Philippe, Gabriel Attal et Bruno Retailleau d'accord pour débattre - BFM",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNR0FDYmJHMGd4RUlpQW9FNjhmWF9sUWRjSjRvNUhKSnhweGxsUUlxbnZuTURIY3hQUTdyd1kyTUlCVE5UT09aa1Bia1hJTlRPd00xdU5kV0N4SFI3ZnBLT2pjQ0Rna0xLb1hzanc1R3IwODRXWnVZS2VWcXNQOVJBcjRQZWxSazlYY2NtenJMOFk1YXFNSWdwUGZ3NTZGNmpTWVlNd3FYcGVrREl2UGhVNG84ZTFnUDVFMk5LV2lEbGdqQ1lrTzVRMk42akVJVFZheUxGQl9CbWNYX0FlNXdYSWNPSXlVTWhRS1ZmUkNGNG5RampQSXBJRWVwSUE1LWRw?oc=5",
+      "source": "BFM",
+      "snippet": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxNR0FDYmJHMGd4RUlpQW9FNjhmWF9sUWRjSjRvNUhKSnhweGxsUUlxbnZuTURIY3hQUTdyd1kyTUlCVE5UT09aa1Bia1hJTlRPd00xdU5kV0N4SFI3ZnBLT2pjQ0Rna0xLb1hzanc1R3IwODRXWnVZS2VWcXNQOVJBcjRQZWxSazlYY2NtenJMOFk1YXFNSWdwUGZ3NTZGNmpTWVlNd3FYcGVrREl2UGhVNG84ZTFnUDVFMk5LV2lEbGdqQ1",
+      "publishedAt": "2026-12-06T13:44:54.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
+    },
     {
       "title": "Dans une vidéo générée par IA, Gabriel Attal, candidat à l'élection présidentielle, souhaite verser 1.000 euros sur un fonds pour chaque enfant pour financer sa retraite par capitalisation - BFM",
       "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOTkxSdGMxbkhjQTlFRFBabHlZTzFjVlVGbnAtVnB6ZlV5b0t3UVpET1U4dWFzdTg2dE1rTGdJdUdRSjNLS0RoMEFtTUhHRUxpQlpwMWdxVGpDSXF3LXlKN0c3dzlDa2szeXNiemhEN1JSR1JYWUdBa2ZrZlJPX1JYRzZEQWdJYXlXS2p1ZVFuTnFyOHYxb1lJNkJ0SmRlVHZldlo0Njd1OGNQRy1qNUFOeC1jUG85X0YtcUxab2x1bVRXTjM1WVlUUVhBRHU2R2xKaUdER3QtNEFBdHVYelFMcFotWWFVbGdMR1pTWERObmNneVgwdXBlVjJDMEIxOWhZRGNRVUIxYnJsTG5iTlNoUDdzV0lGTl9pc3lUclM0bXp0MndsR05Ib0dTYnRpckxVUVpDMjVBWlJ5Yy0tbEs1Y2RCampoQjBUMDlfcnYtZENPQ2YyVGNvaVFvQkI5NzFRTW1QbF9JelpwNG1hNzZuZVViSVhlSUNkLUVidmZoUUpCSzQ?oc=5",
@@ -19,51 +34,66 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-06T04:21:17.853Z",
+      "isNew": false
+    },
+    {
+      "title": "Deux députés macronistes annoncent soutenir la candidature à la présidentielle de David Lisnard plutôt que celle de Gabriel Attal, président de leur groupe à l'Assemblée - franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOeXAydVlJb0tDbVlhanpoV19OaDZ1cjRPR3Q4bGk1cXE3eTI0b25rSDFmQ0Y2dFUzQURlUk4tX0tLRWxtcjFzOU5NeEtOQk5TWXBpME1xcW5GdlBoZ2FfOFJmTTBGb3BEX3RDUXRDX0xZVnlHX2dOTU5JYkZQMkUzS2lqOXRmTTFVd0FpR1UzTU0yUmNZclJTbU1LbXgwU29ucjVmdVhWYWlsbVJfNkZyYnFFVkhiNzg2c3VFN2hUeWR1R2M1LWo3Yzktbk1Tdk1QX2JvZzVCV2FzRDN2NzZRT3B4WGpGVGFjSW54NmgzdnVUZW52MzRmbmdnb2Y3R3ZYR05SWXRoWkhXdGM?oc=5",
+      "source": "franceinfo",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxOeXAydVlJb0tDbVlhanpoV19OaDZ1cjRPR3Q4bGk1cXE3eTI0b25rSDFmQ0Y2dFUzQURlUk4tX0tLRWxtcjFzOU5NeEtOQk5TWXBpME1xcW5GdlBoZ2FfOFJmTTBGb3BEX3RDUXRDX0xZVnlHX2dOTU5JYkZQMkUzS2lqOXRmTTFVd0FpR1UzTU0yUmNZclJTbU1LbXgwU29ucjVmdVhWYWlsbVJfNkZyYnFFVkhiNzg2c3VFN2hUeWR1R2M1LWo3Yz",
+      "publishedAt": "2026-12-06T08:50:48.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
       "isNew": true
     },
     {
-      "title": "Présidentielle 2027 : après Édouard Philippe et Gabriel Attal, David Lisnard sera l’invité de « L’Heure de vérité » sur France 2 - Le Parisien",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOcmxtOXQ0VFpuZE1KNUtXeUZHSkFhVEJMM29BbmhISzgzZmFnQkxWTEFVeGNGMFNsa2EyR0lQM1FmNnc0M1FOakhZQ0lnNEdjeGFicDBvb2hLWDRZU2FuT0dlVzhYMVZuMzRMenM2Mnc3M0RWdDMwSjhVSUdSdUtCR0dzdGR4T0EyV01BdnI4MTVCU3hGNEZwQ0RKQk5WVVIyWkhyWHBQTVpCU0Q2X1B0N2dPY2JoVVlTWUM2dUI2TzVmdGl3UENqNlNMZUVRd1RrTXhNVjNlNXVKenRmOU1aZVFocC1UR3ZiMEZiSzI0NThmblR3ZlBPbk5OX2ZzdjE2VDRlMndoMjZ0LVhTdjVqRHhsSW5oZnA3NWs0NmhkTEFfejRvTk9paHVtdW9jVml1TXBmTWdoSQ?oc=5",
-      "source": "Le Parisien",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwJBVV95cUxOcmxtOXQ0VFpuZE1KNUtXeUZHSkFhVEJMM29BbmhISzgzZmFnQkxWTEFVeGNGMFNsa2EyR0lQM1FmNnc0M1FOakhZQ0lnNEdjeGFicDBvb2hLWDRZU2FuT0dlVzhYMVZuMzRMenM2Mnc3M0RWdDMwSjhVSUdSdUtCR0dzdGR4T0EyV01BdnI4MTVCU3hGNEZwQ0RKQk5WVVIyWkhyWHBQTVpCU0Q2X1B0N2dPY2JoVVlTWUM2dUI2TzVmdGl3UENqNl",
-      "publishedAt": "2026-12-04T12:07:44.000Z",
+      "title": "Présidentielle : le député d'Eure-et-Loir, Guillaume Kasbarian quitte le camp de Gabriel Attal pour rallier David Lisnard - Radio Intensité",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZVBwQkx0SHVSYXdqMHZ3ZFZoVmx5OWIybGVmYUhvdkZWUTZSdDNNUDhIMlFKdmFvRkZKYklqRUhrUWtYMUJsOGxTWEU2Wk03T1ROZUFEUjk5NzRhODQ1UUdoS3Q2em1YZlM5OUJNU3ZEclpHSXAxUW5zYmlsVi0wUlo2V3luLTk4T3pnYlV3SndIOFI1R25Cel83aExDMno1VEUtalZhcW9ncFR3Z3U0eWdfUFgxUzZfU09mUGtTRFg1cDJ6TUlqNkhmczdQaWRxNkhhaUVFaVVMVGJN?oc=5",
+      "source": "Radio Intensité",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZVBwQkx0SHVSYXdqMHZ3ZFZoVmx5OWIybGVmYUhvdkZWUTZSdDNNUDhIMlFKdmFvRkZKYklqRUhrUWtYMUJsOGxTWEU2Wk03T1ROZUFEUjk5NzRhODQ1UUdoS3Q2em1YZlM5OUJNU3ZEclpHSXAxUW5zYmlsVi0wUlo2V3luLTk4T3pnYlV3SndIOFI1R25Cel83aExDMno1VEUtalZhcW9ncFR3Z3U0eWdfUFgxUzZfU09mUGtTRFg1cDJ6TUlqNk",
+      "publishedAt": "2026-12-06T10:29:47.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
     },
     {
-      "title": "Présidentielle 2027: Gabriel Attal appelle à \"tenir tête aux États-Unis\" sur l'IA, Marine Le Pen veut des \"puces souveraines\" - BFM",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPa0tCcmJ0RU9VYVJWSlpEa21oUi15eUVhRHpkd2JjVW5VZWk1T0VKbnAxd1RiM2FKMnIzb2pxLVk4YnNWTnhqZEZMYUYwNlpkTWNSMFZYeHJvU0VyQnZTZ0RKbE5JMTFwd1JjNUdCOFZFNVhtRmdQaGhoeDBYeDBseHRzV2VoU1BtVGJsaGFCcXR1Z241a25CcnFDdGl1eDdjbmwyYW9aVF9QZEJEcjRUS3A0clRwdmNwR1IydUt3Nzl1aHZYbm1RaG1fcFRTMmlzMS05UjItQnh2dm91eGNibkNmdThDWlIxYkljZEpSN1h1bjQ0blV4akhvdk9IbzRNZ2xxdEZveEFsOFFobkMwRkI1aGNvLW9BTEUxTXk0d1dENWJvWl9HTHV3aw?oc=5",
-      "source": "BFM",
-      "snippet": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiqwJBVV95cUxPa0tCcmJ0RU9VYVJWSlpEa21oUi15eUVhRHpkd2JjVW5VZWk1T0VKbnAxd1RiM2FKMnIzb2pxLVk4YnNWTnhqZEZMYUYwNlpkTWNSMFZYeHJvU0VyQnZTZ0RKbE5JMTFwd1JjNUdCOFZFNVhtRmdQaGhoeDBYeDBseHRzV2VoU1BtVGJsaGFCcXR1Z241a25CcnFDdGl1eDdjbmwyYW9aVF9QZEJEcjRUS3A0clRwdmNwR1IydUt3Nzl1aH",
-      "publishedAt": "2026-12-04T15:24:30.000Z",
+      "title": "Présidentielle 2027: l'ancien ministre macroniste Guillaume Kasbarian annonce soutenir David Lisnard - Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSHhHemdhUWdKOVZ4SHJxcVU2MXpyT1plNktRQ1IyMzcyZktYTWh5YkxyOXhSUDJnMGgyd1NQYkJxRHlPSTVrY3NpckFaV0NjaEw2T19TeENrdEZJM0xuajAwVVVvVnE0MGc2akxmZ2dkbVB0ajNZNHNZSFNfZUFuMWxWNUZJbTJOdXFSY0VYbmdtQQ?oc=5",
+      "source": "Yahoo Actualités",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQSHhHemdhUWdKOVZ4SHJxcVU2MXpyT1plNktRQ1IyMzcyZktYTWh5YkxyOXhSUDJnMGgyd1NQYkJxRHlPSTVrY3NpckFaV0NjaEw2T19TeENrdEZJM0xuajAwVVVvVnE0MGc2akxmZ2dkbVB0ajNZNHNZSFNfZUFuMWxWNUZJbTJOdXFSY0VYbmdtQQ?oc=5\" target=\"_blank\">Présidentielle 2027: l'ancien ministre macroniste",
+      "publishedAt": "2026-12-06T10:19:15.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
     },
     {
-      "title": "Canon français: \"Est-ce qu'on doit interdire ce type de banquet ? Bien évidemment que non\", déclare Jean-Charles Orsucci, porte-parole de Gabriel Attal - Orange Actualités",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNb0NRYVNpSllMYU9Nd2RYUHNPUHBReW92Sm1vUzZuc0N2TkRuLUNGeDFFX21LcHYzOW5oZXNRMV9OWWIyRXZITnRNbUg5M0cyaGFVdEF6VEhRY1JUTU4wbnJZejF3TlhHOWZITFdVY3ZGbF84YV9CaU5YMWFSQUExQzJaellJa0ZSbVJ4anoxdGNGeUpzMS05Z2t5NFZCbFBGR3QzN0pmSFB4NFNkNUlWdHJTazlvYXRCUExYb1p3cHlWZ3hfbjVBaFdZdTRsY2w3bjFmZTBodkFBLTc1QUFBSmduazZfZXZTNmRqa2Y0OWxaVVphUTI0UVh6SndBTFdLV1BpLWZwZV85eVRYZUlsU1F6aU5EM1o3dUUySEppamRDM2NzQWhWcTBMeVg?oc=5",
+      "title": "Présidentielle 2027 : Glucksmann à l'épreuve de son premier grand meeting - Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPME51ZlB5LWxqTnUxWkZwT2hGb3BIei1DYTE2NkpiRV9aV2N0eG9WMWJBbWtJV3NKWlN3UUpoNk1PLUItWmd4MzNjOVFCYUEwNzAzTm9SbnB0ZmtGbTY3V0RPWTNmSDlmT04wOFQzbGN3Y3FCMUtvOEpnSFNpRmZhWTl4amlnMVRHdGI0WUJfZW9ndWZWdmJoczhYbWEtR21CeUhHdVU4eEt0Z1hHWU5DUnRKZGZGWkllY0dsLVhQaURfWnl5dWlTUmpvWQ?oc=5",
       "source": "Orange Actualités",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirAJBVV95cUxNb0NRYVNpSllMYU9Nd2RYUHNPUHBReW92Sm1vUzZuc0N2TkRuLUNGeDFFX21LcHYzOW5oZXNRMV9OWWIyRXZITnRNbUg5M0cyaGFVdEF6VEhRY1JUTU4wbnJZejF3TlhHOWZITFdVY3ZGbF84YV9CaU5YMWFSQUExQzJaellJa0ZSbVJ4anoxdGNGeUpzMS05Z2t5NFZCbFBGR3QzN0pmSFB4NFNkNUlWdHJTazlvYXRCUExYb1p3cHlWZ3hfbjVBaF",
-      "publishedAt": "2026-12-05T22:34:33.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPME51ZlB5LWxqTnUxWkZwT2hGb3BIei1DYTE2NkpiRV9aV2N0eG9WMWJBbWtJV3NKWlN3UUpoNk1PLUItWmd4MzNjOVFCYUEwNzAzTm9SbnB0ZmtGbTY3V0RPWTNmSDlmT04wOFQzbGN3Y3FCMUtvOEpnSFNpRmZhWTl4amlnMVRHdGI0WUJfZW9ndWZWdmJoczhYbWEtR21CeUhHdVU4eEt0Z1hHWU5DUnRKZGZGWkllY0dsLVhQaURfWnl5dWlTUm",
+      "publishedAt": "2026-12-06T13:53:11.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-06T04:21:17.853Z",
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
       "isNew": true
     },
     {
@@ -79,36 +109,141 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-06T04:21:17.853Z",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "Présidentielle : Prisca Thevenot à Pau pour l’opération renaissance de Gabriel Attal - La République des Pyrénées",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSDgwNmJiU05mWE5NbTJINTh0d1hjd09abzZxYlRMODZIMUxvXzhLRGtxRVNsX0hWakNJUFcxSUhmcWdDQXNKei1QR0dMZnFwcWhzUnpOSWM2b21KV0QtMC12M3dzSUQ0NlRqTW1KUEZqNmtmSWIwYUtaMTE5eldhc1NTeXVWTWl4Y0NhRFh4SWl4VVp1ZEZVU3hORkkxQ0lCMExseERnT0lGZXY3RTVDZGRIQm81MWNaMldBRFlwYlEtSy1kaVl3OGZTVHFaZy1ZM0kteXNvUHdfcTct?oc=5",
-      "source": "La République des Pyrénées",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSDgwNmJiU05mWE5NbTJINTh0d1hjd09abzZxYlRMODZIMUxvXzhLRGtxRVNsX0hWakNJUFcxSUhmcWdDQXNKei1QR0dMZnFwcWhzUnpOSWM2b21KV0QtMC12M3dzSUQ0NlRqTW1KUEZqNmtmSWIwYUtaMTE5eldhc1NTeXVWTWl4Y0NhRFh4SWl4VVp1ZEZVU3hORkkxQ0lCMExseERnT0lGZXY3RTVDZGRIQm81MWNaMldBRFlwYlEtSy1kaVl3OG",
-      "publishedAt": "2026-12-04T17:41:19.000Z",
+      "title": "Présidentielle : l'étonnante stratégie anti-Gabriel Attal d’Edouard Philippe - l'Opinion",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZnNFNTd2bTk2bUhvNVJ5cEFDVlY4ZmJYN0RyVFNTVXdvRzNna3A5TlA2TEpPUUhnajJReUNkcmtEdXN0SnVuQXU3T21BMHF3ZFhnXzMtZTlyVTQ1VXBqZ3EyZkpmTjVIX3laQW9lM1c4d2FIbEtLQnNhOXlicEhVRE05ckhlY0VMbmhrRTBqNWdxRDEweXRuemEybTRWbTJGNmtNVkJTbw?oc=5",
+      "source": "l'Opinion",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOZnNFNTd2bTk2bUhvNVJ5cEFDVlY4ZmJYN0RyVFNTVXdvRzNna3A5TlA2TEpPUUhnajJReUNkcmtEdXN0SnVuQXU3T21BMHF3ZFhnXzMtZTlyVTQ1VXBqZ3EyZkpmTjVIX3laQW9lM1c4d2FIbEtLQnNhOXlicEhVRE05ckhlY0VMbmhrRTBqNWdxRDEweXRuemEybTRWbTJGNmtNVkJTbw?oc=5\" target=\"_blank\">Présidentielle : l'ét",
+      "publishedAt": "2026-12-06T11:50:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-06T04:21:17.853Z",
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
       "isNew": true
     },
     {
-      "title": "Sur ses réseaux, Gabriel Attal, s'est amusé à générer des images de lui en train de distribuer des billets à des bébés - Le Dauphiné Libéré",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNaFd1TENFdkc1OW0xT0RONWhISnZtd3NVRTdnVVR1YkF1TE9CNUFwVjN5UUd5Z29Vdl9Fd0gxVU1FNHp0OVBkYVZZSnhOUkhELTkxWUgxYjY2WW44eHlmN0h1UEM5WXM1VDFvQmZHU054LVlyRmlfaHRQejN5U3VfaDczMnAxUmtlVFRkTEJSUjQxeEJ6LUNPQmlMUUpNUTd2anFDMHZqT2hlaWRqc3dtZ1FPVnRVdW1jcG83X1NTMmpRX0ZTNGpWOGJHWEtfSmhManI4eG1DbFJ6ZXlycDlUY19DNFRnVWJnLWRGSlVSb1VGZEhlVTdWQmZoWS1FQnhhbHZ2MA?oc=5",
-      "source": "Le Dauphiné Libéré",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxNaFd1TENFdkc1OW0xT0RONWhISnZtd3NVRTdnVVR1YkF1TE9CNUFwVjN5UUd5Z29Vdl9Fd0gxVU1FNHp0OVBkYVZZSnhOUkhELTkxWUgxYjY2WW44eHlmN0h1UEM5WXM1VDFvQmZHU054LVlyRmlfaHRQejN5U3VfaDczMnAxUmtlVFRkTEJSUjQxeEJ6LUNPQmlMUUpNUTd2anFDMHZqT2hlaWRqc3dtZ1FPVnRVdW1jcG83X1NTMmpRX0ZTNGpWOG",
-      "publishedAt": "2026-12-05T16:37:49.000Z",
+      "title": "Présidentielle 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau d’accord pour un débat devant des parlementaires - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNY0pRdXVvYnNqUlZvRnRnWDBLVEt6QmR6MXNTNDVQbGlHN0ZZWDRfT2hBeTZqaWdGNUVWQW43Y2ZhV2x2OWtQRE12YjFtSWt3elM0ZUkyeS1mczhyMXByY3pwQ2FOcjY4bXBhZUJJX2Q2eEw0WThqTG9PZU9LbXRINUVUWHNRZVc1elNhekRTMlY4SWxEYkJ2Y0JqY3Fma0E5UzdNM2JMak9QVzFESzdJLUVpb2FpSTdpU2xnOHlQbGFRZXpaYkEtMWtUNldINUlLUG0tOVhxYzBXTXNibGlZajNzdHVDV2haRE9XVV9WdXE0UjhLcG1FTEtrTW1PaUx5c1hubFFiNi1VNnJxeVVnTVJWSzBDSkFxY2JFSXhpYTlrVGhFeXkxV01iWmF5VUZZREFz?oc=5",
+      "source": "Ouest-France",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiswJBVV95cUxNY0pRdXVvYnNqUlZvRnRnWDBLVEt6QmR6MXNTNDVQbGlHN0ZZWDRfT2hBeTZqaWdGNUVWQW43Y2ZhV2x2OWtQRE12YjFtSWt3elM0ZUkyeS1mczhyMXByY3pwQ2FOcjY4bXBhZUJJX2Q2eEw0WThqTG9PZU9LbXRINUVUWHNRZVc1elNhekRTMlY4SWxEYkJ2Y0JqY3Fma0E5UzdNM2JMak9QVzFESzdJLUVpb2FpSTdpU2xnOHlQbGFRZXpaYkEtMW",
+      "publishedAt": "2026-12-06T15:14:19.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-06T04:21:17.853Z",
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle : Édouard Philippe, Gabriel Attal et Bruno Retailleau d'accord pour un débat, silence de David Lisnard - ici.fr",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ2x2bUxLandHeTZfMXFvZVYxYm5CbkhNZTZTUk11X0NMck1NclNSYndoOGhERzdCYXlzSFdVWWNNaU1YUnV3V2lUaXBWUUFVNHhIdGlheVFnVVQxTWFWaFpNSDBjUTRBM1BTMERhaHdkdVZLY1J1clh3RUk5MHlIVzFqUUhfbTJRZlpETE1xNl9aSk1FZG8tQnQ3a2tKTzZQRWFiY0d0bDBUQ1UwZlBUY1otUlZEVEtsYXUyeFdBcE9XMl9Pa1RoZEs0dk1ma1pPakdpOVI5eTRvT2lPMkhjUk1SV3FRTmlUbVN0eg?oc=5",
+      "source": "ici.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ2x2bUxLandHeTZfMXFvZVYxYm5CbkhNZTZTUk11X0NMck1NclNSYndoOGhERzdCYXlzSFdVWWNNaU1YUnV3V2lUaXBWUUFVNHhIdGlheVFnVVQxTWFWaFpNSDBjUTRBM1BTMERhaHdkdVZLY1J1clh3RUk5MHlIVzFqUUhfbTJRZlpETE1xNl9aSk1FZG8tQnQ3a2tKTzZQRWFiY0d0bDBUQ1UwZlBUY1otUlZEVEtsYXUyeFdBcE9XMl9Pa1RoZE",
+      "publishedAt": "2026-12-06T10:08:43.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle : Édouard Philippe, Gabriel Attal et Bruno Retailleau d’accord pour débattre en janvier, David Lisnard joue la montre - lanouvellerepublique.fr",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdzRLd04zNk42T0xRX1JpYmlkdVpXQl9mdHZRWWFDWHYxMEh0ajJGVTRtVk1FV0dqaThxUUdvM3lPc2dwY2tjWkc2RFZQQ0tlaG4yb3l3TDJfa1c3S1lMaEl4ZTFVaGJGZ0FOelNreXJfd01rZXJKc0lFZnRwYlJiYUh4SEl6eG9Ha09TUzBuTENZOVBLTmxGWGd0RDRPbk1HcnhLUlVsd3d2RnA2V29naTZ6LTVuSWdNY2sxOFBLQkFWOVNIcVEzNm5LOHp0U2F5Ym8zQUVaMGdVS2JPQzRHVVRIcEhTRlY4WjlBNS1BS2l4NnJ5MGt2SW9oYWtBZkxzWU9qVXJqdkNwR1ozQ2tOWkZ3?oc=5",
+      "source": "lanouvellerepublique.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgJBVV95cUxNdzRLd04zNk42T0xRX1JpYmlkdVpXQl9mdHZRWWFDWHYxMEh0ajJGVTRtVk1FV0dqaThxUUdvM3lPc2dwY2tjWkc2RFZQQ0tlaG4yb3l3TDJfa1c3S1lMaEl4ZTFVaGJGZ0FOelNreXJfd01rZXJKc0lFZnRwYlJiYUh4SEl6eG9Ha09TUzBuTENZOVBLTmxGWGd0RDRPbk1HcnhLUlVsd3d2RnA2V29naTZ6LTVuSWdNY2sxOFBLQkFWOVNIcVEzNm",
+      "publishedAt": "2026-12-06T10:28:25.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
+    },
+    {
+      "title": "Fin du 49.3 avec Raphaël Glucksmann : \"C'est une erreur, il doit exister\", estime Patrick Vignal, conseiller politique de Gabriel Attal - BFM",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQUVhfZ1o1M2h2bkpzejc4amZhQzBBQzVnWG41QzVZVENIam9PejYyS1ZVTW02ejFjU2JFSzV5VWNHcUVJb1FtaV9xclN5V1liZmJ2SkNyYTI4MkJUeV9IT1ZGemQ0djNQcHB1ZUQ0MHI3aV92QTRMY0o2VmVwLXJrbXl3cWxOb3E0U0ttRWJjOU9WRml3Tm52RzFxZjRjSDJzQmUzdTlYcDJ5S25laUVlZkNaUkNGSVpZeF8wTjJYeXcwZThMQ21rNlp5aFU3c3hKa1VrV2JFcUdNQzlxRlJCNmZIS205Z19SdndZb3Q2WTlBVHJTQ2tFYk5WVUtUdV8yalQxTXVtSDJGbE10N0hVTXFsYlF4a1BFRU92dFNFQjBqeTdGTldpQmVQQTI4OUZPdnpsbHZRSQ?oc=5",
+      "source": "BFM",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwJBVV95cUxQUVhfZ1o1M2h2bkpzejc4amZhQzBBQzVnWG41QzVZVENIam9PejYyS1ZVTW02ejFjU2JFSzV5VWNHcUVJb1FtaV9xclN5V1liZmJ2SkNyYTI4MkJUeV9IT1ZGemQ0djNQcHB1ZUQ0MHI3aV92QTRMY0o2VmVwLXJrbXl3cWxOb3E0U0ttRWJjOU9WRml3Tm52RzFxZjRjSDJzQmUzdTlYcDJ5S25laUVlZkNaUkNGSVpZeF8wTjJYeXcwZThMQ21rNl",
+      "publishedAt": "2026-12-06T22:57:22.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 - sondage : David Lisnard dépasse Édouard Philippe et Gabriel Attal et talonne Jean-Luc Mélenchon dans cette vaste enquête d'intentions de vote - ladepeche.fr",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQUzJySzRpU1o5cDNlS216YmtVblA0bGpqRklMbGJ5TGJYVVRqZGRIdXNGSlZEM1BrRG9DYnVYaThQbVBlUERtelVjakhIbEZHMmd3cElSREJKbFFSOHVrOFg0b2R2SG0wNGlQdDc2aTlQWG9ENmtyRHFVTTB6aURyLTJwWG1FdXFnZUdFWFp3ZWx5MVJ4SW1LR3BKTHpZeW5WSnl5TXJPTTZtT2RBemYzSDE5U3NIaGpVUTRubmpJWUZ1X1Y4RE9rcG51QVJMeFFzMVAzWENnRkVlOEw3Vl9jLUQ0MWVmdXZKbnNrZUNoSHY2OWg0NFUwUFEyZEtrUXB0V0FaU3k0WmM0ck9GUjBVNlRWWnFXdlR6bWtiUlh6V29fLVQwVUE?oc=5",
+      "source": "ladepeche.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipgJBVV95cUxQUzJySzRpU1o5cDNlS216YmtVblA0bGpqRklMbGJ5TGJYVVRqZGRIdXNGSlZEM1BrRG9DYnVYaThQbVBlUERtelVjakhIbEZHMmd3cElSREJKbFFSOHVrOFg0b2R2SG0wNGlQdDc2aTlQWG9ENmtyRHFVTTB6aURyLTJwWG1FdXFnZUdFWFp3ZWx5MVJ4SW1LR3BKTHpZeW5WSnl5TXJPTTZtT2RBemYzSDE5U3NIaGpVUTRubmpJWUZ1X1Y4RE9rcG",
+      "publishedAt": "2026-12-06T19:36:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau ont donné leur accord pour un débat - La Voix du Nord",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWXA0NWNMbkxWcFNnRVhrTV9qQzZ4VmpwTjRrYl9DYlhfS0NUTktBRHFJQTR3bGtGdy1XdXVLbHU1b3Q5QVZraU1BZjJVSl9fdl9hQ1REd0hsZ3hkc3cwcGc5T1BfczZ1UDduTHhjek1kZ0VnX0RDa2ZHNXBManJTSHNGNl9PenkwOGx0TnRoVWdFaHhFQmU0M3c5YjVuWGVSTVF2ODB6Q0NUdk1EUmFYOEJjaGtJUEdMcFJON2tyRjlxZDliZEMya2tROEx1QXJY?oc=5",
+      "source": "La Voix du Nord",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWXA0NWNMbkxWcFNnRVhrTV9qQzZ4VmpwTjRrYl9DYlhfS0NUTktBRHFJQTR3bGtGdy1XdXVLbHU1b3Q5QVZraU1BZjJVSl9fdl9hQ1REd0hsZ3hkc3cwcGc5T1BfczZ1UDduTHhjek1kZ0VnX0RDa2ZHNXBManJTSHNGNl9PenkwOGx0TnRoVWdFaHhFQmU0M3c5YjVuWGVSTVF2ODB6Q0NUdk1EUmFYOEJjaGtJUEdMcFJON2tyRjlxZDliZEMya2",
+      "publishedAt": "2026-12-06T18:01:19.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau d’accord pour débattre - Sud Ouest",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVlNPOWRENFVGUTkwSDRiM3ZXUmgzbFMyNGpXREl6QWQ4VkpVb0l3M19DQ2VBYUw3Rl9MZk9jRmFQYmwzMDBjTjJjRmxDZkdRM2xac0lLS2ZFcXBjeUNOQ21vLXhDRVZRSkp0ek9wTHA5MWR4ODd5X0lRdjlfa2cxbXdqNThJSmRzTW9HQ1U1Y2t0RFdPSklZZ05uZFB6T1d4eDY1MzdUY3BMTzI5QW8zSlhrOEdhYXM3Sm9hX0VvVjVaMFZvcjBLOTFEZkhJRl93UEtfNW12Yy1GSXFSUlVoVXhfSmJYSEV6bW1j?oc=5",
+      "source": "Sud Ouest",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVlNPOWRENFVGUTkwSDRiM3ZXUmgzbFMyNGpXREl6QWQ4VkpVb0l3M19DQ2VBYUw3Rl9MZk9jRmFQYmwzMDBjTjJjRmxDZkdRM2xac0lLS2ZFcXBjeUNOQ21vLXhDRVZRSkp0ek9wTHA5MWR4ODd5X0lRdjlfa2cxbXdqNThJSmRzTW9HQ1U1Y2t0RFdPSklZZ05uZFB6T1d4eDY1MzdUY3BMTzI5QW8zSlhrOEdhYXM3Sm9hX0VvVjVaMFZvcjBLOT",
+      "publishedAt": "2026-12-06T10:00:47.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : deux députés macronistes rallient David Lisnard, un camouflet pour Gabriel Attal - Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWXRXdUlyUkVIYU11NkgwbVdKNGU3WHcwZ2kyQTAzbjZNd25lZ0RTQ2xKRUVsSVhEWmtuMXZuN3pqeDYyVDR1bHBiSHJPYW1kSnhMZUQ1dzNtQWtTQVJBbDFCU3JqYi05MHBIbDdobThTVzZ0eWpSVEs1ZTRWQnpPRlFidmgzbWk2V0RyOFJCM1ppY0hJck9IVFYzMWUzTGFJZlJzRUJGOWtjbXA5bFdmRjZwaEY5cVhaV2phSkp5eEpWNWZmZ3Nkb2lTWG5JWkJVbmJiSnd6VExFLUQ1MVN4MjlweldXREdOdF9UbEVpZ1RYTlJpYThodmdNUWlyUUNCNUdYVw?oc=5",
+      "source": "Orange Actualités",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxNWXRXdUlyUkVIYU11NkgwbVdKNGU3WHcwZ2kyQTAzbjZNd25lZ0RTQ2xKRUVsSVhEWmtuMXZuN3pqeDYyVDR1bHBiSHJPYW1kSnhMZUQ1dzNtQWtTQVJBbDFCU3JqYi05MHBIbDdobThTVzZ0eWpSVEs1ZTRWQnpPRlFidmgzbWk2V0RyOFJCM1ppY0hJck9IVFYzMWUzTGFJZlJzRUJGOWtjbXA5bFdmRjZwaEY5cVhaV2phSkp5eEpWNWZmZ3Nkb2",
+      "publishedAt": "2026-12-06T15:21:46.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
       "isNew": true
     },
     {
@@ -124,6 +259,51 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-06T04:21:17.853Z",
+      "isNew": false
+    },
+    {
+      "title": "Présidentielle 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau d’accord pour débattre - Le Télégramme",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS3J4NGNseThxRkFGQ2wzRU4zMEJ4WUwwM1NJZWhmY0VFRmEzX0NzelVBYUFxNk5UOW1VQldFTHJFMGl6OGQzMHFJRm5EbHo4RHktYmx3U3BmYi1lX2VlTTBRM2hxcmRPZF9iNmhJcUxNSGRwTEJQRzRwdDktY3VxcHJFeTI3Y1lTdnNJQjJGYmtRRzBZRTFVMjc1NHpOck54cDc1bU52T2hzNVhwUEtpTFhUcUVXYXRoN01xNHJMN1gydnY4QUlELVVkSzdJYm54S0RLbWpB?oc=5",
+      "source": "Le Télégramme",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNS3J4NGNseThxRkFGQ2wzRU4zMEJ4WUwwM1NJZWhmY0VFRmEzX0NzelVBYUFxNk5UOW1VQldFTHJFMGl6OGQzMHFJRm5EbHo4RHktYmx3U3BmYi1lX2VlTTBRM2hxcmRPZF9iNmhJcUxNSGRwTEJQRzRwdDktY3VxcHJFeTI3Y1lTdnNJQjJGYmtRRzBZRTFVMjc1NHpOck54cDc1bU52T2hzNVhwUEtpTFhUcUVXYXRoN01xNHJMN1gydnY4QUlELV",
+      "publishedAt": "2026-12-06T10:15:24.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau d’accord pour un débat devant des parlementaires - maville.com",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPS2RCcUI0ODZqN1JJekkzR2dnYklvZUJyM2lwVG1Cc3RxY0pqS001QzdXcEo2TzBqa2xEN295Q2NhdFc0aG1sampsNkp0eHlHNTNqMERQVEo3NVRxZUFWeXJCSjdFQ085bWxaQXJhcVdnMklQa0FnaXRTbmRGUGIyT08yckxYcmJiODc2STZjNG8tRWlROGNjX0MxQ3Qyd0FyX1d3TEJzUno0YkdYNTlBdklvdWJwTDJvU3M0aERaWkdPRWV1OVZjUVVSVnRnajNRamYtT1NDaURucWNTN19PSTJTRWVsM0wyc21sb05kcWVqZmlFMHVObkhhM3l0WV9idUpoXzRhRjMtZUVrVHhOMXE3NA?oc=5",
+      "source": "maville.com",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxPS2RCcUI0ODZqN1JJekkzR2dnYklvZUJyM2lwVG1Cc3RxY0pqS001QzdXcEo2TzBqa2xEN295Q2NhdFc0aG1sampsNkp0eHlHNTNqMERQVEo3NVRxZUFWeXJCSjdFQ085bWxaQXJhcVdnMklQa0FnaXRTbmRGUGIyT08yckxYcmJiODc2STZjNG8tRWlROGNjX0MxQ3Qyd0FyX1d3TEJzUno0YkdYNTlBdklvdWJwTDJvU3M0aERaWkdPRWV1OVZjUV",
+      "publishedAt": "2026-12-06T16:15:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
+    },
+    {
+      "title": "\"Avec plaisir\": Édouard Philippe répond favorablement à un appel à débattre avec Gabriel Attal, Bruno Retailleau et David Lisnard - BFM",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNbGZzVEIzaG9FWEw1a3F6M0V5SmlvMS1fSlUtZzRFODFQdmJBbjdRQzlfZVZIUzNjZjRMaXN4X0hRWXpYM1c0eFlTLUVDRXU4S1hRNUJ2cm5oaWF3VmF3Z1gxNlltbjJzX3IwbXh3LXR3SmFzQkxVQjA3TTVmdmZtdTl0bC15YU5TN1Ffd29na1prRHpnSGpaVVdmTzlWU29YUEQzTldMRjl2TWJHME92RmRGbENmSGlGM3FXblkwX0ZkQk00eTE0RFNzeG9WcERoRHlpN2VUaVlrVGdsSmFZZmtKZGlINjlFbDBFUUNSODNZQVJBZUhUY0NqNkJTa0J2a1pPTFBSRmUtcHNYbjBDSnBYd3hfQXluN2JORnV5V01tdEFWZUFCZmN6Yw?oc=5",
+      "source": "BFM",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqwJBVV95cUxNbGZzVEIzaG9FWEw1a3F6M0V5SmlvMS1fSlUtZzRFODFQdmJBbjdRQzlfZVZIUzNjZjRMaXN4X0hRWXpYM1c0eFlTLUVDRXU4S1hRNUJ2cm5oaWF3VmF3Z1gxNlltbjJzX3IwbXh3LXR3SmFzQkxVQjA3TTVmdmZtdTl0bC15YU5TN1Ffd29na1prRHpnSGpaVVdmTzlWU29YUEQzTldMRjl2TWJHME92RmRGbENmSGlGM3FXblkwX0ZkQk00eTE0RF",
+      "publishedAt": "2026-12-06T09:16:03.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
       "isNew": true
     },
     {
@@ -139,21 +319,6 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-06T04:21:17.853Z",
-      "isNew": true
-    },
-    {
-      "title": "Gabriel Attal présidentielle 2027 : programme, sondages et actualité - L'Hémicycle",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydC1fRlBncTdmajJ6ZzByM1ZWbjBVeXNvNVZqNm1xMkFxX0JSbDZncVFsbnM2THFNeWtjMFc3Q096V215MWNnVmdfalRWeFVlMDJRS1JDOFloZw?oc=5",
-      "source": "L'Hémicycle",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydC1fRlBncTdmajJ6ZzByM1ZWbjBVeXNvNVZqNm1xMkFxX0JSbDZncVFsbnM2THFNeWtjMFc3Q096V215MWNnVmdfalRWeFVlMDJRS1JDOFloZw?oc=5\" target=\"_blank\">Gabriel Attal présidentielle 2027 : programme, sondages et actualité</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">L'Hémicycle</font>",
-      "publishedAt": "2026-12-04T08:34:41.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-04T11:42:32.240Z",
       "isNew": false
     },
     {
@@ -169,6 +334,36 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-06T04:21:17.853Z",
+      "isNew": false
+    },
+    {
+      "title": "“Je soutiens David Lisnard” : cet ancien ministre d’Emmanuel Macron, très proche de Gabriel Attal, affirme clairement son choix pour la présidentielle - Gala",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZ0NBMDZ3VnViSWZfYzBqN2I3Qks1eVN1UzBubVk5c1hnbFdKWkF3Zmw4SlBCcEJaTk16NDZjOVhfbWp0YVoyNTRiOEJRV0VWXzNha1ViTGpieTdIZ1VSZzBPMkd0eGVOUzFpNHVMX1VPT0stejlfUmJXR1hfZzNMei1Jd0JfM20tVGt1WWlMM2M1VGNhSmFNbHd1cFdaMkxzRk80bDBrUEdBV3dRWng4RHlkQUZrc1BYbEtweDRSLUJzaFl2QXRnXzRqakxHSGVWaVZoWUdWM00xLU5zODh3SGNHeDRhbGswQlhzdG9RbFJqVHF6UWRtOGp0SkQxTGpfRGFmZXVaTGZJWm5xdG1SWQ?oc=5",
+      "source": "Gala",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxNZ0NBMDZ3VnViSWZfYzBqN2I3Qks1eVN1UzBubVk5c1hnbFdKWkF3Zmw4SlBCcEJaTk16NDZjOVhfbWp0YVoyNTRiOEJRV0VWXzNha1ViTGpieTdIZ1VSZzBPMkd0eGVOUzFpNHVMX1VPT0stejlfUmJXR1hfZzNMei1Jd0JfM20tVGt1WWlMM2M1VGNhSmFNbHd1cFdaMkxzRk80bDBrUEdBV3dRWng4RHlkQUZrc1BYbEtweDRSLUJzaFl2QXRnXz",
+      "publishedAt": "2026-12-06T13:10:14.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : L'ancien Ministre d'Emmanuel Macron, Guillaume Kasbarian, proche de Gabriel Attal, annonce qu’il quitte Renaissance pour soutenir... David Lisnard - Jean-Marc Morandini",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQZkVwQlEwdkt4UVZrdDVMYkFWY2o0aVVnNlhIUGhaQV90ckREUUhoTjU5WThSanZWYnFZUU5WQXI5Z3pDZnNjNW0tSlVtUDdNQTNTUm5Qa3E1TzRWMGd6RzJXM0JfaE50VjJUSjRfQ2hiNGRVWFNUbHZSMTJZaG5ydmUxMVoxQ0djcFRGUXJlaTI2bHl6SHoxOFBub1RlVHdkS1RzYXphbDhYbU9VWUhRZzNOVTBVczU3LWZyYWxWTUdTVElWdGd4NzRpVTllem1CeU5Va253YUFyQWo3N08yRXEzNmd4bjUtaHpfOFpudEV4Q29yWFg1VFZPSU9wOC1NVmVMU3ZXb0lWa3h3T1RQMXBpQlViS2lsaDZ4SEw0SU8xZkxJVE5XU2J5ZFg1cGNiOVUtd1BLX3FtQQ?oc=5",
+      "source": "Jean-Marc Morandini",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiugJBVV95cUxQZkVwQlEwdkt4UVZrdDVMYkFWY2o0aVVnNlhIUGhaQV90ckREUUhoTjU5WThSanZWYnFZUU5WQXI5Z3pDZnNjNW0tSlVtUDdNQTNTUm5Qa3E1TzRWMGd6RzJXM0JfaE50VjJUSjRfQ2hiNGRVWFNUbHZSMTJZaG5ydmUxMVoxQ0djcFRGUXJlaTI2bHl6SHoxOFBub1RlVHdkS1RzYXphbDhYbU9VWUhRZzNOVTBVczU3LWZyYWxWTUdTVElWdGd4Nz",
+      "publishedAt": "2026-12-06T17:12:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
       "isNew": true
     },
     {
@@ -184,36 +379,36 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-06T04:21:17.853Z",
-      "isNew": true
-    },
-    {
-      "title": "Chat GPT: Gabriel Attal raconte le moment où il a envoyé une photo à l'intelligence artificielle - BFM",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObnhHZGYxdFpVVUtEVGxVNVFUWDFGSkxjZVI2am1tWVQtenlqdEtJNlFpSVFjdndtdnhxLTVIVGRhbHlZOGh1S0o0QzRVaWxjSTlxbTZnVFU5czY5SHVVUlBjOEY1alItMzJ1bzlrYlRMZUJBVnV1RWY0MEVVTzhrTmZEVkZTZ2hZRTVSVzBBWUh4dVhxY1dBVUlIeTJDbEl0YWp1VnJIcnE3c3M5dlNCVnJGeW9BbVZCR1h6dkc0aGo1b2RsT0J1SWlQaWNoTzVmUVdWSld5YWRBSnRhQVFVbDk0a2NTSnUyUkpkbGo3aGNFemdPZU40bjdrX3Bzd2lLSEdoVkRaQ2tHNW8?oc=5",
-      "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxObnhHZGYxdFpVVUtEVGxVNVFUWDFGSkxjZVI2am1tWVQtenlqdEtJNlFpSVFjdndtdnhxLTVIVGRhbHlZOGh1S0o0QzRVaWxjSTlxbTZnVFU5czY5SHVVUlBjOEY1alItMzJ1bzlrYlRMZUJBVnV1RWY0MEVVTzhrTmZEVkZTZ2hZRTVSVzBBWUh4dVhxY1dBVUlIeTJDbEl0YWp1VnJIcnE3c3M5dlNCVnJGeW9BbVZCR1h6dkc0aGo1b2RsT0J1SW",
-      "publishedAt": "2026-12-04T16:50:56.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
       "isNew": false
     },
     {
-      "title": "Taxation de l'IA: vif échange entre Gabriel Attal et Raphaël Glucksmann - BFM",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeDdfV1FwcGtsZWNZQk9YOS1sbXE4RzhzWWtRa0ZnX2VKNVVwejhvejBoTHdWYV9jRjduZC1aVHktSlNTT0pUSXk3dWlhaGpJS2pjeG9HWVFuRjFHemJMS3VOS1lkVFJIWk00NkZKSWZveFpIeEx1UGNZbktrdTl4ck5HMXBkeEgzRUpsbWVPb2Y4aS1qS0kzeTdkSFpONjBGbWNQOE12bFRtN3ZrMzVYcDh5MzV6ZmtkZTJ2ZDJXTEVFRnowcEVFZWttY1pjaFNVWjZIREFhVGRJZFNUY3VNTHhIYjBBUDgzY1E?oc=5",
-      "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeDdfV1FwcGtsZWNZQk9YOS1sbXE4RzhzWWtRa0ZnX2VKNVVwejhvejBoTHdWYV9jRjduZC1aVHktSlNTT0pUSXk3dWlhaGpJS2pjeG9HWVFuRjFHemJMS3VOS1lkVFJIWk00NkZKSWZveFpIeEx1UGNZbktrdTl4ck5HMXBkeEgzRUpsbWVPb2Y4aS1qS0kzeTdkSFpONjBGbWNQOE12bFRtN3ZrMzVYcDh5MzV6ZmtkZTJ2ZDJXTEVFRnowcEVFZW",
-      "publishedAt": "2026-12-04T16:12:51.000Z",
+      "title": "Présidentielle 2027 : « On va voir ce qu’il a dans le coffre »… Désormais favori du bloc central, David Lisnard devient une cible - Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNbnRwMWlQUlFkRTRPRWZiVE9sbmpESnRXOC0zcUhwTGJSRnBCRGtrc2tVLXBLYUdCdS02T1o0Y3BqcVFIMzlDUzNCS011ZkUwaG9oMnR0OGYzSm5ZQXlaYUE2cWtMVVJYRl8xc3VOTkdIX1M1U2JPb1pQUmJpdlRueU51eU9PeHpvdHlIRU4tbzdLX0Q2QjZoSjZLSG9LUldGSE5vMEd6MFhoajdvTTNRNU10MGRfeXlFenlZNjY1bU1mdDBtcEdEVjFSZXBtT3JkWng0dXBpUWViUU9hbFpreFpIRkRSYjc1VmY0bE40em1xWWo0bl9UanF0OEFLdkNFekIzbU92QU15TXo3dkx6bHc4MDU0clp1NkJOd1dONHFwSXJKc05XZnJaQklXNHdKQUVxUDBDc3Y?oc=5",
+      "source": "Le Parisien",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuAJBVV95cUxNbnRwMWlQUlFkRTRPRWZiVE9sbmpESnRXOC0zcUhwTGJSRnBCRGtrc2tVLXBLYUdCdS02T1o0Y3BqcVFIMzlDUzNCS011ZkUwaG9oMnR0OGYzSm5ZQXlaYUE2cWtMVVJYRl8xc3VOTkdIX1M1U2JPb1pQUmJpdlRueU51eU9PeHpvdHlIRU4tbzdLX0Q2QjZoSjZLSG9LUldGSE5vMEd6MFhoajdvTTNRNU10MGRfeXlFenlZNjY1bU1mdDBtcEdEVj",
+      "publishedAt": "2026-12-06T15:47:55.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-06T04:21:17.853Z",
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
+    },
+    {
+      "title": "Avec le ralliement du macroniste Kasbarian, Lisnard inaugure une étape risquée de sa percée - Le HuffPost",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdGVxcnhBTTkxeWVhbXlnUFNncjdVV09iOUVtQ1UzOE16b1RFdmFHNldubm1Nek5paFBZdHlhajN0NVI0emtZenZvQWs0eU5POUNZcmlJTklkTS1EdjMtVE5ERUhDbTNCcmJaUFBUQTktV1dYdUxjeEFRVjFBOTNkSkxjc1ByMmZabXVMb3IxODFCOFhuUzBmb3UwWVF6OGxkYzNDNU5mclpkVWU0S2tGellOd25xSmt3MEdtdmI3Q0JtSVNCVk9Lc0hhU0RHYmVXZXQzbDlwbjFZRDFZcXNHd0laN2hHbW1Ma2lF?oc=5",
+      "source": "Le HuffPost",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdGVxcnhBTTkxeWVhbXlnUFNncjdVV09iOUVtQ1UzOE16b1RFdmFHNldubm1Nek5paFBZdHlhajN0NVI0emtZenZvQWs0eU5POUNZcmlJTklkTS1EdjMtVE5ERUhDbTNCcmJaUFBUQTktV1dYdUxjeEFRVjFBOTNkSkxjc1ByMmZabXVMb3IxODFCOFhuUzBmb3UwWVF6OGxkYzNDNU5mclpkVWU0S2tGellOd25xSmt3MEdtdmI3Q0JtSVNCVk9Lc0",
+      "publishedAt": "2026-12-06T12:12:22.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
       "isNew": true
     },
     {
@@ -229,317 +424,166 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-06T04:21:17.853Z",
+      "isNew": false
+    },
+    {
+      "title": "Présidentielle : 187 parlementaires de la droite et du centre demandent un débat entre Philippe, Attal, Lisnard et Retailleau - Libération",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQNzdfMkZ0UlRBWUE0eUxWNDNzVzJzZGJxNm44TGZ4MlFnQXE3aG4xODRYbTVHNHNIUzg5V09qdzVyRVJQUWxDQTk0NlkwR3FHUXF6YXd2dFV3MTBnd3ZQeGI4Q2RNTFhJV0xjZ2JlRTF2ZFVTZlZ2ZTBuTkVyVEM5QTFSSWxnc1NwSmdLRW9NWHRMWl9rMmNxeFRQaTNqOGs1WXpSWGJnZHBTNFJLeEM4dDY2cF92cHY2THF0NEZYWGRvZE5CLTlLSFJRbm5yTDd5enljQnNRd3F5bHRKSlU2UGtsekw5aGxXN25QYzJZd2FsTDJ3WTRiUmpROUhwYWh3dzJ0dnA4bFJBdFVjWGdLQ1ZTWklHcmU5THFGVmhTRXg1Ym1TWjM3Z085S1U?oc=5",
+      "source": "Libération",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirAJBVV95cUxQNzdfMkZ0UlRBWUE0eUxWNDNzVzJzZGJxNm44TGZ4MlFnQXE3aG4xODRYbTVHNHNIUzg5V09qdzVyRVJQUWxDQTk0NlkwR3FHUXF6YXd2dFV3MTBnd3ZQeGI4Q2RNTFhJV0xjZ2JlRTF2ZFVTZlZ2ZTBuTkVyVEM5QTFSSWxnc1NwSmdLRW9NWHRMWl9rMmNxeFRQaTNqOGs1WXpSWGJnZHBTNFJLeEM4dDY2cF92cHY2THF0NEZYWGRvZE5CLTlLSF",
+      "publishedAt": "2026-12-06T10:49:34.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
       "isNew": true
     },
     {
-      "title": "Technologies et marché européen: l'échange entre Gabriel Attal et Marine Le Pen - BFM",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaFFuQXhjMWswNF9pbXRBYkFtLS1rM0NjSEZ0azFCWTl6Tl95NWx6cnp2bVpmLUQ5YlEyejNvVm93R2FSdzIyUzlySzVNMWFwZkRaYWkwWVVxWndrVFQ2N1hUNlFvYW1pNi16Y09jQ0dLT1l3RWdzUkdoYzJxRkxDZmdMY054SnR1bTFISXM5NU1za3ltR0ZWMFlpMGxFcXphaTRuOTl1OGNmanZaY251bUZKRy1jZVNLdWtmSXB3SFRKOGU4NTJDYm1SbkFleWpkdHAyV0ZFTmJTOUFodlVUQ21jM0FnMWphczFndWNmdTRoSWEw?oc=5",
-      "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaFFuQXhjMWswNF9pbXRBYkFtLS1rM0NjSEZ0azFCWTl6Tl95NWx6cnp2bVpmLUQ5YlEyejNvVm93R2FSdzIyUzlySzVNMWFwZkRaYWkwWVVxWndrVFQ2N1hUNlFvYW1pNi16Y09jQ0dLT1l3RWdzUkdoYzJxRkxDZmdMY054SnR1bTFISXM5NU1za3ltR0ZWMFlpMGxFcXphaTRuOTl1OGNmanZaY251bUZKRy1jZVNLdWtmSXB3SFRKOGU4NTJDYm",
-      "publishedAt": "2026-12-04T14:26:35.000Z",
+      "title": "Présidentielle 2027 : David Lisnard reçoit le soutien de l'ex-ministre Guillaume Kasbarian - Europe 1",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbXd0M2hURFczZEQ5Rzh0YzJiempoN0l1MTJ5VUJIdHk3dm9ZNFFJUmVXVTMydU9NS0ZYeGRsdWJzRkFod1NjdmRralVXbmhDUTRUdElIb290YkJhMEdHanh2Rk9FWG1UUmllQU02aGtOZjQ3M3N2dGdUdm43a3YzQXZwci1zUE9ubjlXTm10YjZvV0kxQU5ocE1jbVJIRU9nbWpjN0t6ZVVkejM3bFJEaVNyNE5UeXlGVG5wZXI0Tk55RjY1M0tv?oc=5",
+      "source": "Europe 1",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQbXd0M2hURFczZEQ5Rzh0YzJiempoN0l1MTJ5VUJIdHk3dm9ZNFFJUmVXVTMydU9NS0ZYeGRsdWJzRkFod1NjdmRralVXbmhDUTRUdElIb290YkJhMEdHanh2Rk9FWG1UUmllQU02aGtOZjQ3M3N2dGdUdm43a3YzQXZwci1zUE9ubjlXTm10YjZvV0kxQU5ocE1jbVJIRU9nbWpjN0t6ZVVkejM3bFJEaVNyNE5UeXlGVG5wZXI0Tk55RjY1M0tv?o",
+      "publishedAt": "2026-12-06T16:36:46.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
-    },
-    {
-      "title": "\"Chacun pourra dire ce qu’il propose\" : près de 200 parlementaires invitent Lisnard, Philippe, Retailleau et Attal à débattre - lanouvellerepublique.fr",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVjA3QlRmMkNQYkNmekV2Z0lfT1dfVzR6ZzlsdWctVXpyUURQeUsxZVd0NWFYbGoyOGhPaTQyeFAtVklMWllMMHV0WkJIWWhEZl9IU2Z2eGF6VzJOMHlYT3JUdHp2NzBKTzE3NC0tZlZ5Mm4tVGROVDVNWF9jTEpDWnZ4YWlyQlduZEg1d1VQS0dWdGRvcVp1RXp1ZGZnczk5R0hKVDlBeEhYeV90YUMtUjZVbnBFM1poTlA0cDhiajRpTXRKUTEtLUVpMXNESG03ZFl2czRNSkxQQVExbE0yU1dabkgzSVF0SUpWcU5aemJHOFd1Znd3cWx0ZV96M3ZiU3lYNVlR?oc=5",
-      "source": "lanouvellerepublique.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihgJBVV95cUxQVjA3QlRmMkNQYkNmekV2Z0lfT1dfVzR6ZzlsdWctVXpyUURQeUsxZVd0NWFYbGoyOGhPaTQyeFAtVklMWllMMHV0WkJIWWhEZl9IU2Z2eGF6VzJOMHlYT3JUdHp2NzBKTzE3NC0tZlZ5Mm4tVGROVDVNWF9jTEpDWnZ4YWlyQlduZEg1d1VQS0dWdGRvcVp1RXp1ZGZnczk5R0hKVDlBeEhYeV90YUMtUjZVbnBFM1poTlA0cDhiajRpTXRKUTEtLU",
-      "publishedAt": "2026-12-05T21:36:43.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-06T04:21:17.853Z",
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
       "isNew": true
     },
     {
-      "title": "« Gabriel Attal est l’héritier de Macron, mais le programme est différent » : pourquoi la députée du Finistère Sandrine Le Feur le soutient - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOZG5xQl8zVjNoN29wZFR3UE9GLVJFM0hKbndLOE50NVE4R1lmWkdwcGNvRFpSc09hbVpzdWNBdHlUaE9SQVM3ZEZOY0ZDUkNNV0N4T1NkWDJaWmt6c1BkaVAzbkxocmJjTUd1WlFYV0JNd3c0NFpHNE1iYm8xbHAzajIxNms3RGJYVmVWZ1hQMGMwMFB2cWFwT0JHZXVOYU9JM1dhWjVOYVBzdElpcU5ZQjBjUGcxU3ZyUFUzN3gwcXhpeUFld09GeE05V0hGNC1uN0NFQ0I0MHZXampScVFPTWhTOEdSQ29BOWszY1ZMa2pjVzdJMnpsQ0R3SXdNTmpDNmtxQnV3NXI0Z2RsWXdmaVZHNXo4cnNReDBwU2RRY3Mwdjhydl82amNuOW5aTlNabmZjclJyOGZLd2sxOG5mamlB?oc=5",
-      "source": "Ouest-France",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwgJBVV95cUxOZG5xQl8zVjNoN29wZFR3UE9GLVJFM0hKbndLOE50NVE4R1lmWkdwcGNvRFpSc09hbVpzdWNBdHlUaE9SQVM3ZEZOY0ZDUkNNV0N4T1NkWDJaWmt6c1BkaVAzbkxocmJjTUd1WlFYV0JNd3c0NFpHNE1iYm8xbHAzajIxNms3RGJYVmVWZ1hQMGMwMFB2cWFwT0JHZXVOYU9JM1dhWjVOYVBzdElpcU5ZQjBjUGcxU3ZyUFUzN3gwcXhpeUFld09GeE",
-      "publishedAt": "2026-12-04T15:04:01.000Z",
+      "title": "Présidentielle 2027: la droite parlementaire réclame un débat réunissant Lisnard, Retailleau, Attal et Philippe - RMC",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRWhReS11aDFKZ2xFUTU3TG1jc2wyZ1gzdm1wQmQ1UWFwbmhCNk42dU5VVVpHT196MmMxcUp0Z1Y2THB3VXFQVWEwME16MW52ZEdybUZnMmVUZ2hRY3NvMV80eWZZS2FLRzhtTDNLM0xQaGVZbmxUVkhFNkNJUU5QQXJYZnJxcThvVTJYbFlEVVlNWERmd2JrbFBoZEJvVWhmdEJVQ1N0RlN5TXdzQ3Ita2p4UEdja3ZUMFhsOC1FVmNFVUF2Tnc5MERsTzRQa3Z3NWI4ZTE3TW0zSWphM1QtZ1M0R0tqVnRVSU1rb3ZfMHVPZGtfU1dLVG1PMWVJaS15Tnc?oc=5",
+      "source": "RMC",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxPRWhReS11aDFKZ2xFUTU3TG1jc2wyZ1gzdm1wQmQ1UWFwbmhCNk42dU5VVVpHT196MmMxcUp0Z1Y2THB3VXFQVWEwME16MW52ZEdybUZnMmVUZ2hRY3NvMV80eWZZS2FLRzhtTDNLM0xQaGVZbmxUVkhFNkNJUU5QQXJYZnJxcThvVTJYbFlEVVlNWERmd2JrbFBoZEJvVWhmdEJVQ1N0RlN5TXdzQ3Ita2p4UEdja3ZUMFhsOC1FVmNFVUF2Tnc5ME",
+      "publishedAt": "2026-12-06T11:00:25.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
     },
     {
-      "title": "DÉBAT SUR L'IA - Souveraineté numérique: échange tendu entre Marine Le Pen et Gabriel Attal - BFM",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObkRXcE1fQUpHemRXU21XV1RhSDR5LXJhVXdlRGZleXA0UE5NNVpQTGZJeW9RMVhSdll6RExMaGRDUk9QMjNJRVdodGIzNHJCc0hsbW1XQzdPTHNjZ1pIMWpWSFRpQUZsZS1TZzgzWjFrbEVCS0c4QTVuVWFTdFNrdHROa3hTYjRCMWIzVlpiSGV2MHNKZ0FYMkplcFBNeTlfaDdPRTFRQXlYV0JhSnRfcGh3c3p3MThNSlhTbXF3cWVrc2NkOWNkYzBtU1p3T2F1cmVxNTZwMG16V2M5V2RTZTJFcXR6dFJiVFpydHhTbThBNkpSOWxHdzRlSVhzZ2hMM1E?oc=5",
-      "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxObkRXcE1fQUpHemRXU21XV1RhSDR5LXJhVXdlRGZleXA0UE5NNVpQTGZJeW9RMVhSdll6RExMaGRDUk9QMjNJRVdodGIzNHJCc0hsbW1XQzdPTHNjZ1pIMWpWSFRpQUZsZS1TZzgzWjFrbEVCS0c4QTVuVWFTdFNrdHROa3hTYjRCMWIzVlpiSGV2MHNKZ0FYMkplcFBNeTlfaDdPRTFRQXlYV0JhSnRfcGh3c3p3MThNSlhTbXF3cWVrc2NkOWNkYz",
-      "publishedAt": "2026-12-04T15:16:34.000Z",
+      "title": "Un duel Le Pen-Mélenchon à la présidentielle ? À droite et au centre, des parlementaires sonnent l’alarme et réclament un débat, Édouard Philippe approuve - Midi Libre",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOTGlYSEp1bUtOaUF2ZXRuRFZvU0NvelJGaFVkelJXdnEtUWdZNlJWQkRYOGJtQVg4TnRoZlpLV0k0YVNGXzBXNkVqUGF0Zlkya3MweUVMMlhfeWxLVzdYZkc2QXJVWnNvaHJWeFZTU2VOd2E3cnU1QV94RHMxSThhSnA3YjZlb2RqckdkYVdSSnk4Uk9DZDlVVmExdkNuMnZRYWV6Q1phRFd0OVBKd1lKVkZneWVNWF9qNUc5bUFhTlpENE5JVUUzU2t2LUxZRGFveVFsWW4xS2dKMjg5Wng2RVVLUW1ybExiV1hJcFYtUFRGTVZQeE5YbWhLUjYtV3JRVS1zLUo0UFdaMi1GM2JuQ2JWSFZKUHhxSEpvVTVXaUE5eWV0?oc=5",
+      "source": "Midi Libre",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipAJBVV95cUxOTGlYSEp1bUtOaUF2ZXRuRFZvU0NvelJGaFVkelJXdnEtUWdZNlJWQkRYOGJtQVg4TnRoZlpLV0k0YVNGXzBXNkVqUGF0Zlkya3MweUVMMlhfeWxLVzdYZkc2QXJVWnNvaHJWeFZTU2VOd2E3cnU1QV94RHMxSThhSnA3YjZlb2RqckdkYVdSSnk4Uk9DZDlVVmExdkNuMnZRYWV6Q1phRFd0OVBKd1lKVkZneWVNWF9qNUc5bUFhTlpENE5JVUUzU2",
+      "publishedAt": "2026-12-06T16:13:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
     },
     {
-      "title": "Intelligence artificielle : ce que les candidats à la présidentielle proposent - l'Opinion",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXVxb1g3S2hlTi1iTF9fR0F6NS02Y0g5Z3NIN0tIZVpQeFMxVUtsMWx1dEFYYjNHcWRXLTBQYkdBdnBlLW9ZNzBCaTJWa0J0V0FlSTJxOEdhV1BlRHpqVVVET0hwQ04wVkltWVJpZnU0T0RkMVdCZFgtekpPTG9qN21OejFEVzRtek1qcE1sSTN4bVNCeWMwREpPelNNQVBwVEpjNFc0Q0NqSXJvZ1E?oc=5",
-      "source": "l'Opinion",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXVxb1g3S2hlTi1iTF9fR0F6NS02Y0g5Z3NIN0tIZVpQeFMxVUtsMWx1dEFYYjNHcWRXLTBQYkdBdnBlLW9ZNzBCaTJWa0J0V0FlSTJxOEdhV1BlRHpqVVVET0hwQ04wVkltWVJpZnU0T0RkMVdCZFgtekpPTG9qN21OejFEVzRtek1qcE1sSTN4bVNCeWMwREpPelNNQVBwVEpjNFc0Q0NqSXJvZ1E?oc=5\" target=\"_blank\">Intelligence",
-      "publishedAt": "2026-12-04T17:27:06.000Z",
+      "title": "Attal, Philippe et Retailleau acceptent de débattre face aux parlementaires le 12 janvier, Lisnard temporise - La Tribune",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQa3p1LUcxb2JxOFFINWVrbXpuZmZybFcwM01LX1NVZGJRcUlzRmtSWFM4SlBvWTRkU2YyY3Rid1JyY2x2bTQ4cWJMNE16bXhIaEtoTWo5enY1ckhuTV9ReVdMRHpFeEpZNngwa1dsSFRWNlN4Q2h6NW5sSXFqZEoxYlhneDJjeEhpeTMzN3ZCckg4UWY1Y3U2Y0U4S2Q4N0t2WWZCVHdqUGU1WFN6dWpDbmRKWGJial9pQkYwSnJaTVp5eWdFMGZTRURIVS1melAxenBzbFMweEpWZDk2Yi0xVlJKaEFFc3RrMlMzcFh6MW81Tkdwd2NKRkFwekRyY1lIazkzOFN6RFl2LW02UlRIRQ?oc=5",
+      "source": "La Tribune",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxQa3p1LUcxb2JxOFFINWVrbXpuZmZybFcwM01LX1NVZGJRcUlzRmtSWFM4SlBvWTRkU2YyY3Rid1JyY2x2bTQ4cWJMNE16bXhIaEtoTWo5enY1ckhuTV9ReVdMRHpFeEpZNngwa1dsSFRWNlN4Q2h6NW5sSXFqZEoxYlhneDJjeEhpeTMzN3ZCckg4UWY1Y3U2Y0U4S2Q4N0t2WWZCVHdqUGU1WFN6dWpDbmRKWGJial9pQkYwSnJaTVp5eWdFMGZTRU",
+      "publishedAt": "2026-12-06T05:00:01.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
     },
     {
-      "title": "Présidentielle 2027 : cinq candidats à l’élection débattront vendredi des usages de l’IA - Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOFlQZ0NmZFFKcXZuUmhIQTE0bUhOQ0tZNDNUWnF1NE15bkdjQjJZSTRwLTFjbzl6MjJFUEk5TGZ2X3BxcldNX2xBQUJuREdVaWVoVVJnYVpWQ2g0SHMyWkoxaFp2dGRXbHNadkc0aTFQNDM0M3p1aFdhclVJZ2phV015em10QU1OQ09vRkJDRGJxLVNJekVQZlc2U3M5UC1BWVEzSjlHUS1PckpaanNQZTRScHRiLTlrS25WY1FDQ3BVYmUzaU94Q1pUU2lEYXU3Y290TjFVWXRJUXl0bERLeQ?oc=5",
-      "source": "Le Monde.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOFlQZ0NmZFFKcXZuUmhIQTE0bUhOQ0tZNDNUWnF1NE15bkdjQjJZSTRwLTFjbzl6MjJFUEk5TGZ2X3BxcldNX2xBQUJuREdVaWVoVVJnYVpWQ2g0SHMyWkoxaFp2dGRXbHNadkc0aTFQNDM0M3p1aFdhclVJZ2phV015em10QU1OQ09vRkJDRGJxLVNJekVQZlc2U3M5UC1BWVEzSjlHUS1PckpaanNQZTRScHRiLTlrS25WY1FDQ3BVYmUzaU94Q1",
-      "publishedAt": "2026-12-04T11:41:13.000Z",
+      "title": "Présidentielle française de 2027 : Édouard Philippe se dit prêt à débattre avec les candidats de la droite et du centre - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPR3NkVnAxMlJBeG1jTVhrek1FVzEwVERTZnRqVHY0VlA1MldZaUFqYXNtLW5fQk8waVhGcDctRjlZSU9LWGFGcjlsWDJneVZYcGRmMDF5YjBXSHk5OG51eGtIUm9rdmNudFZMRzZMSVYySWVsWFdOeHNfWHNaSTR4LW1KVFptd1k3SnVTbEpRbW84eTJvSE9lbHBfTVc2ZWlRU0dpWERLcGZDM2tzTXZ2REdXT1dXTG90SFpOVkRHQ1dqMXNTQWtvRnRnQmRtU0dTRFMxdmlrSXFPMnVVX0hGYWtXRmRBcXJkOU9OTzNEZno1bWtES0cwNWxCY0hKYXBJN0lYbFo0QlNaRmJWTHJz?oc=5",
+      "source": "Anadolu Ajansı",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwJBVV95cUxPR3NkVnAxMlJBeG1jTVhrek1FVzEwVERTZnRqVHY0VlA1MldZaUFqYXNtLW5fQk8waVhGcDctRjlZSU9LWGFGcjlsWDJneVZYcGRmMDF5YjBXSHk5OG51eGtIUm9rdmNudFZMRzZMSVYySWVsWFdOeHNfWHNaSTR4LW1KVFptd1k3SnVTbEpRbW84eTJvSE9lbHBfTVc2ZWlRU0dpWERLcGZDM2tzTXZ2REdXT1dXTG90SFpOVkRHQ1dqMXNTQWtvRn",
+      "publishedAt": "2026-12-06T09:23:29.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
     },
     {
-      "title": "Outre-mer, salaires, école, climat : Gabriel Attal dévoile son programme présidentiel 2027 - Le Quotidien de La Réunion",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGxReDNmTWZfNmY4OWpPVG5HLVFHS25ueDdaY3RYZkVRSUpNRUVNZU9Uc1ZTNXZWSHlLcmZpSVcyemNMQ2doSWVLMlQ3UWJhQ3Q5ZFJvbWFRREprRFJyTDl5OE9aN1l2alhYa3h6TDU5NGIzZklLeGJadmRYa0dtSVBWSUJKWGdqWE5GMjY3T1hzSWRVTWszcmFNOElpSThRQVlTNGNPeHZGWDdpTmVESEphQVJSNmxFUnhBdl9fTWg?oc=5",
-      "source": "Le Quotidien de La Réunion",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGxReDNmTWZfNmY4OWpPVG5HLVFHS25ueDdaY3RYZkVRSUpNRUVNZU9Uc1ZTNXZWSHlLcmZpSVcyemNMQ2doSWVLMlQ3UWJhQ3Q5ZFJvbWFRREprRFJyTDl5OE9aN1l2alhYa3h6TDU5NGIzZklLeGJadmRYa0dtSVBWSUJKWGdqWE5GMjY3T1hzSWRVTWszcmFNOElpSThRQVlTNGNPeHZGWDdpTmVESEphQVJSNmxFUnhBdl9fTWg?oc=5\" targ",
-      "publishedAt": "2026-12-04T08:45:00.000Z",
+      "title": "Présidentielle 2027 : l'ex-ministre macroniste Guillaume Kasbarian annonce soutenir David Lisnard - CNews",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmxvazk1U25nVXJjSWZHREx6NS1fa2NwTTFCaVJISjNHS2lOWDFFajdfV2RlSU14Y1dPZmNwblJVU0NiT3NndzRydmUwRVpNdF9WQmprcU9MTW9fcFJERThyZVNCM0tockR0RVI1aDRoNmR4SEpEbThHNjd4T29fcjRWa2lYRkRxNzIwYllqb1ZDNmR0Z0NSTno4ajJ0aXhaRUF4XzhKWmNYZ1BwdDY5ZGVlcGlEeEJ4XzVz?oc=5",
+      "source": "CNews",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmxvazk1U25nVXJjSWZHREx6NS1fa2NwTTFCaVJISjNHS2lOWDFFajdfV2RlSU14Y1dPZmNwblJVU0NiT3NndzRydmUwRVpNdF9WQmprcU9MTW9fcFJERThyZVNCM0tockR0RVI1aDRoNmR4SEpEbThHNjd4T29fcjRWa2lYRkRxNzIwYllqb1ZDNmR0Z0NSTno4ajJ0aXhaRUF4XzhKWmNYZ1BwdDY5ZGVlcGlEeEJ4XzVz?oc=5\" target=\"_bl",
+      "publishedAt": "2026-12-06T10:37:28.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
     },
     {
-      "title": "VIDEO- \"J’ai envoyé une photo de ma gorge à ChatGPT\" : les confidences hilarantes de Gabriel Attal au sommet sur l’IA - L'Indépendant",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOLXBoOUJhT25maGlDcy11YnhBcG5lbXAxTEJaQ3BlUzB5ZlRwNllTMGNwSjJBOE9ZbmtGVEFGQTZvNV94bndZam9wZ1FHQzBESXhmRkdRdXoyWlBVNXdUa09YX3lsenI4dXVFZUlVX0FoM1dCd1dRQm9DZUp5a3JtM0VQVkg5bDgyQ3dCZkVaVXZPTm5WQ1I2U2ZpS1JCRTRFRDg0ZFhUdkFCX2cyRFRmdE44RUwyNkdDdGNhUTRsTmx6Q2FqRHRza3hXWnRHbHZrWDFxVDBSVHJvRDBxWlFVbUl1UUdKRkpYSTM1eQ?oc=5",
-      "source": "L'Indépendant",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOLXBoOUJhT25maGlDcy11YnhBcG5lbXAxTEJaQ3BlUzB5ZlRwNllTMGNwSjJBOE9ZbmtGVEFGQTZvNV94bndZam9wZ1FHQzBESXhmRkdRdXoyWlBVNXdUa09YX3lsenI4dXVFZUlVX0FoM1dCd1dRQm9DZUp5a3JtM0VQVkg5bDgyQ3dCZkVaVXZPTm5WQ1I2U2ZpS1JCRTRFRDg0ZFhUdkFCX2cyRFRmdE44RUwyNkdDdGNhUTRsTmx6Q2FqRHRza3",
-      "publishedAt": "2026-12-04T17:16:00.000Z",
+      "title": "Le « big bang » de Braun-Pivet, le virage énergie de Le Pen, Attal à Kiev… Nos informations confidentielles - La Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdTNCQWRMVzFKZzhiX3VTSmZjajlvdU40WGNTRHJVbG5hX05VaFgzVDlqVXhWdHVVcWlEUWlFRjNTX01EcmVQRHNyNkptYXQ2WnVXOG5Kc2g4V1BEb1RBZlB1bzQwQTNYOWVqUUdQa21KTmR3bU9WYVZIczR6cExwS3M2WlRBTXNTSy1PdGNBZ2NJRjBxMGFuTGwxTlRkUDZWeWx6THFidWlKeml0SVBPOGFzRnl0aUV5M0dfMDJOOVdPSS1NbmEyeGlNdVhKTElwM0hZRlNNbFQ1RGp2TlZaOHJQSXNoV2U4elZZendyTGZoSTZHaTAydzFzNHhLMERPZWlqMWxfVXBfQQ?oc=5",
+      "source": "La Tribune",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxPdTNCQWRMVzFKZzhiX3VTSmZjajlvdU40WGNTRHJVbG5hX05VaFgzVDlqVXhWdHVVcWlEUWlFRjNTX01EcmVQRHNyNkptYXQ2WnVXOG5Kc2g4V1BEb1RBZlB1bzQwQTNYOWVqUUdQa21KTmR3bU9WYVZIczR6cExwS3M2WlRBTXNTSy1PdGNBZ2NJRjBxMGFuTGwxTlRkUDZWeWx6THFidWlKeml0SVBPOGFzRnl0aUV5M0dfMDJOOVdPSS1NbmEyeG",
+      "publishedAt": "2026-12-06T07:00:02.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
     },
     {
-      "title": "Changement de programme de dernière minute: Après Edouard Philippe et Gabriel Attal, Caroline Roux recevra David Lisnard dans l'émission \"L'heure de vérité\" jeudi à 20h40 sur France 2 - Jean-Marc Morandini",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPcG1LRFZoSTJzWEhxNkJxTXNIQ19jS1ZvZmh1SDJFNzlZbWtzV1dPOERzdnRjNnlaNXhxSWlmVzE1MWJranQ1U1VnWkNZSzlxc244ZEJrcDE5bEk3NnRpY3JiOS1UQlM3ejgxbEdrU1h5bzJZNjFFVWVoOFNhRFZGMGxab3JoNHZ2ZFJqdUZNc2toajVhd1lZcUh0QlBjbU5MQnE5ejZnczdtTFpuODNsMjlqQWpXODFZWDVOVGUzcVl5Tk1OdExabUROcUdIaGVSZS1QWi1GdVJROG1rVnZjUXBGdWZuU2E5X2FPQlIyYndhVU1Hd21KRjVKRjJZQUtTZ0RaN2M4RlVvRjZJZHZfekw3bnlNR2Z3Yk1wNmQ3WHJIZXJNd29wRmViVU41RDU0T2JBc2ZmS0FjSWNvVG8zbjhvR2RNa0NOUGM3c1dQVjQ0NGs?oc=5",
-      "source": "Jean-Marc Morandini",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wJBVV95cUxPcG1LRFZoSTJzWEhxNkJxTXNIQ19jS1ZvZmh1SDJFNzlZbWtzV1dPOERzdnRjNnlaNXhxSWlmVzE1MWJranQ1U1VnWkNZSzlxc244ZEJrcDE5bEk3NnRpY3JiOS1UQlM3ejgxbEdrU1h5bzJZNjFFVWVoOFNhRFZGMGxab3JoNHZ2ZFJqdUZNc2toajVhd1lZcUh0QlBjbU5MQnE5ejZnczdtTFpuODNsMjlqQWpXODFZWDVOVGUzcVl5Tk1OdExabU",
-      "publishedAt": "2026-12-04T16:19:00.000Z",
+      "title": "Présidentielle 2027 : 187 parlementaires demandent un débat entre candidats de droite et du centre... un appel déguisé à une primaire - ladepeche.fr",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdEotbmVVekNSUGZ4RlJxVTIwdWZrM1phdWVRbTNHNnU2UDlybUlMOXZPU2MxQmdDQnFBMkFEMmNFc2x0bWR5eXYyMHQ4MWR4MGNndVhsOGl4MmMzZ2NhQTZ2aU5MYmZmY29QYWlCQ2FMLV9kekhHQXVJS3I1V25GNzBrdnNEbjMxVHdXY01fRFpHalhvXzRTRk5ycG8zdlVjSEhETnNUTEtqWXplS3RSQ0NSYTFWWHg5aHEtb01lNDVOcnljWm5Ob1RVdlZGS0wxNG5PVTUyZnRYV3dPNUtwcUMxR0J0WWdoSDQ0Z1QweEVUOXBUVGt2VEJuNmpyazJYcDVwUFZtTmk?oc=5",
+      "source": "ladepeche.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdEotbmVVekNSUGZ4RlJxVTIwdWZrM1phdWVRbTNHNnU2UDlybUlMOXZPU2MxQmdDQnFBMkFEMmNFc2x0bWR5eXYyMHQ4MWR4MGNndVhsOGl4MmMzZ2NhQTZ2aU5MYmZmY29QYWlCQ2FMLV9kekhHQXVJS3I1V25GNzBrdnNEbjMxVHdXY01fRFpHalhvXzRTRk5ycG8zdlVjSEhETnNUTEtqWXplS3RSQ0NSYTFWWHg5aHEtb01lNDVOcnljWm5Ob1",
+      "publishedAt": "2026-12-06T10:25:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-04T11:42:32.240Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
+      "isNew": true
     },
     {
-      "title": "Des puces IA françaises ? Vif échange entre Marine Le Pen et Gabriel Attal - BFM",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS0R1bnNzTkdVTkVfcmNjTXRvNzR4ZzlCaGl4aDd4TXVBVFkxZ2k3cnNaalg4OUNlbFZaQmRjaFdfYVZBRmtLQ2lCbTRzcU8yN29POVdHT1BBeGZnYWVJa2FfTmptRENkV1M5ZTFaa29VZkMyRzJxeTk0TDFRQlh1b2UzT3pZQnI2dFpnSUd2Q2s2Z0VJWnNsbTZRNTVaUWNFS3RRWUtyQldWWk5PUF9acFpCS3FfQ1lhdHlXRzdZWkRtNGtfQUIxZlh4Y1AzWng1WW5J?oc=5",
-      "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS0R1bnNzTkdVTkVfcmNjTXRvNzR4ZzlCaGl4aDd4TXVBVFkxZ2k3cnNaalg4OUNlbFZaQmRjaFdfYVZBRmtLQ2lCbTRzcU8yN29POVdHT1BBeGZnYWVJa2FfTmptRENkV1M5ZTFaa29VZkMyRzJxeTk0TDFRQlh1b2UzT3pZQnI2dFpnSUd2Q2s2Z0VJWnNsbTZRNTVaUWNFS3RRWUtyQldWWk5PUF9acFpCS3FfQ1lhdHlXRzdZWkRtNGtfQUIxZl",
-      "publishedAt": "2026-12-04T17:29:44.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre - Le Figaro",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMnhYTVI1cE5LR1pYYXc2cEhBbk5oRmk2SHZMSlJ5NTY0SWZYNUdJLVJlbWtHY3pqTFRfNmVST3dReldIbDlrRTItZWprRE9BZExNbkJ0TGgtZ3Brb3g5ZEppX3BIM3dKNTYzYU0wWXZERGJvR1hlaTUzZU56NUYtbmpXNG5QREp6eENscEhrNk11V19MbWdHRDdSRzdYX01wejh2LV9ENVRXb3hTZU1SQ3ZIVmtIeHZzSHRfQklETzVkLTBHOXBCTUw4Q3gtTlhPd2ZCQnZYRTduS0xrLTRTWmVXQW00V2x3c05LUWRfZXNsXzByTzRr?oc=5",
+      "title": "Présidentielle 2027 : après l’appel de 200 parlementaires, Philippe, Attal et Retailleau donnent leur accord pour un débat - Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVEFxbmY5YTBrQ00tR193anVrZkkyTUVET0dGTTNKbUtCWXkzLXA0TUV4emdEdUk1dUVsZG9LQ2ZNVjhaUGc4TU1LcEhhTDViLWJPU0ZJRS1IVUxoYk9sV3czQ1lIWmhzUDc3ZWZrNW5EV1d5QVRUWTB0aUtfWjZyc3dIUjlZWjJxamRrbG5rdWtpOVJHY2xLYVNoUnRJdDVlOEJWNVJjNk9hckQ3R3lWVWNrTjlkSWNwZ3VQSVpETU1teVk?oc=5",
       "source": "Le Figaro",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMnhYTVI1cE5LR1pYYXc2cEhBbk5oRmk2SHZMSlJ5NTY0SWZYNUdJLVJlbWtHY3pqTFRfNmVST3dReldIbDlrRTItZWprRE9BZExNbkJ0TGgtZ3Brb3g5ZEppX3BIM3dKNTYzYU0wWXZERGJvR1hlaTUzZU56NUYtbmpXNG5QREp6eENscEhrNk11V19MbWdHRDdSRzdYX01wejh2LV9ENVRXb3hTZU1SQ3ZIVmtIeHZzSHRfQklETzVkLTBHOXBCTU",
-      "publishedAt": "2026-12-05T21:29:21.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVEFxbmY5YTBrQ00tR193anVrZkkyTUVET0dGTTNKbUtCWXkzLXA0TUV4emdEdUk1dUVsZG9LQ2ZNVjhaUGc4TU1LcEhhTDViLWJPU0ZJRS1IVUxoYk9sV3czQ1lIWmhzUDc3ZWZrNW5EV1d5QVRUWTB0aUtfWjZyc3dIUjlZWjJxamRrbG5rdWtpOVJHY2xLYVNoUnRJdDVlOEJWNVJjNk9hckQ3R3lWVWNrTjlkSWNwZ3VQSVpETU1teVk?oc=5\" ",
+      "publishedAt": "2026-12-06T09:54:09.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-06T04:21:17.853Z",
+      "firstSeenAt": "2026-12-07T04:43:36.341Z",
       "isNew": true
-    },
-    {
-      "title": "« Si on n'a pas plus de souplesse, on regardera passer les trains » : les candidats à la présidentielle s'affrontent dans un grand oral sur l'IA - Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPTmJfWlpKS2s2aE9nM1Eza3otZ00tQUxTLUFITmNGZ3RXQjc3Rm5tRF8yWU9zdlBVdVExOUloRjV6Y2VPeG5SUklfS3JWTnlaOEVVanRMVGppZU5nTFY5OEFzdDBPU0hTVTRCenl6SjVDN3NhS3oyUGRONVlTYzNLNkF5QjNMem5UTWxxWmZ4a2FQTlpHQ3N2OGlVVTlqeXdYN25laEJGSk9JYU1MbXlfVVU1VFMyODh3VHhGQnJFSGs3RXBYZDU0cFNqNWdLdlAwbi1jT01WcHJHMWZ2MXRWVnhGN3UxNDRySlRjM01GVUFfb3YxY19ILUVHWmR5ZzNSSHM1VUpGTGs3ekFuSzhtX0lIdW00OWpwdVd3?oc=5",
-      "source": "Les Echos",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwJBVV95cUxPTmJfWlpKS2s2aE9nM1Eza3otZ00tQUxTLUFITmNGZ3RXQjc3Rm5tRF8yWU9zdlBVdVExOUloRjV6Y2VPeG5SUklfS3JWTnlaOEVVanRMVGppZU5nTFY5OEFzdDBPU0hTVTRCenl6SjVDN3NhS3oyUGRONVlTYzNLNkF5QjNMem5UTWxxWmZ4a2FQTlpHQ3N2OGlVVTlqeXdYN25laEJGSk9JYU1MbXlfVVU1VFMyODh3VHhGQnJFSGs3RXBYZDU0cF",
-      "publishedAt": "2026-12-04T18:36:19.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-06T04:21:17.853Z",
-      "isNew": true
-    },
-    {
-      "title": "« Gabriel Attal est l’héritier de Macron, mais le programme est différent » : pourquoi la députée du Finistère Sandrine Le Feur le soutient - maville.com",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOM00xa254VkVoTFJ1X3dRcUprNmlJLUFyd0JYcVhyT0VGV3FSbkRQWE1DWDY1d1cwSTVOLXk3aUtUdWp4VVBVTEkxY3FwaGJydm9aZ0YxbnhQSjFMR2lTa3dwWWJSZF80aU82WUhXRWV4QzBzeDN5MllLVi1ZZFJmZWVZM1l5QlFuY1c2d3ZYY2JxQVdueVk5SXZOVTdkSkhIektDZ2Q1clZyVlg0Y0JWUVZDTHU5bmNTZXkzaXFybGRiLUwzVkhiNTNoaTRQc3NEbnNBSlJON1JKWXlaazlXUmdkbVh5NHdXQ0xJOEtIdkRLZGF2UGtBa0RZUThrSUVqZHlUSGhya2lWZ0p0MjZBNTEtUERka3ZvZWtvV3B5Qlk?oc=5",
-      "source": "maville.com",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMioAJBVV95cUxOM00xa254VkVoTFJ1X3dRcUprNmlJLUFyd0JYcVhyT0VGV3FSbkRQWE1DWDY1d1cwSTVOLXk3aUtUdWp4VVBVTEkxY3FwaGJydm9aZ0YxbnhQSjFMR2lTa3dwWWJSZF80aU82WUhXRWV4QzBzeDN5MllLVi1ZZFJmZWVZM1l5QlFuY1c2d3ZYY2JxQVdueVk5SXZOVTdkSkhIektDZ2Q1clZyVlg0Y0JWUVZDTHU5bmNTZXkzaXFybGRiLUwzVkhiNT",
-      "publishedAt": "2026-12-04T16:04:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-06T04:21:17.853Z",
-      "isNew": true
-    },
-    {
-      "title": "Shadoks des finances publiques : « Les candidats proposent de creuser un nouveau trou pour reboucher celui qu'ils vont eux-mêmes creuser - Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTktfMV9VQ3N5SldCYnk4TWtHRVp0U2JDRWtpdGdlRTI2RnBSLVc2OVJLMzczb2NkZ19Ud0U0T29odE9jWFl1QllYSzVickx4Q20xa0ZFU196RjREcVJBOE53YjBXdDc0YlMxaHRtX056WTByQWFmeEZpUDNjMXIwUm1nU2gtZi16VXU1WnhwaUVEWG9aY1VPcXNHSVdYZEpMSHNnaVF0a1N2RExJVTRCYlY4NlRiQXVkUlhOM0gtaU83SXZPbXJDbGM1YVJsU3R4NUFMU1F2blZ1VFRONjJjWmxzYVpxSnJJSmdtZEpObnRmZ01Rb0ctdkZmZjgyU0tBWnc2NHZudE8xbHRKeTBvNg?oc=5",
-      "source": "Les Echos",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxQTktfMV9VQ3N5SldCYnk4TWtHRVp0U2JDRWtpdGdlRTI2RnBSLVc2OVJLMzczb2NkZ19Ud0U0T29odE9jWFl1QllYSzVickx4Q20xa0ZFU196RjREcVJBOE53YjBXdDc0YlMxaHRtX056WTByQWFmeEZpUDNjMXIwUm1nU2gtZi16VXU1WnhwaUVEWG9aY1VPcXNHSVdYZEpMSHNnaVF0a1N2RExJVTRCYlY4NlRiQXVkUlhOM0gtaU83SXZPbXJDbG",
-      "publishedAt": "2026-12-04T09:30:11.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-04T11:42:32.240Z",
-      "isNew": false
-    },
-    {
-      "title": "Les présidentiables passent l'oral de l'IA : fulgurances, bons mots et grosses bêtises - L'Express",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYTBIRTdNNVVYRlhTZU4wQlZCOVRwN2FUcENNRnlOVzNJbU5RWlJvNXkwT1ZNMWJVTFdFb0FoSlRrVF95Sl83U2gwbm5vZzh5d2ZnVVh4Qmpvb0NsbXdHSUR2dE9uRzVsa1lLSm9nSzhPVjE5U0tBNkpuWGJ6Yjc5eDJ1V0FxMEVTb2U4d2hwWHZudUkxX1dwUmkzMlVXQ0RYbmFjazlyN2ZvbE1IZDlSQl9zendQdjdzUjVmeTM3b2tQV3Vjall6RC1yYnJPeEl2eXJXQ3QzX2p1TGdiX3M4M3ZXMl9mV0E?oc=5",
-      "source": "L'Express",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYTBIRTdNNVVYRlhTZU4wQlZCOVRwN2FUcENNRnlOVzNJbU5RWlJvNXkwT1ZNMWJVTFdFb0FoSlRrVF95Sl83U2gwbm5vZzh5d2ZnVVh4Qmpvb0NsbXdHSUR2dE9uRzVsa1lLSm9nSzhPVjE5U0tBNkpuWGJ6Yjc5eDJ1V0FxMEVTb2U4d2hwWHZudUkxX1dwUmkzMlVXQ0RYbmFjazlyN2ZvbE1IZDlSQl9zendQdjdzUjVmeTM3b2tQV3Vjall6RC",
-      "publishedAt": "2026-12-05T09:16:50.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-06T04:21:17.853Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027. Attal, Le Pen, Mélenchon… L’intelligence artificielle divise les candidats sur l’emploi et l’État - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZ0lHbHc0ZFlfXzA1RkVWa0dJSEV6SGNfZGpiNUZyd21ZQ1luaG9RM1VUYmRNSThOZC1lWjctTmdmb2l5RlpqOXFsanpHdGtvSWFIVHhmbkRHZWhMalloWEhwRlROemVFTGVHRnA2eG9OWV9oMnV0ZnJQcEZWakpSMmpxN0RNc2w2ak9udldlSl8ySXlSWnBUbVU2ZWRxMkR4WUVMSkt0WS1aWXZyWjZ3UEZiUlVOM0hIWF9HTXFldDhPSms2dWE3ZEgwQjlFQXV3c215N0EwNmV6ZUVmLUhGaEFyOE1Fa3lsOTk5cERON2szVjhWeTlJZUh0R1NjdDVDMmhnRkFxZEI4OTJUQmZaTzNDcUtEQmE1aFdKZDRyNUpOY3BuVTJkSA?oc=5",
-      "source": "Ouest-France",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZ0lHbHc0ZFlfXzA1RkVWa0dJSEV6SGNfZGpiNUZyd21ZQ1luaG9RM1VUYmRNSThOZC1lWjctTmdmb2l5RlpqOXFsanpHdGtvSWFIVHhmbkRHZWhMalloWEhwRlROemVFTGVHRnA2eG9OWV9oMnV0ZnJQcEZWakpSMmpxN0RNc2w2ak9udldlSl8ySXlSWnBUbVU2ZWRxMkR4WUVMSkt0WS1aWXZyWjZ3UEZiUlVOM0hIWF9HTXFldDhPSms2dWE3ZE",
-      "publishedAt": "2026-12-04T15:39:58.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann - Maddyness",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNERkSkpmLWE1QVJjTnJPQ0t4dHh5YmRiLTFFM1pPZDBIQkRkY0Y5OXl0UFJBaFNocGZFQ2RGc0tuMXRqbVBQRFhpeGZPX1R3MVI5dGFYb2FEb3p1cVMxMmdtdTF1V05sU19pWHhNejVLYjdOTWlEUUo0SHpDazhId3FhNFpfeVF5S0xTblg1dTFjcC1OaU1sVERPOGllbmVWQTR1Z0NGaTMtTlZJRS1zVGM1WTlzcFJ2bjI2WkNwbHNEdnRGM3hwbF9pNmpDZGxGUVEyU1c5QTJDX1d6YXh3bQ?oc=5",
-      "source": "Maddyness",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNERkSkpmLWE1QVJjTnJPQ0t4dHh5YmRiLTFFM1pPZDBIQkRkY0Y5OXl0UFJBaFNocGZFQ2RGc0tuMXRqbVBQRFhpeGZPX1R3MVI5dGFYb2FEb3p1cVMxMmdtdTF1V05sU19pWHhNejVLYjdOTWlEUUo0SHpDazhId3FhNFpfeVF5S0xTblg1dTFjcC1OaU1sVERPOGllbmVWQTR1Z0NGaTMtTlZJRS1zVGM1WTlzcFJ2bjI2WkNwbHNEdnRGM3hwbF",
-      "publishedAt": "2026-12-05T02:39:19.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
-    },
-    {
-      "title": "Six fake videos branded as Le Monde, AFP, Le Point and others pit Attal against Glucksmann - detector.media",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd1pSeF8tejR2SUxXOUpXbDZ2OThoWEQyNTdoZ3JPYmtYRkhxRWdfbEVDZV93ck4ydF9YSlJqUDVST3FHVHZPdHoyTUZKTkl0LXNkTTdYbjdCT0V2ck5GdXRqVU5RYVFOakt0V0JVTlhzeWpaNnhsV0RLQUlvQWpjM2ZZTWZpRE1KMERVQl85bFJuYjZJeng1TEVzVVVta29zY3luNWhEZ0d2UlhJN0l5V1hDbmlacUE2cHQwRnJqaExMaFdDSEpERmFUTi04UjVFeHpRaWxJX1I3R05HeW1wcXVVRVFCMHpkM0E?oc=5",
-      "source": "detector.media",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd1pSeF8tejR2SUxXOUpXbDZ2OThoWEQyNTdoZ3JPYmtYRkhxRWdfbEVDZV93ck4ydF9YSlJqUDVST3FHVHZPdHoyTUZKTkl0LXNkTTdYbjdCT0V2ck5GdXRqVU5RYVFOakt0V0JVTlhzeWpaNnhsV0RLQUlvQWpjM2ZZTWZpRE1KMERVQl85bFJuYjZJeng1TEVzVVVta29zY3luNWhEZ0d2UlhJN0l5V1hDbmlacUE2cHQwRnJqaExMaFdDSEpERm",
-      "publishedAt": "2026-12-04T15:34:16.000Z",
-      "lang": "en",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
-    },
-    {
-      "title": "'DiversifyEU' Nous faisons évoluer notre doctrine sur la concurrence et la défense commerciale », déclare le commissaire Séjourné - Agence Europe",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdGN3SE14ak5LVWlZUURGUDdnV1FWQWlJS2R2NkJWUmYxOF9zSjhKalJxalZqNmExU212NTZVaXF2YUlQNllUTVlDMl9OYWRuTUVJTGV3aC0xczBZc2VVVUg5bHRCMDB5S01VXzMtOGlyd3hiSk45VzVQRFRzSTZFdjNoUVBCcFVMZ1FGWnlPRzJLSkNFQnVRel8wLV9UemtDdTRLa3lvdVBlNXVZaFJRRmtfeUM4MElfb2xvdkJzVzlONzd3ZlZvTTIxTkZTUTlHNHVVQ01raWNnVlFDNFhIbWVZRERocm9idG00aVhGRTBkUWRSUi0wVmhGd0RpR2J0Qmw0bm1fSQ?oc=5",
-      "source": "Agence Europe",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxNdGN3SE14ak5LVWlZUURGUDdnV1FWQWlJS2R2NkJWUmYxOF9zSjhKalJxalZqNmExU212NTZVaXF2YUlQNllUTVlDMl9OYWRuTUVJTGV3aC0xczBZc2VVVUg5bHRCMDB5S01VXzMtOGlyd3hiSk45VzVQRFRzSTZFdjNoUVBCcFVMZ1FGWnlPRzJLSkNFQnVRel8wLV9UemtDdTRLa3lvdVBlNXVZaFJRRmtfeUM4MElfb2xvdkJzVzlONzd3ZlZvTT",
-      "publishedAt": "2026-12-04T20:36:48.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "sejourne"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
-    },
-    {
-      "title": "Gabriel Attal grand gagnant du débat sur l’IA",
-      "url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
-      "source": "Gabriel Attal — site officiel (actualités)",
-      "snippet": "À l’occasion du sommet Adopt IA, Gabriel Attal a participé au grand débat sur l’intelligence artificielle face à Bruno Retailleau, Raphaël Glucksmann, Marine Le Pen et Édouard Philippe. Ayant fait de l’intelligence artificielle l’un de ses quatre chantiers capitaux, il a défendu son ambition : faire de la France la pre",
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "lang": "fr",
-      "type": "official",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "official": "Gabriel Attal — site officiel (actualités)",
-      "firstSeenAt": "2026-12-05T04:47:01.254Z",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 35,
-    "new": 16,
-    "carried": 19,
-    "media": 34,
+    "total": 38,
+    "new": 31,
+    "carried": 7,
+    "media": 38,
     "agenda": 0,
-    "official": 1,
+    "official": 0,
     "coOccurrence": 0
   }
 }
