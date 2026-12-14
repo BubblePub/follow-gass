@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:20:46.283Z",
+  "generatedAt": "2026-12-14T11:05:39.574Z",
   "persons": [
     "attal",
     "sejourne"
@@ -7,9 +7,9 @@
   "lookbackHours": 48,
   "items": [
     {
-      "title": "\"Ça a été un choc\" : Gabriel Attal raconte comment il a appris la dissolution de l'Assemblée nationale - Franceinfo",
+      "title": "\"Ça a été un choc\" : Gabriel Attal raconte comment il a appris la dissolution de l'Assemblée nationale - franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcmdycmFSZUF0LVMxQ3UzcF9vRDV1V0RoZmhqdm1DUFdWYTdic2pCRWI3N0VKSmVXQ2xwR1cyWm9jcXN4cmFEbGJ4bHBoR21TSjhiaWxVcVBtbkhyU0VCNnM5UWJiWmFUSmdXMzZMZmlwR1ktbEZNcFZPdDRiMXRfX0UzaTlGVEg5eElvd0lWM3h0V29PSnJvY3pSb2hhR1VmSFRabVJKeDA3eUpfQ2p2VGRFSmFSU3hKLV8wbmJuZWo0VzFad01RckVSUTlqSVZraG9uS2ExclNqdTM2MHdKNXB3Zmk4OUh6QmttSFNKQksyWTdPTmpneF84T1M4QQ?oc=5",
-      "source": "Franceinfo",
+      "source": "franceinfo",
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcmdycmFSZUF0LVMxQ3UzcF9vRDV1V0RoZmhqdm1DUFdWYTdic2pCRWI3N0VKSmVXQ2xwR1cyWm9jcXN4cmFEbGJ4bHBoR21TSjhiaWxVcVBtbkhyU0VCNnM5UWJiWmFUSmdXMzZMZmlwR1ktbEZNcFZPdDRiMXRfX0UzaTlGVEg5eElvd0lWM3h0V29PSnJvY3pSb2hhR1VmSFRabVJKeDA3eUpfQ2p2VGRFSmFSU3hKLV8wbmJuZWo0VzFad01Rck",
       "publishedAt": "2026-12-13T06:02:42.000Z",
       "lang": "fr",
@@ -19,6 +19,36 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-13T10:20:46.283Z",
+      "isNew": false
+    },
+    {
+      "title": "Premier meeting de David Lisnard: \"Tout ça est quand même très flou\", observe Prisca Thévenot, soutien de Gabriel Attal - BFM",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQMGVoX05FMUVqNmk1Z2h3bk11ZG1GNnhHdlNZbWR2aExqNENrYURvTWp4bVByT1AwUVQ1dHdCblpPZW1ibEVwMTRCS3FReUVfZjNqaHRQMnFvSlhvZjF2MWZFdjZNTXllZm02U2NJaExKbjd0V3ZIYkp0QU1HaW1acnhabC1ycnNFNXRKNnVjTE9vc0l2NDE2TXU4ZEZ1M0RYXzBuX2pkRkJZdjBkeTd1aWtidTlTOFlxWWtfXzFTdjVQblNtSDg3aGpmTkZPV2k0QnlrVjBTcVFuZTZnREgwWkpvc2x1bkwyMTJMaDljcWhtV0lLbFFlcEFCaU5PRDNlUmlJTm15cXVEOGpFX3VjMmp4Y2ZCMXBZc0M1NzNYMTVSbTFk?oc=5",
+      "source": "BFM",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipAJBVV95cUxQMGVoX05FMUVqNmk1Z2h3bk11ZG1GNnhHdlNZbWR2aExqNENrYURvTWp4bVByT1AwUVQ1dHdCblpPZW1ibEVwMTRCS3FReUVfZjNqaHRQMnFvSlhvZjF2MWZFdjZNTXllZm02U2NJaExKbjd0V3ZIYkp0QU1HaW1acnhabC1ycnNFNXRKNnVjTE9vc0l2NDE2TXU4ZEZ1M0RYXzBuX2pkRkJZdjBkeTd1aWtidTlTOFlxWWtfXzFTdjVQblNtSDg3aG",
+      "publishedAt": "2026-12-13T22:29:02.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-14T11:05:39.574Z",
+      "isNew": true
+    },
+    {
+      "title": "Lisnard, Philippe, Attal : ces élus de la droite et du centre unis à Saint-Étienne et en total désaccord pour 2027 - Le Progrès",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUndqamhBYkkwdnlaa3B4cDF2SFVCdXhPdmNVX2V6RFRNYU9tTUd3bmxsTlZlN0RwSW5VbW81TzI1QkRKby1yOGMxVzFLM3c3VTVPMkhCeUE2Q0FmaV9VZW9DM3R4dVRXS0JaRGl1MGhyWXcwY3Q2b2cxYmlmUHZwdDJXVUg4Rl9fNi1EV2R3cXcwWVlnYWxqTTdDWkVqbDJqRmFfWkpGZFBfbE9Bc2RuTTBnSldYQ2VMQ3BYeG0ydE1ZVkdoTTVOanNkRkdfZGJlQ0pzaUVYWF95TC1TVS12ejRZbXI4VFJvaldqMjdR?oc=5",
+      "source": "Le Progrès",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUndqamhBYkkwdnlaa3B4cDF2SFVCdXhPdmNVX2V6RFRNYU9tTUd3bmxsTlZlN0RwSW5VbW81TzI1QkRKby1yOGMxVzFLM3c3VTVPMkhCeUE2Q0FmaV9VZW9DM3R4dVRXS0JaRGl1MGhyWXcwY3Q2b2cxYmlmUHZwdDJXVUg4Rl9fNi1EV2R3cXcwWVlnYWxqTTdDWkVqbDJqRmFfWkpGZFBfbE9Bc2RuTTBnSldYQ2VMQ3BYeG0ydE1ZVkdoTTVOan",
+      "publishedAt": "2026-12-13T18:02:19.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-14T11:05:39.574Z",
       "isNew": true
     },
     {
@@ -34,7 +64,7 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-13T10:20:46.283Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "Présidentielle 2027 : malgré des sondages en berne, Gabriel Attal cultive son statut d’outsider - lejdd.fr",
@@ -49,22 +79,22 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-13T10:20:46.283Z",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "Présidentielle 2027 : à Aix-en-Provence, les soutiens de Philippe et Attal appellent au débat face à Lisnard - La Provence",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNnpOaVJyV1Bsa0tkT1BfaHVTSUU0QklFT3F6OXJvY0dzYXB3OXV3NzFFb0pCaFc1UnlnVUV2eF9BVWJicWh5eTZuRXl5WkV6Z2t3V3Y5Tzc1RmstWWlhekgzZVVUSFJzaXVkWnlwZ2Jhb2xxTmlwWl9MQnVPbzAyaUxKMXpBQVd6TEdwT2VDSTBLaGVmZV9LUU1TUWNfdlktUFB3OU83cDd1MDBWejEwX3p6STZPdDBydm5sUl9QZDN4c2phaEZjR0tYYV82WHVyc1Q3QkpDaEpWcFAzMUpENTNJYjBRVEFOcFVvc3RWaTVocjNYY2x0Zg?oc=5",
-      "source": "La Provence",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNnpOaVJyV1Bsa0tkT1BfaHVTSUU0QklFT3F6OXJvY0dzYXB3OXV3NzFFb0pCaFc1UnlnVUV2eF9BVWJicWh5eTZuRXl5WkV6Z2t3V3Y5Tzc1RmstWWlhekgzZVVUSFJzaXVkWnlwZ2Jhb2xxTmlwWl9MQnVPbzAyaUxKMXpBQVd6TEdwT2VDSTBLaGVmZV9LUU1TUWNfdlktUFB3OU83cDd1MDBWejEwX3p6STZPdDBydm5sUl9QZDN4c2phaEZjR0",
-      "publishedAt": "2026-12-11T18:15:01.000Z",
+      "title": "Gabriel Attal face aux étudiants d'HEC : changer de modèle « au service des jeunes générations » - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uRUdscjlSck8wdGNFWmJYMEN4clJRd0dDOFlfVUJVbzB5aXFTMzh3U21EV1FDYXVoejNZMlhSRGV4MEYyenBVallmcFJvMlRKNzRzcjRzNVZNVnJUQ0J3T2xRTndhZWVZTVM1VnFHeWtGNkxRMzlHTjZPTQ?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5uRUdscjlSck8wdGNFWmJYMEN4clJRd0dDOFlfVUJVbzB5aXFTMzh3U21EV1FDYXVoejNZMlhSRGV4MEYyenBVallmcFJvMlRKNzRzcjRzNVZNVnJUQ0J3T2xRTndhZWVZTVM1VnFHeWtGNkxRMzlHTjZPTQ?oc=5\" target=\"_blank\">Gabriel Attal face aux étudiants d'HEC : changer de modèle « au service des jeune",
+      "publishedAt": "2026-12-13T17:00:02.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-12T12:31:21.616Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-14T11:05:39.574Z",
+      "isNew": true
     },
     {
       "title": "Gabriel Attal présidentielle 2027 : programme, sondages et actualité - L'Hémicycle",
@@ -79,6 +109,36 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-13T10:20:46.283Z",
+      "isNew": false
+    },
+    {
+      "title": "VIDÉO - Patrick Vignal rêve d'un rapprochement de Raphaël Glucksmann avec son candidat Gabriel Attal - ici.fr",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMmZpTlpEV1Q4SWFIeE9Ec3FwSUdSSUpPVFluekVBaDdnRDYxSWlfTkZIYTVFRE9MQWlxQzhhSDNtZEItRUxZZnRLQ1EwVWJkMGgxemd2LUxUOFZGVG5MMWJsc01icXp0bnZBSnRadW1Na1dsUnVHdkt0MG9ELXB0ZThjcXF6UVBGS3hFYTRHTlBJUGdxaDFYdm00akdMVGZUdmZzbnpMNFJiYTVGandsQjFGQjBQb0Iwa0hLQjB6bEhaRWMxSEN0aHJPVnZXNlprenpvQ2ZYVG92bm5fdWdaam1ESVdOZw?oc=5",
+      "source": "ici.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMmZpTlpEV1Q4SWFIeE9Ec3FwSUdSSUpPVFluekVBaDdnRDYxSWlfTkZIYTVFRE9MQWlxQzhhSDNtZEItRUxZZnRLQ1EwVWJkMGgxemd2LUxUOFZGVG5MMWJsc01icXp0bnZBSnRadW1Na1dsUnVHdkt0MG9ELXB0ZThjcXF6UVBGS3hFYTRHTlBJUGdxaDFYdm00akdMVGZUdmZzbnpMNFJiYTVGandsQjFGQjBQb0Iwa0hLQjB6bEhaRWMxSEN0aH",
+      "publishedAt": "2026-12-14T06:00:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-14T11:05:39.574Z",
+      "isNew": true
+    },
+    {
+      "title": "« La seule chose que je veux, c'est que vous soyez libres » : Gabriel Attal se confie dans « Empreintes » - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sWVgtZFNFdDk0Tmp0X3BlZnpwSFVKS2IxM09EaEtOOG1BdVloZ1k2UlNnbEFOY01HUnhSc3JpZnZ5TlMyV2h2cUd1YjZFbksyMG80SzFLczF1TzNfdjdmVFNNUl96Mm9BVUQ0OE15NGk4aU1RV0JYejJIZw?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9sWVgtZFNFdDk0Tmp0X3BlZnpwSFVKS2IxM09EaEtOOG1BdVloZ1k2UlNnbEFOY01HUnhSc3JpZnZ5TlMyV2h2cUd1YjZFbksyMG80SzFLczF1TzNfdjdmVFNNUl96Mm9BVUQ0OE15NGk4aU1RV0JYejJIZw?oc=5\" target=\"_blank\">« La seule chose que je veux, c'est que vous soyez libres » : Gabriel Attal se co",
+      "publishedAt": "2026-12-13T11:00:06.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-14T11:05:39.574Z",
       "isNew": true
     },
     {
@@ -94,36 +154,6 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-13T10:20:46.283Z",
-      "isNew": true
-    },
-    {
-      "title": "Gabriel Attal face au choix du centre et de la droite : poursuivre sa campagne ou miser sur une primaire commune - https://www.parlons-politique.fr/",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVUkwZzdLZ3lvNUhSMU9Ic1BCalg5ZWdVc3JnYWRzUHhhSlMyNXR4SUZVMmxzQVdUVDNNZUxQOG1aWWlwa0FVblB4dEJYVmlpdUpWaXlGN3pqTW9hc3RURHlXaW5oa2dNazU2TVgwME1udHdPQUdINUY4T3d0VER4S3QtMEFBdHROeHQtaFpzUFV4TWNBTXFQak50OTNPVHRncUh6OWtaQmZnRHFPVE5oSUtkS0U1ei1IWGZoMnZKeXhRZFBURUZiZDNrRFRXMUJLWjNVMzhyS0l3VGtSUGxEd2F3bm04cU9EY0lEdDZpMTRhdw?oc=5",
-      "source": "https://www.parlons-politique.fr/",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVUkwZzdLZ3lvNUhSMU9Ic1BCalg5ZWdVc3JnYWRzUHhhSlMyNXR4SUZVMmxzQVdUVDNNZUxQOG1aWWlwa0FVblB4dEJYVmlpdUpWaXlGN3pqTW9hc3RURHlXaW5oa2dNazU2TVgwME1udHdPQUdINUY4T3d0VER4S3QtMEFBdHROeHQtaFpzUFV4TWNBTXFQak50OTNPVHRncUh6OWtaQmZnRHFPVE5oSUtkS0U1ei1IWGZoMnZKeXhRZFBURUZiZD",
-      "publishedAt": "2026-12-13T08:50:51.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-13T10:20:46.283Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027 : Gabriel Attal en campagne dans un café de Granville, \"des lieux qui maintiennent un lien\" - ici.fr",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSVR4eURheGdnQ2lpajAweW5XYlc4cXp5ejVfU0x0Y2dyOTZCNlRSellibUZWRThhYmQ3elRpajl3aG9pZ3BmSzBGcFNmS05Kak5GWks0aW1LZ2h3V3JrSERmWGx3VVVjUGhZSHZpY2V0TjVtc282TEdwMmhFckh0R0pJNk1qWGNheGVvSERJMXIyLUVlalp3Sl9jcWl4ZW5rZkdVaWltbzNST1RRX01jTWZ4ZlYzQ1VCRG5zZmFZcUxjQmtwanVNRm1JZlpkdGJlV3VIRGFOZ0FmM3J4cTFBX1ZRY052VzVRb2VLdFhOTHNlU3l6NkE?oc=5",
-      "source": "ici.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSVR4eURheGdnQ2lpajAweW5XYlc4cXp5ejVfU0x0Y2dyOTZCNlRSellibUZWRThhYmQ3elRpajl3aG9pZ3BmSzBGcFNmS05Kak5GWks0aW1LZ2h3V3JrSERmWGx3VVVjUGhZSHZpY2V0TjVtc282TEdwMmhFckh0R0pJNk1qWGNheGVvSERJMXIyLUVlalp3Sl9jcWl4ZW5rZkdVaWltbzNST1RRX01jTWZ4ZlYzQ1VCRG5zZmFZcUxjQmtwanVNRm",
-      "publishedAt": "2026-12-11T16:13:40.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-12T12:31:21.616Z",
       "isNew": false
     },
     {
@@ -139,36 +169,21 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-13T10:20:46.283Z",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "VIDEO. \"Ça a été un choc\" : Gabriel Attal raconte comment il a appris la dissolution de l'Assemblée nationale - Franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WcHFWVFZ3eFhTYTNtOFdXUzNoNERubnlBVVpWdm1sa1ljMXUtTHFfUFppMDdtVGYwM3l5eVNJX0REMjNJa1cyY2lRNmFUc3lLUlZpekVXcUl3Vk8y?oc=5",
-      "source": "Franceinfo",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WcHFWVFZ3eFhTYTNtOFdXUzNoNERubnlBVVpWdm1sa1ljMXUtTHFfUFppMDdtVGYwM3l5eVNJX0REMjNJa1cyY2lRNmFUc3lLUlZpekVXcUl3Vk8y?oc=5\" target=\"_blank\">VIDEO. \"Ça a été un choc\" : Gabriel Attal raconte comment il a appris la dissolution de l'Assemblée nationale</a>&nbsp;&nbs",
-      "publishedAt": "2026-12-13T06:02:42.000Z",
+      "title": "À Granville, Gabriel Attal au comptoir et chez le poissonnier - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1Tms5ejJKZFJGQ2cxUGNhOTEwdjJFUTZFUF9IT0VFUVBuenFiY19VZ2d2aTZEV2RuWk5RV2RZRzhiemd0NmRZaWJfMC1QR2ZRRTl3NEFMZW02UklMTWxsUkhXYnlPallNOHFhNEV6QUVRTlNZaFNISjlJTmk?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFB1Tms5ejJKZFJGQ2cxUGNhOTEwdjJFUTZFUF9IT0VFUVBuenFiY19VZ2d2aTZEV2RuWk5RV2RZRzhiemd0NmRZaWJfMC1QR2ZRRTl3NEFMZW02UklMTWxsUkhXYnlPallNOHFhNEV6QUVRTlNZaFNISjlJTmk?oc=5\" target=\"_blank\">À Granville, Gabriel Attal au comptoir et chez le poissonnier</a>&nbsp;&nbsp;<fo",
+      "publishedAt": "2026-12-12T18:30:23.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-13T10:20:46.283Z",
-      "isNew": true
-    },
-    {
-      "title": "Gabriel Attal pourrait rejoindre David Lisnard? \"On n'est pas du tout là-dedans\", assure Céline Géraud, porte-parole de la campagne de Gabriel Attal - BFM",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQNUJjeDRoQ2Y5WkRzeVM3UDBrMEJGdlhCbEs2TmY5cUUyOFBKamZLMHpwNDFYdXI0dDJ1NTJKUnIyRHl1cW12ZkJ5VU95Xy1nSDg2OWJWRWxicEwtNW9YSFktakxkeUg1dXRLLVZySUlGWVVtX256MGg5NUNXNjFkS0lfMWZKcUNaVTVxdk1FbWxmMjF5ekhQLVZUcXVOU0JaVVNOUkg5cHMxLTB4cS1oVXVIa3owTHJzeFNTSnpmeXZJYlhFS1o0Sy1uMGtEd2ZIOWhjR3d5T3BaQjRuMEVPaVdPV2h4azhKNTBNZ2c1LU9sM3RaTkIwV0pOcHkxUGhBNW5DbFRmbW9ybU92SFdMNlJYQm9BanZKRGdIMUs4Qy1aUFU0TDlNZTJFS3NYS0tPWG9wbTUwOEstSTE5cXB1Z0diby1XaGd0VFk4?oc=5",
-      "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiywJBVV95cUxQNUJjeDRoQ2Y5WkRzeVM3UDBrMEJGdlhCbEs2TmY5cUUyOFBKamZLMHpwNDFYdXI0dDJ1NTJKUnIyRHl1cW12ZkJ5VU95Xy1nSDg2OWJWRWxicEwtNW9YSFktakxkeUg1dXRLLVZySUlGWVVtX256MGg5NUNXNjFkS0lfMWZKcUNaVTVxdk1FbWxmMjF5ekhQLVZUcXVOU0JaVVNOUkg5cHMxLTB4cS1oVXVIa3owTHJzeFNTSnpmeXZJYlhFS1o0Sy",
-      "publishedAt": "2026-12-11T18:38:03.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-13T10:20:46.283Z",
+      "firstSeenAt": "2026-12-14T11:05:39.574Z",
       "isNew": true
     },
     {
@@ -184,29 +199,29 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-13T10:20:46.283Z",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "« C’est important d’encourager les gens qui travaillent » : face à Gabriel Attal, des habitants de Granville racontent leur quotidien - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNbUtMdzNjQmtZVl90MWF0M1hoclVHYV9XYzNjNlZMQm5OOEU4aUU0MEIwOTBSMm9VMTZFQm9BVWp1MURYMUdWb0pkdWFETzdIMEpNLUliaDRDbUIzNXY2ZG9SdzJpZzdtX3h2Nl9fTTVtQ1hRbWthOGkxcHlOdllPa2psN0doN0w3MWdjTEVDSnd0WFJraGswZTNWdUcya3lGM1dpZ1p2ZFY1d295cC02SjFIRmlIbndMb0V3QW9qN2tFdGhXYm92al8tQnFtSGRScDdiNUVyNEV3LUdsc25nTkMySmF3azNRTko4SHk2eTZuLWdqQWpIS1l0c184SkVzck9wNFRzQ2RCOE1JNXVjTlNPQlVORjJKWTZ3bkNHTTFQWTV2a1ZiNFlJRV9WVGR5clA5NDdtVHZ0QQ?oc=5",
-      "source": "Ouest-France",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiugJBVV95cUxNbUtMdzNjQmtZVl90MWF0M1hoclVHYV9XYzNjNlZMQm5OOEU4aUU0MEIwOTBSMm9VMTZFQm9BVWp1MURYMUdWb0pkdWFETzdIMEpNLUliaDRDbUIzNXY2ZG9SdzJpZzdtX3h2Nl9fTTVtQ1hRbWthOGkxcHlOdllPa2psN0doN0w3MWdjTEVDSnd0WFJraGswZTNWdUcya3lGM1dpZ1p2ZFY1d295cC02SjFIRmlIbndMb0V3QW9qN2tFdGhXYm92al",
-      "publishedAt": "2026-12-11T18:41:34.000Z",
+      "title": "Gabriel Attal raconte sur France 5 la dissolution décidée sans lui - Mediaterranee",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcFBCSHItdnNLRGNkSUJrb0xNclVfcE9ZZWFVaDZ1RWpzSkdEUy1WaFZjR05xVjVNQ2FJWFhySXdIeUdnRzVfN2stTF90WUJJa3M3T3E0d0V0dlowZEZNSTZtZE5yU1NuSWVFOXpWMnZyZUUtLU5QZVpnbEJhRVpQdmdFRWZJT1BOY1BkdjVBRm05ZnlXRHNuaEZfVU5qRm54UVJqVzl3VzNjc2p0Qnc?oc=5",
+      "source": "Mediaterranee",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxOcFBCSHItdnNLRGNkSUJrb0xNclVfcE9ZZWFVaDZ1RWpzSkdEUy1WaFZjR05xVjVNQ2FJWFhySXdIeUdnRzVfN2stTF90WUJJa3M3T3E0d0V0dlowZEZNSTZtZE5yU1NuSWVFOXpWMnZyZUUtLU5QZVpnbEJhRVpQdmdFRWZJT1BOY1BkdjVBRm05ZnlXRHNuaEZfVU5qRm54UVJqVzl3VzNjc2p0Qnc?oc=5\" target=\"_blank\">Gabriel Atta",
+      "publishedAt": "2026-12-14T08:47:28.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-12T12:31:21.616Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-14T11:05:39.574Z",
+      "isNew": true
     },
     {
-      "title": "Vidéo Gabriel Attal accueilli par un concert de casseroles avant une réunion publique à Granville - Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRWdISzhzYnBybFVKNko3NWp2OXZMOGFSTW9DZnZNcjd5MTNJZG1oTTJ6NXBBbVNGNEdNR1plaDRrRkRRQkt4QkVEVnlJVDZUTDBPRXlJYzc3Z1VPU0NIY18wUW5mcUtNc0NpeVJKbXhzZVZwX2RHUnJuX05XeVpONm5DUWpBVGZYdmlEYnEwZjZ4Nm5walFrMmlqTkdmY0NtbGlIOWx4OGhYTUw0RHQ1c3piUS1lUjk4V1RKZUlMUnpaS2hhYUpFTW95TS10RHpFd1JFY2Q4YWZwRGNjbWUtRg?oc=5",
-      "source": "Actu.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRWdISzhzYnBybFVKNko3NWp2OXZMOGFSTW9DZnZNcjd5MTNJZG1oTTJ6NXBBbVNGNEdNR1plaDRrRkRRQkt4QkVEVnlJVDZUTDBPRXlJYzc3Z1VPU0NIY18wUW5mcUtNc0NpeVJKbXhzZVZwX2RHUnJuX05XeVpONm5DUWpBVGZYdmlEYnEwZjZ4Nm5walFrMmlqTkdmY0NtbGlIOWx4OGhYTUw0RHQ1c3piUS1lUjk4V1RKZUlMUnpaS2hhYUpFTW",
-      "publishedAt": "2026-12-11T18:06:01.000Z",
+      "title": "Gabriel Attal face au choix du centre et de la droite : poursuivre sa campagne ou miser sur une primaire commune - https://www.parlons-politique.fr/",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVUkwZzdLZ3lvNUhSMU9Ic1BCalg5ZWdVc3JnYWRzUHhhSlMyNXR4SUZVMmxzQVdUVDNNZUxQOG1aWWlwa0FVblB4dEJYVmlpdUpWaXlGN3pqTW9hc3RURHlXaW5oa2dNazU2TVgwME1udHdPQUdINUY4T3d0VER4S3QtMEFBdHROeHQtaFpzUFV4TWNBTXFQak50OTNPVHRncUh6OWtaQmZnRHFPVE5oSUtkS0U1ei1IWGZoMnZKeXhRZFBURUZiZDNrRFRXMUJLWjNVMzhyS0l3VGtSUGxEd2F3bm04cU9EY0lEdDZpMTRhdw?oc=5",
+      "source": "https://www.parlons-politique.fr/",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVUkwZzdLZ3lvNUhSMU9Ic1BCalg5ZWdVc3JnYWRzUHhhSlMyNXR4SUZVMmxzQVdUVDNNZUxQOG1aWWlwa0FVblB4dEJYVmlpdUpWaXlGN3pqTW9hc3RURHlXaW5oa2dNazU2TVgwME1udHdPQUdINUY4T3d0VER4S3QtMEFBdHROeHQtaFpzUFV4TWNBTXFQak50OTNPVHRncUh6OWtaQmZnRHFPVE5oSUtkS0U1ei1IWGZoMnZKeXhRZFBURUZiZD",
+      "publishedAt": "2026-12-13T08:50:51.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -214,179 +229,59 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-13T10:20:46.283Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027 : \"Pour anticiper Aval du Futur, il faut assumer une politique d'exception\" selon Gabriel Attal - ici.fr",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRk5wU2pabTZJSzF2ZjIyVnRGNEJXYkVfSjFWZ2tDTTNmYlZIOWdHMWhPdlM4SFJkbXVaMkZwbzVCa0oyT3ppeHJmM3h6NlNqT3NwbXFjVFRxbnVjUktqTld6WURodmw2WWZpbFdHclhLc3ViWWsteHBKUUNUUzRJY0NoQTI3ZHpCNzliN2poaHJndzZCSXBCZGhDQ01CWVdnOUJtcmFwS0Z3bDd1TWJvWmljZGFxcEZQbzdTZEtQRjRSSGltb0xDZUVFRjhnSk1VWlFNcXpDMFBpVmVCVjVCRG80ck1JMTVxRlZoT0ZxdFRva3RoR0dBOUttYw?oc=5",
-      "source": "ici.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRk5wU2pabTZJSzF2ZjIyVnRGNEJXYkVfSjFWZ2tDTTNmYlZIOWdHMWhPdlM4SFJkbXVaMkZwbzVCa0oyT3ppeHJmM3h6NlNqT3NwbXFjVFRxbnVjUktqTld6WURodmw2WWZpbFdHclhLc3ViWWsteHBKUUNUUzRJY0NoQTI3ZHpCNzliN2poaHJndzZCSXBCZGhDQ01CWVdnOUJtcmFwS0Z3bDd1TWJvWmljZGFxcEZQbzdTZEtQRjRSSGltb0xDZU",
-      "publishedAt": "2026-12-12T06:00:27.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-12T12:31:21.616Z",
       "isNew": false
     },
     {
-      "title": "Elections présidentielles 2027. Gabriel Attal a fait un arrêt surprise à Coutances - lamanchelibre.fr",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd3dodGVjeG5ncWx2SkNGelFKY29rczlVZjNrNzdvb3NuSnVrc3luZnNzakh1NWhlVzRadG0ydmZLSmNEaGxkRF9OQmhvZ3Zfcy0wTnR3QTNOa3Y1RlRuMGFlb0M4OHNKenZYeExoNm40ajhOZUJYQVROaHRSbTFSQUllZ1FBZ25jZ1hmQUx1b0tUU1FFdFZwNTJLZlRWOWh6NVZxTTF5S3VQUEdFN1JKNUFaMVdyWU9KMTlYSDNlUXZrSFhURTBV?oc=5",
-      "source": "lamanchelibre.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQd3dodGVjeG5ncWx2SkNGelFKY29rczlVZjNrNzdvb3NuSnVrc3luZnNzakh1NWhlVzRadG0ydmZLSmNEaGxkRF9OQmhvZ3Zfcy0wTnR3QTNOa3Y1RlRuMGFlb0M4OHNKenZYeExoNm40ajhOZUJYQVROaHRSbTFSQUllZ1FBZ25jZ1hmQUx1b0tUU1FFdFZwNTJLZlRWOWh6NVZxTTF5S3VQUEdFN1JKNUFaMVdyWU9KMTlYSDNlUXZrSFhURTBV?o",
-      "publishedAt": "2026-12-11T15:58:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-12T12:31:21.616Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle. « Montrer qu’il y a encore des savoir-faire normands » : dans la Manche, cette ferronnerie a reçu le candidat Gabriel Attal - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRWdFTExlSFlFQTYtRE1hNHpXZk9iSjdVWFlfWTJmZUFsTmh4dWZBMzdUVkp2VFctQTlIczFkd3N0UC15b01jZW1WcHJERGUwbVFScW1KZEp6MGctNHB3RzFLa1ZucVJzVmxtTHFxUnBncnlQR2VWLWZNSDlFTGJoX3M1V2R3M0M5UElJenI0X0xyenVzY09IRjNhNjNfd3dRVXZ4MjhEeUFPU3Q0YUN1UGdvYWU0Uk5oM1JWcUhCR1RFb2tWSmRiTWxHWk1kTFFWSnhocHhnaDAtM1ZBbVMwRU1vX0dTbU5ZSGhOVjVMSWM0bTk0ODVaSEVWWnUwa1ZSUkZsY2NHNC1HbjFGWnFoeHhvMXhFTUlZQWw4VDh2YkVPbFpDOFplZDhZRDYwM215cW5QRGlNbVp3RDZ2TVdZbA?oc=5",
+      "title": "INFOGRAPHIE. Présidentielle 2027 : gauche, droite… Sous la Ve République, l’union au premier tour est-elle un gage de victoire ? - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNVUJXUkFsLUtPNXUxdE84bDhxZkRVckY0WG5xLWx6SkFqeDhRWWRvSE9Db0hzOF9yWDZpSkIwMlp3aG5BeVJ0eGIzNGUyanNldFBvSElUdnFjdWwxTWpnSHJySmU5WUlhZ1hndnVGTnpKTUQ2YnNSOGhOaWNRRHEzTXlWM0swdG1HV0FOWm1RUFRZNDZJX2o0ZThvOVFybjdaSllQb19CaEhaWU9PWW5XeElFUjNKVXlLSmdWa1BhbC04MlNlU3VLVzZhT1pGd00tbnlKVV9zbmxVU2VPU19LZTV3NWdCZDZaQ1VFdkNIM1ZVa2FISHVUOG1XM1IwSnN5aHAtamtsd0xUZW5KSTRRT2xybnc0MjNqd3JNUXkwUndQQjA0SUFDN0c3NDRvTS16TDFn?oc=5",
       "source": "Ouest-France",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRWdFTExlSFlFQTYtRE1hNHpXZk9iSjdVWFlfWTJmZUFsTmh4dWZBMzdUVkp2VFctQTlIczFkd3N0UC15b01jZW1WcHJERGUwbVFScW1KZEp6MGctNHB3RzFLa1ZucVJzVmxtTHFxUnBncnlQR2VWLWZNSDlFTGJoX3M1V2R3M0M5UElJenI0X0xyenVzY09IRjNhNjNfd3dRVXZ4MjhEeUFPU3Q0YUN1UGdvYWU0Uk5oM1JWcUhCR1RFb2tWSmRiTW",
-      "publishedAt": "2026-12-11T14:56:24.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiswJBVV95cUxNVUJXUkFsLUtPNXUxdE84bDhxZkRVckY0WG5xLWx6SkFqeDhRWWRvSE9Db0hzOF9yWDZpSkIwMlp3aG5BeVJ0eGIzNGUyanNldFBvSElUdnFjdWwxTWpnSHJySmU5WUlhZ1hndnVGTnpKTUQ2YnNSOGhOaWNRRHEzTXlWM0swdG1HV0FOWm1RUFRZNDZJX2o0ZThvOVFybjdaSllQb19CaEhaWU9PWW5XeElFUjNKVXlLSmdWa1BhbC04MlNlU3VLVz",
+      "publishedAt": "2026-12-14T05:30:56.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-12T12:31:21.616Z",
-      "isNew": false
-    },
-    {
-      "title": "Gabriel Attal en déplacement dans la Manche sur le travail - Presse Agence",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeElaU1lHbnFXdnNlUmstQmdweU1yaFJXOXhTQ2hlNWdMUmN1SEhreEZySHdSN0RRWW83WVU3WkRlX0pIWFZZU0xQbW5YbjUzNWd5ZkRMSEtJTGgzUjg4MDVsYi1kaldMOERRZ2wwdjh3aGI2eDhyNm1TM3JVekRQb2Rkb0RZSTlaUWg4LVhTa0ZmWFhJVV9UUjg5YTZWOXMtdG1zeGVYUGUycTNWMGNxSkZDcEZVS3gyampvcA?oc=5",
-      "source": "Presse Agence",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQeElaU1lHbnFXdnNlUmstQmdweU1yaFJXOXhTQ2hlNWdMUmN1SEhreEZySHdSN0RRWW83WVU3WkRlX0pIWFZZU0xQbW5YbjUzNWd5ZkRMSEtJTGgzUjg4MDVsYi1kaldMOERRZ2wwdjh3aGI2eDhyNm1TM3JVekRQb2Rkb0RZSTlaUWg4LVhTa0ZmWFhJVV9UUjg5YTZWOXMtdG1zeGVYUGUycTNWMGNxSkZDcEZVS3gyampvcA?oc=5\" target=\"_",
-      "publishedAt": "2026-12-12T00:00:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-11T12:22:13.627Z",
-      "isNew": false
-    },
-    {
-      "title": "Retraites : le RN défend les pensionnés, Attal dénonce la gérontocratie… mais qui paiera la dette ? - Causeur",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ0dlUDZmT1NPTllEN1BJTzRLWmtwR3BCV005RU5ybF91aTdUZ2o4WnNmZ2hPbGk1ZXZFc0lsX3V1N1pSSmdWSEY3X1BhbExCdXhOVktWNXM1N0xZVHFIQnhLRF9RU2p1X2hEUmhZbENzeFhDTTR0UXlpNk5NX1ZHY2RkVjJsVTRrRVA1ek8wVTMydzFlTWxQT0h5QUREUQ?oc=5",
-      "source": "Causeur",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNZ0dlUDZmT1NPTllEN1BJTzRLWmtwR3BCV005RU5ybF91aTdUZ2o4WnNmZ2hPbGk1ZXZFc0lsX3V1N1pSSmdWSEY3X1BhbExCdXhOVktWNXM1N0xZVHFIQnhLRF9RU2p1X2hEUmhZbENzeFhDTTR0UXlpNk5NX1ZHY2RkVjJsVTRrRVA1ek8wVTMydzFlTWxQT0h5QUREUQ?oc=5\" target=\"_blank\">Retraites : le RN défend les pens",
-      "publishedAt": "2026-12-11T16:52:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-12T12:31:21.616Z",
-      "isNew": false
-    },
-    {
-      "title": "Budget 2027 : \"Le budget qui va sortir est imparfait mais ça aurait été encore plus catastrophique pour les Français que le gouvernement tombe\", estime Jad Zahab, porte-parole de la campagne de Gabriel Attal - BFM",
-      "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOaGtTWHVSNGo2cU9oOGE4OUlQWThNVlZEUmgzSWFIb2pJNEJzTURtU2gxWU1sa1ZlY0N6Tmhvc3lHLW9jWXB3M1FVdmVzQWRNblFNd1RMTmhGamRBM1EtRkNsMkdzWHZDbm83VTdRRlVycTEwYjZVdmZiU21JWnh3WS1CeHhuT3gwdWV1SkpVLVZ4WFV3ckFRZGlnVm5zeHdyaXczWFBGMXdrcE94Nlp1VjZlVHUycEFSMmJFOE9XNERkcGVjMnFUVFhkV2FoMGh4UkVyUGZZeTRPNTZhZlBucTQzYmQ5M1RpX1ZDNGk0RTRubERBZ3NLOGk5cmNhQWRKY1FraDRDdmJxNi01aXFPTWhfb0VGZjdoXzVGbGwzcnFhVU01RXktbE5kR1hSZF9vMGtmb0FDTzdtS1dCWEFLRlVIeHFsLVIteEpab1JweWxFVncwY0U2V3FMa2N4ZXljMkZBcW8xajVzVGJIS3RzZVVGempjcU9WaG80dmh0endzdDVheXV0VQ?oc=5",
-      "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiANBVV95cUxOaGtTWHVSNGo2cU9oOGE4OUlQWThNVlZEUmgzSWFIb2pJNEJzTURtU2gxWU1sa1ZlY0N6Tmhvc3lHLW9jWXB3M1FVdmVzQWRNblFNd1RMTmhGamRBM1EtRkNsMkdzWHZDbm83VTdRRlVycTEwYjZVdmZiU21JWnh3WS1CeHhuT3gwdWV1SkpVLVZ4WFV3ckFRZGlnVm5zeHdyaXczWFBGMXdrcE94Nlp1VjZlVHUycEFSMmJFOE9XNERkcGVjMnFUVF",
-      "publishedAt": "2026-12-11T16:16:52.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-12T12:31:21.616Z",
-      "isNew": false
-    },
-    {
-      "title": "Retraites : quand le candidat Gabriel renie le Premier ministre Attal - FrontPopulaire.fr",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVE1GWDZ5UXViUmlFa3ZSWW5nYjlnQUlxX2p4dUtoeDh3d2ZxYjZCa1RxWlZuY0Y4UTVuRUVjaXlGdmpFclJxVmlGT1lJU2VCb21qYldfcG04b2taN25nZ2oyVzM0amY1Z0FfWGEzRlNfbkNSVWtUQTlaS3c2MGgzNkJVQlY5bkh1R0J5TEJoYWljT2VqT0VrdFkyczVwUU1HeU1ENkxOd082eTJfTldUb1Q2bWVTT3pWMjRLYTF0N3FnR1E?oc=5",
-      "source": "FrontPopulaire.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVE1GWDZ5UXViUmlFa3ZSWW5nYjlnQUlxX2p4dUtoeDh3d2ZxYjZCa1RxWlZuY0Y4UTVuRUVjaXlGdmpFclJxVmlGT1lJU2VCb21qYldfcG04b2taN25nZ2oyVzM0amY1Z0FfWGEzRlNfbkNSVWtUQTlaS3c2MGgzNkJVQlY5bkh1R0J5TEJoYWljT2VqT0VrdFkyczVwUU1HeU1ENkxOd082eTJfTldUb1Q2bWVTT3pWMjRLYTF0N3FnR1E?oc=5\" ",
-      "publishedAt": "2026-12-11T16:00:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-12T12:31:21.616Z",
-      "isNew": false
-    },
-    {
-      "title": "David Lisnard dans L’Heure de Vérité : les clés d’un record - Causeur",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW1VZUlxSnRsQVdnNjFWVVR4VzczS01PS2Q4UXhuR3lQT19iV1NFMFE3VnpfcGxaZkZ5LW9oWlRudWhzX2NmSTY3T3dQWnZYQVYxTDNWRkRiUnp1Y1NpVi1vVVkxdGM2UjBCd3N4bzlNbmp2WDFLU3F4d3VFLUVob0lBZEdUaXFtQXpwQTh2WUlvclZVTUdlbndRS0FFdjFxVVU4blJR?oc=5",
-      "source": "Causeur",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNeW1VZUlxSnRsQVdnNjFWVVR4VzczS01PS2Q4UXhuR3lQT19iV1NFMFE3VnpfcGxaZkZ5LW9oWlRudWhzX2NmSTY3T3dQWnZYQVYxTDNWRkRiUnp1Y1NpVi1vVVkxdGM2UjBCd3N4bzlNbmp2WDFLU3F4d3VFLUVob0lBZEdUaXFtQXpwQTh2WUlvclZVTUdlbndRS0FFdjFxVVU4blJR?oc=5\" target=\"_blank\">David Lisnard dans L’He",
-      "publishedAt": "2026-12-11T19:09:25.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-12T12:31:21.616Z",
-      "isNew": false
-    },
-    {
-      "title": "« C’est important d’encourager les gens qui travaillent » : face à Gabriel Attal, des habitants de Granville racontent leur quotidien - maville.com",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQWZLSDNWOXVtQXNONDZRVmJyeVdKOF82eFRBcWM4WkVkaDd5dlhKWjB3QkZjLUVGblI0Vl9fd18wLWJIbk1EOEltQUl0S09SMk8wSFNlcFBRV2lGSWtuSUtiWDJGTEJ6TkhLYlpMVC13d19rY1dURm9HazJwS2hkaXEtbU1jaTJuNk4wLTE2bjAyTFhpRFRSSzRPMUx6S24tZUI3TFdHTElIa2MwQWsxbmZCS1R4VWxNU1BjNVRweE0zQ1pQSlYwTkMzSFVYbmVKcFhXV0plSHFrNEkwandFN2tCUWk4X0tSbjN1LU5FUU43T2xiUlhoM3RfRVhRdTFoU19wV29UVHZpWDdLeFpGUFNhN013Sk14QVE?oc=5",
-      "source": "maville.com",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimgJBVV95cUxQQWZLSDNWOXVtQXNONDZRVmJyeVdKOF82eFRBcWM4WkVkaDd5dlhKWjB3QkZjLUVGblI0Vl9fd18wLWJIbk1EOEltQUl0S09SMk8wSFNlcFBRV2lGSWtuSUtiWDJGTEJ6TkhLYlpMVC13d19rY1dURm9HazJwS2hkaXEtbU1jaTJuNk4wLTE2bjAyTFhpRFRSSzRPMUx6S24tZUI3TFdHTElIa2MwQWsxbmZCS1R4VWxNU1BjNVRweE0zQ1pQSlYwTk",
-      "publishedAt": "2026-12-11T19:41:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-12T12:31:21.616Z",
-      "isNew": false
-    },
-    {
-      "title": "« C’est important d’encourager les gens qui travaillent » : face à Gabriel Attal, des habitants de Granville racontent leur quotidien - maville.com",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOTXFvajk4V1VNeFR5ZkxHRG9pU2dIZUtkRVNPLUdQTUZpYU5HbTZQM3R6OVpKU2s1UTlpU3FLNW9YN0NIcEFHZ1MwTTdJQWRuZzJiQnRMdDdZUVNmQXRCY0pMMllRMjBVemNtUE1zUjFhNi1FWGUtVkwwNWFOQzRqRmZtbEpra3IwODhRcDVGNi1iN1pOX09JNUVmYkZOa0NUb2NEU2x5M09jYkRqMExGcUwzMjJSOGtFMk43VVVjQjBZcVlyMi16WnRob0RGMEdab1BwUVEybzZqc3lNV0o2NDJMNHU1dzBCdk5tUmM2LWowZjM2YXBLVVRuaGpmLXRZd3FmcC1JbVY0M1pObHJzaXVXQlhwVm1kb1lJ?oc=5",
-      "source": "maville.com",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwJBVV95cUxOTXFvajk4V1VNeFR5ZkxHRG9pU2dIZUtkRVNPLUdQTUZpYU5HbTZQM3R6OVpKU2s1UTlpU3FLNW9YN0NIcEFHZ1MwTTdJQWRuZzJiQnRMdDdZUVNmQXRCY0pMMllRMjBVemNtUE1zUjFhNi1FWGUtVkwwNWFOQzRqRmZtbEpra3IwODhRcDVGNi1iN1pOX09JNUVmYkZOa0NUb2NEU2x5M09jYkRqMExGcUwzMjJSOGtFMk43VVVjQjBZcVlyMi16Wn",
-      "publishedAt": "2026-12-11T19:41:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-12T12:31:21.616Z",
-      "isNew": false
-    },
-    {
-      "title": "“Who Can Be Afraid of a Debate?”: Édouard Philippe Challenges David Lisnard Before Lyon Rally - Entrevue.fr",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaDRiWmdMa3YxODVFV25iUjQzX1BnZ2VJZl9VTG9kczNKdXlIZGlNWXhROUhEc1NtY3ZGSWZZV0hRWWxKT0xvVmN0T3djMkktUmdYVVdGbjl1RHNkdjBNRG56R2s5c0c0U1VsOWNjcWR2VnVYREgyY1BaQ052NUNRVVE5WjdBY29YaFdGQ0RVUlF0cHV4U2k2Y3Nrb2l5SzNMQ0FWWXlkeTBodjZlYkJZ?oc=5",
-      "source": "Entrevue.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQaDRiWmdMa3YxODVFV25iUjQzX1BnZ2VJZl9VTG9kczNKdXlIZGlNWXhROUhEc1NtY3ZGSWZZV0hRWWxKT0xvVmN0T3djMkktUmdYVVdGbjl1RHNkdjBNRG56R2s5c0c0U1VsOWNjcWR2VnVYREgyY1BaQ052NUNRVVE5WjdBY29YaFdGQ0RVUlF0cHV4U2k2Y3Nrb2l5SzNMQ0FWWXlkeTBodjZlYkJZ?oc=5\" target=\"_blank\">“Who Can Be",
-      "publishedAt": "2026-12-12T19:13:38.000Z",
-      "lang": "en",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-13T10:20:46.283Z",
+      "firstSeenAt": "2026-12-14T11:05:39.574Z",
       "isNew": true
     },
     {
-      "title": "À Gouville-sur-Mer, Gabriel Attal dans l&#x27;atelier des ferronniers de Notre-Dame",
-      "url": "https://attalpresident.fr/actualites/gabriel-attal-ferronnerie-picard-duboscq-gouville",
+      "title": "L’IA, grand impensé de la présidentielle - Libre Journal",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfZl9SNW5SRWFEWnY3bjhmYlRjOTA4WWJxZ29yOWRaaUJSRGplWmkwOUxGNTVfZV9LZ3pRR3B1MUotYUMtaHBnamN0UzhQeGZqTkk5V2VMYVgxTWM5YnVIYzJIa0t4ZDhzVVRIZHlRalNQZFNxS2UxWnVoQQ?oc=5",
+      "source": "Libre Journal",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBfZl9SNW5SRWFEWnY3bjhmYlRjOTA4WWJxZ29yOWRaaUJSRGplWmkwOUxGNTVfZV9LZ3pRR3B1MUotYUMtaHBnamN0UzhQeGZqTkk5V2VMYVgxTWM5YnVIYzJIa0t4ZDhzVVRIZHlRalNQZFNxS2UxWnVoQQ?oc=5\" target=\"_blank\">L’IA, grand impensé de la présidentielle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lib",
+      "publishedAt": "2026-12-12T21:07:17.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-14T11:05:39.574Z",
+      "isNew": true
+    },
+    {
+      "title": "Une nomination au gouvernement et une ancienne relation ravivée au cœur des questions : la mise au point de l'entourage d'un ministre en 2024 - Closer",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNS19fcHJSVXRJRXUzR1Z5ZUVmTHU2TnJjOEcxS2xYNkVJRzY4alZqbEZqSlpscHRJQjVtOHFXTHhzT2Z3cTMzQ0lwSFJpLUZZQzVvemRHNFhOQ0gwbmRFWnR2U09Mc0Q0U0gyOTlVaEFlNWlmalFlenpTajlMME5wb3lxb2NkWFhFMUpUcVZXWU1rOEwtSjcyS3J4aV9DNnZVcVVOcWt4U2VtM1lIYXlZWDdnSld0X1hRMlYxUkxTVDFVbWhkTllwQjQ3NF9nV21mck9qLXlqTlMyUmFWRkVHeWJfYXFQMldjWG9ZdGhaTEZ0a3JHX2dWS3E3YTNPNVJmcW8zQWZUM2I1X2FseXc?oc=5",
+      "source": "Closer",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxNS19fcHJSVXRJRXUzR1Z5ZUVmTHU2TnJjOEcxS2xYNkVJRzY4alZqbEZqSlpscHRJQjVtOHFXTHhzT2Z3cTMzQ0lwSFJpLUZZQzVvemRHNFhOQ0gwbmRFWnR2U09Mc0Q0U0gyOTlVaEFlNWlmalFlenpTajlMME5wb3lxb2NkWFhFMUpUcVZXWU1rOEwtSjcyS3J4aV9DNnZVcVVOcWt4U2VtM1lIYXlZWDdnSld0X1hRMlYxUkxTVDFVbWhkTllwQj",
+      "publishedAt": "2026-12-13T08:00:16.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "sejourne"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-14T11:05:39.574Z",
+      "isNew": true
+    },
+    {
+      "title": "Grand Oral du tourisme : Gabriel Attal veut un ministre du Tourisme de plein exercice",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-grand-oral-tourisme",
       "source": "Gabriel Attal — site officiel (actualités)",
-      "snippet": "Vendredi 11 décembre, Gabriel Attal a conclu son déplacement dans la Manche à Gouville-sur-Mer, dans les ateliers de la ferronnerie d&#x27;art Picard Duboscq, l&#x27;entreprise qui a rénové des grilles de Notre-Dame de Paris.",
-      "publishedAt": "2026-12-12T19:30:02.042Z",
+      "snippet": "Le 1er décembre, à l&#x27;InterContinental Paris Le Grand, Gabriel Attal a répondu aux professionnels du tourisme lors du Grand Oral consacré à la présidentielle. Fiscalité, salaires, logement des saisonniers, données, simplification : il a détaillé ce qu&#x27;il ferait pour un secteur qu&#x27;il place au cœur de son p",
+      "publishedAt": "2026-12-14T11:00:03.377Z",
       "lang": "fr",
       "type": "official",
       "persons": [
@@ -394,15 +289,15 @@
       ],
       "coOccurrence": false,
       "official": "Gabriel Attal — site officiel (actualités)",
-      "firstSeenAt": "2026-12-13T10:20:46.283Z",
+      "firstSeenAt": "2026-12-14T11:05:39.574Z",
       "isNew": true
     }
   ],
   "stats": {
-    "total": 26,
-    "new": 13,
-    "carried": 13,
-    "media": 25,
+    "total": 19,
+    "new": 11,
+    "carried": 8,
+    "media": 18,
     "agenda": 0,
     "official": 1,
     "coOccurrence": 0
