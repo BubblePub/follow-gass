@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:20:46.918Z",
+  "generatedAt": "2026-12-17T03:34:59.965Z",
   "persons": [
     "attal",
     "sejourne"
@@ -7,33 +7,18 @@
   "lookbackHours": 48,
   "items": [
     {
-      "title": "Gabriel Attal à l’heure du choix : « J’ai toutes les raisons de me battre jusqu’au bout pour notre projet » - Le Figaro",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSnhmRkdSTm9pY2dNZEpuOUQwQTlBSUszUWxDWDlwOVhLdm8xUk1aelFzTFNCVlljS2lrX0F3RFF5YVFoYVh4ZTktdGdZNms4ekUwOGdzVkpkTHBhajVVNzhiV1hSYTYyRWlGd1kyaXYzZl9LMk5qc2p3SnJUTEsxTDFkR2NFUjg1U1I1RHpONlRBOVdOQmlWWWE5LXduSUV2YU12UW5aak5CUERaZWU1LU45VUwyZmJsTUFETjBvaXU5bVNOY2pXTXdLQTBYYVlIRkdXbjU2NjdwazVqVDNvNEJ1QkpiNG5ZQmRRNDNkREJ1UQ?oc=5",
-      "source": "Le Figaro",
-      "snippet": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSnhmRkdSTm9pY2dNZEpuOUQwQTlBSUszUWxDWDlwOVhLdm8xUk1aelFzTFNCVlljS2lrX0F3RFF5YVFoYVh4ZTktdGdZNms4ekUwOGdzVkpkTHBhajVVNzhiV1hSYTYyRWlGd1kyaXYzZl9LMk5qc2p3SnJUTEsxTDFkR2NFUjg1U1I1RHpONlRBOVdOQmlWWWE5LXduSUV2YU12UW5aak5CUERaZWU1LU45VUwyZmJsTUFETjBvaXU5bV",
-      "publishedAt": "2026-12-14T17:08:07.000Z",
+      "title": "L’anecdote un poil exagérée de Gabriel Attal - C presque le 20h de Bertrand Chameroy 16/12/26 - France TV",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZjR3cDVZRVQ4alFING1KR3BJandTQmFCTUZLOGlkMDNITzJwN2tKZGFQT0RPN3JyU012Z3FlTVUtQjN5d1FUcEtuc21xX1lEaXA3X2ZUUW5ESkZNa3l5TjIyRnVCUGR3SFBETkU3c3I1a3N4VHFGaVloc2hPeUJDLUtndU5wWk1Ldm44ZlhPN3BtNVhOQ0k2ZVVVUXVpd0g3M2JKbTRpT3pVLU9ZSDVUMERnelloWmpud3c4dWVSanlydDdPOTBaWVJKNi1lLVBiVUFlOUZsdFBwVTk2ZHd5azlEUzVnSmV1Q2RXclVtUmZWUTNzZ0E?oc=5",
+      "source": "France TV",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZjR3cDVZRVQ4alFING1KR3BJandTQmFCTUZLOGlkMDNITzJwN2tKZGFQT0RPN3JyU012Z3FlTVUtQjN5d1FUcEtuc21xX1lEaXA3X2ZUUW5ESkZNa3l5TjIyRnVCUGR3SFBETkU3c3I1a3N4VHFGaVloc2hPeUJDLUtndU5wWk1Ldm44ZlhPN3BtNVhOQ0k2ZVVVUXVpd0g3M2JKbTRpT3pVLU9ZSDVUMERnelloWmpud3c4dWVSanlydDdPOTBaWV",
+      "publishedAt": "2026-12-16T19:13:59.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle 2027 : Edouard Philippe et Gabriel Attal lestés par leur statut d’héritiers d’Emmanuel Macron - Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdGJBUWUxOTU4MzFsOU16TmFvbm9OeGZKUGV4NmZERGNtZzM1aTQ3Y2hmOGZHUVFhQmc1QnlQZndLcmM2MmNjNVl1R1ROY3pGVXRUdUIzTVAycXhKOXlQY2drWjY4Um9tUlA3cnhPbFNSX2Z2QThJZDNsdkk2NkNZUHgzLXViaU81LWQ2NFlnaE1hSFIySUFzd2ZKeXpnUGhpbG1KSHcydGxhdmUwb1BhMFJjX0E4OXVxOEFEUTV2OWJCMUViTkRIRVltRWRwWmZJNGxOOTVfR3JlNW9JQXdMc0xucVplSnEyOUF5czR0R3pycVRYcmFBWjBCdDl6QTA4WnhwMU16QnpuZw?oc=5",
-      "source": "Le Monde.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxOdGJBUWUxOTU4MzFsOU16TmFvbm9OeGZKUGV4NmZERGNtZzM1aTQ3Y2hmOGZHUVFhQmc1QnlQZndLcmM2MmNjNVl1R1ROY3pGVXRUdUIzTVAycXhKOXlQY2drWjY4Um9tUlA3cnhPbFNSX2Z2QThJZDNsdkk2NkNZUHgzLXViaU81LWQ2NFlnaE1hSFIySUFzd2ZKeXpnUGhpbG1KSHcydGxhdmUwb1BhMFJjX0E4OXVxOEFEUTV2OWJCMUViTkRIRV",
-      "publishedAt": "2026-12-16T04:00:08.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-16T10:20:46.918Z",
+      "firstSeenAt": "2026-12-17T03:34:59.965Z",
       "isNew": true
     },
     {
@@ -64,14 +49,44 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-16T10:20:46.918Z",
+      "isNew": false
+    },
+    {
+      "title": "Gabriel Attal présidentielle 2027 : programme, sondages et actualité - L'Hémicycle",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydC1fRlBncTdmajJ6ZzByM1ZWbjBVeXNvNVZqNm1xMkFxX0JSbDZncVFsbnM2THFNeWtjMFc3Q096V215MWNnVmdfalRWeFVlMDJRS1JDOFloZw?oc=5",
+      "source": "L'Hémicycle",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydC1fRlBncTdmajJ6ZzByM1ZWbjBVeXNvNVZqNm1xMkFxX0JSbDZncVFsbnM2THFNeWtjMFc3Q096V215MWNnVmdfalRWeFVlMDJRS1JDOFloZw?oc=5\" target=\"_blank\">Gabriel Attal présidentielle 2027 : programme, sondages et actualité</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">L'Hémicycle</font>",
+      "publishedAt": "2026-12-16T19:22:03.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-13T10:20:46.283Z",
+      "isNew": false
+    },
+    {
+      "title": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal - Touteleurope.eu",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN3V3aWJfUTRqWGU2WmU5c1hsd0ludk1Yc2pJYjBvY1RBbEFnWENOalh1MkpCeVhCRi15TjFmMng0RlRwdHpLMTIwSjhfWnYxZ1A5akR6ckhid1BqbDd4M0NjZldNUWRTR1kzcEx3dzRRSC1xVTFMMEphQ3NyOGlTODFtbi1nMlEyYTQ4cmF5WTBXVkdrQWZaLTdDN0xwbk5YY29Ocm9jYjRSS3hJLVd4S1dHRnlWVFZlNW5xU3B6bTVUN3ozT0hCa2dNWmpXaDJhTjJzdm9HdkVvN0NodFRqT1ZweGxWaUk?oc=5",
+      "source": "Touteleurope.eu",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN3V3aWJfUTRqWGU2WmU5c1hsd0ludk1Yc2pJYjBvY1RBbEFnWENOalh1MkpCeVhCRi15TjFmMng0RlRwdHpLMTIwSjhfWnYxZ1A5akR6ckhid1BqbDd4M0NjZldNUWRTR1kzcEx3dzRRSC1xVTFMMEphQ3NyOGlTODFtbi1nMlEyYTQ4cmF5WTBXVkdrQWZaLTdDN0xwbk5YY29Ocm9jYjRSS3hJLVd4S1dHRnlWVFZlNW5xU3B6bTVUN3ozT0hCa2",
+      "publishedAt": "2026-12-16T19:17:01.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-17T03:34:59.965Z",
       "isNew": true
     },
     {
-      "title": "Présidentielle 2027 : un homme d’affaires déclare sous serment agir pour Gabriel Attal aux États-Unis, l’équipe de campagne nie tout accord - Midi Libre",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONFdzdmtDQklRUFRyU0cwVGwyRnhEeHRqNmpwMWxkNzdpNExVREQ2V2ZWQi1hTHlEOWZlU0xycWNENHh2aGU4cjlfcUFIYWVwQk1YM1VHcXo2SGE3eFRFRURldmtuQjBTVmlyYWV1MmRhSU1pQkFPbDMyblVDSmF5TWQzLXVicjZNUGM0ZHZrVzJFeXpxbW03Wk03RUtVY2tYRk9wRldscHQ0dkpxRmV6SzBfYnByb3JKS1JaU2EyOERwallFRjY2dkpsRk9wMlVtRl9kUXg3QnUydmkyWm1DUXhHQXZ3ZE1FeXUzTW02b2J3R2xLOGdHWWlIaVhyemF0Yk5LOTAyamlPLTREdHI1TQ?oc=5",
-      "source": "Midi Libre",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxONFdzdmtDQklRUFRyU0cwVGwyRnhEeHRqNmpwMWxkNzdpNExVREQ2V2ZWQi1hTHlEOWZlU0xycWNENHh2aGU4cjlfcUFIYWVwQk1YM1VHcXo2SGE3eFRFRURldmtuQjBTVmlyYWV1MmRhSU1pQkFPbDMyblVDSmF5TWQzLXVicjZNUGM0ZHZrVzJFeXpxbW03Wk03RUtVY2tYRk9wRldscHQ0dkpxRmV6SzBfYnByb3JKS1JaU2EyOERwallFRjY2dk",
-      "publishedAt": "2026-12-14T19:05:00.000Z",
+      "title": "Présidentielle 2027 : Gabriel Attal enterre sa primaire et justifie le maintien de sa candidature - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdExfbkplazNMNzJ2UVllbVhOQXQzMlRjdkpWelpCYXctY1J3WS1Ca3Q0U3dwU2NOLXdTT2JvQmRwRVJDRFhXZDJ4ck93M25ydlV2UzVGRVY2TS1zcEVrZFE5eFRQOU9LM0NDWkxsNnZDUjgzanhOMG8xcXJTSExxV0JUOXgtcXJaV0dVNzdZYk5mV2NDZFExWktHRnhHSk1RSXdRbF9Hc241Q2xReHA4MjJqNGQwY0c0MnpZY2Z0ZEc0OGxaUi1hSDBzNFYxX19Ba2FlLTNTMFpETTNmOFF6LU90M0RPVzM0dTRMaEV6NkhPQmVwTUZjTU50R3pxQzQ?oc=5",
+      "source": "Le Monde.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdExfbkplazNMNzJ2UVllbVhOQXQzMlRjdkpWelpCYXctY1J3WS1Ca3Q0U3dwU2NOLXdTT2JvQmRwRVJDRFhXZDJ4ck93M25ydlV2UzVGRVY2TS1zcEVrZFE5eFRQOU9LM0NDWkxsNnZDUjgzanhOMG8xcXJTSExxV0JUOXgtcXJaV0dVNzdZYk5mV2NDZFExWktHRnhHSk1RSXdRbF9Hc241Q2xReHA4MjJqNGQwY0c0MnpZY2Z0ZEc0OGxaUi1hSD",
+      "publishedAt": "2026-12-15T05:33:26.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -82,26 +97,11 @@
       "isNew": false
     },
     {
-      "title": "\"Il a perdu la main\" : pourquoi Gabriel Attal entend aller \"jusqu'au bout\" malgré une campagne présidentielle plombée - Franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbm9CaFdfQ01MY2JBdFFsWFdPTzNaREV2eWtVYW1KT2c3X1B1aWtaQjBRVjl5clpZb1R2ZVlHRFdwSEZNZUJNbWIydE5tdG9qT0VpckJRZGJqY25JMmU5enc5VkZvUzdNODUwa1N5RWc1Q3hIS3VCQ2dFV1ZQSGtwMDZ6UVEtNlAzZC04dU1tNXR2VXBxTS1US1Y5dlhtMjVsa25VLWpyYmpCMnozM0xwTUJOLURrQmc3ZnBIczBsaWtsX0plOHZBVU1jVkdqVllYdF9VczYyeWJhaEJTNEtRbmhKbDVNT29MRUdaZ3VvUF9yQQ?oc=5",
-      "source": "Franceinfo",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbm9CaFdfQ01MY2JBdFFsWFdPTzNaREV2eWtVYW1KT2c3X1B1aWtaQjBRVjl5clpZb1R2ZVlHRFdwSEZNZUJNbWIydE5tdG9qT0VpckJRZGJqY25JMmU5enc5VkZvUzdNODUwa1N5RWc1Q3hIS3VCQ2dFV1ZQSGtwMDZ6UVEtNlAzZC04dU1tNXR2VXBxTS1US1Y5dlhtMjVsa25VLWpyYmpCMnozM0xwTUJOLURrQmc3ZnBIczBsaWtsX0plOHZBVU",
-      "publishedAt": "2026-12-16T05:01:42.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-16T10:20:46.918Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature - LCP-Assemblée nationale",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZW1kcERiVWRyWTFFWVREY2lWSzh1Z04ySTlvREZOLUFTU21ISkdUZnByVXhaQzNsSFdSMUROQlZDcVBhSlRXYU55UlIwSWN3R21yVVRxcmdyQVRMUk9mOURncmM3OUhMMmRxSTE4VGIxV0J3dmpzNU1oLXdZQ1BWQnZvdFhRSjRyaTNYNmdXVW9HSEgzRnhzbGRWQ2Z1cW5VN1k2bl9DakhTN3BFbEd4dFV2cw?oc=5",
-      "source": "LCP-Assemblée nationale",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQZW1kcERiVWRyWTFFWVREY2lWSzh1Z04ySTlvREZOLUFTU21ISkdUZnByVXhaQzNsSFdSMUROQlZDcVBhSlRXYU55UlIwSWN3R21yVVRxcmdyQVRMUk9mOURncmM3OUhMMmRxSTE4VGIxV0J3dmpzNU1oLXdZQ1BWQnZvdFhRSjRyaTNYNmdXVW9HSEgzRnhzbGRWQ2Z1cW5VN1k2bl9DakhTN3BFbEd4dFV2cw?oc=5\" target=\"_blank\">Prési",
-      "publishedAt": "2026-12-14T17:51:26.000Z",
+      "title": "Présidentielle 2027 : en mauvaise posture, Gabriel Attal veut \"tracer sa route\" - France 24",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTENqS2ZIS3JpVFRrd2hpdXl3dFFKY2Z0MHFUZ09raHQxQ214OGI5bG1yZlBVaGlWTEV1TzJVeGtIdWRHTVQyRmRzWm9pckdGQmNhWWpTVWF0Z0M2OTBJbkR2RWVLeXRBM3l4Yk5yQkZ0bmJuNXJCUHhEU2V3R3NLMTFGNzV3c2xPOVJkNU1MY05wNFY1Ylk3OW9wd0UyM1U3WmZIZHN4ai1hRTdkTDdvQTA3TjR2SkdBTEM4?oc=5",
+      "source": "France 24",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTENqS2ZIS3JpVFRrd2hpdXl3dFFKY2Z0MHFUZ09raHQxQ214OGI5bG1yZlBVaGlWTEV1TzJVeGtIdWRHTVQyRmRzWm9pckdGQmNhWWpTVWF0Z0M2OTBJbkR2RWVLeXRBM3l4Yk5yQkZ0bmJuNXJCUHhEU2V3R3NLMTFGNzV3c2xPOVJkNU1MY05wNFY1Ylk3OW9wd0UyM1U3WmZIZHN4ai1hRTdkTDdvQTA3TjR2SkdBTEM4?oc=5\" target=\"_bl",
+      "publishedAt": "2026-12-15T13:14:41.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -124,44 +124,14 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-16T10:20:46.918Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027 : en mauvaise posture, Gabriel Attal veut \"tracer sa route\" - France 24",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTENqS2ZIS3JpVFRrd2hpdXl3dFFKY2Z0MHFUZ09raHQxQ214OGI5bG1yZlBVaGlWTEV1TzJVeGtIdWRHTVQyRmRzWm9pckdGQmNhWWpTVWF0Z0M2OTBJbkR2RWVLeXRBM3l4Yk5yQkZ0bmJuNXJCUHhEU2V3R3NLMTFGNzV3c2xPOVJkNU1MY05wNFY1Ylk3OW9wd0UyM1U3WmZIZHN4ai1hRTdkTDdvQTA3TjR2SkdBTEM4?oc=5",
-      "source": "France 24",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTENqS2ZIS3JpVFRrd2hpdXl3dFFKY2Z0MHFUZ09raHQxQ214OGI5bG1yZlBVaGlWTEV1TzJVeGtIdWRHTVQyRmRzWm9pckdGQmNhWWpTVWF0Z0M2OTBJbkR2RWVLeXRBM3l4Yk5yQkZ0bmJuNXJCUHhEU2V3R3NLMTFGNzV3c2xPOVJkNU1MY05wNFY1Ylk3OW9wd0UyM1U3WmZIZHN4ai1hRTdkTDdvQTA3TjR2SkdBTEM4?oc=5\" target=\"_bl",
-      "publishedAt": "2026-12-15T13:14:41.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
       "isNew": false
     },
     {
-      "title": "Gabriel Attal reconnaît que la primaire de la droite et du centre n’aura pas lieu - Le HuffPost",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV1V4QzVHQjg5Z1FvZVdkT3RIaEdRVUd6aDcwd3BYZWNTUFZNUnU1d282NUVXc0FMSUltMzhINWZvRUdfczd4MTdpQWI2XzdpdE9nX1BJQUFVcGF1TWh4Z3BEclUxV0FzTDVMX2VvYkZsanVUR0xvTVI0SGlIc0FwUlJjNVhmU1cxUEdLeEY0VGRwNUw3Q3J4N0xSalhNdGJMMFFaUHFtV1Z0bTRhN09xS1J2dzRsR20tQ2F0NjREcTRnUVhhRXhrWVVabXNZY1M5SmlYbWZ5VUE?oc=5",
-      "source": "Le HuffPost",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV1V4QzVHQjg5Z1FvZVdkT3RIaEdRVUd6aDcwd3BYZWNTUFZNUnU1d282NUVXc0FMSUltMzhINWZvRUdfczd4MTdpQWI2XzdpdE9nX1BJQUFVcGF1TWh4Z3BEclUxV0FzTDVMX2VvYkZsanVUR0xvTVI0SGlIc0FwUlJjNVhmU1cxUEdLeEY0VGRwNUw3Q3J4N0xSalhNdGJMMFFaUHFtV1Z0bTRhN09xS1J2dzRsR20tQ2F0NjREcTRnUVhhRXhrWV",
-      "publishedAt": "2026-12-14T17:36:56.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle 2027 : pourquoi Gabriel Attal passe en mode franc-tireur - Le Parisien",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWnpiWUJoeTc2ckZYeVR3S1JwU092djIzN2RWUEM4OHdqeVMyQUpyMkpPY0ktS1l5NXdVREZpcTI2UkJDMi0zdWFRcm1sd3ZnRDBYaVJfNWw5Wk9FZ3NhclV1aXROVzRpSnl5UVlEcjRvdEpzZmVKTWFvZnBJVVlRR1lpMHFwSk1sWHphMkRSNHFvdm1WM29SM3ZWOXItQnlxcWtpR2gyQndvT1U3WVhiTWVZaVFBWVhwRW5WZjRJX0dsTGtGN25DWDRMbERqS3RaRVJtUTQ4eTEyYVlKSFJzYk5vczVpN3ZGeUJiZVhRalNRLVpr?oc=5",
-      "source": "Le Parisien",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWnpiWUJoeTc2ckZYeVR3S1JwU092djIzN2RWUEM4OHdqeVMyQUpyMkpPY0ktS1l5NXdVREZpcTI2UkJDMi0zdWFRcm1sd3ZnRDBYaVJfNWw5Wk9FZ3NhclV1aXROVzRpSnl5UVlEcjRvdEpzZmVKTWFvZnBJVVlRR1lpMHFwSk1sWHphMkRSNHFvdm1WM29SM3ZWOXItQnlxcWtpR2gyQndvT1U3WVhiTWVZaVFBWVhwRW5WZjRJX0dsTGtGN25DWD",
-      "publishedAt": "2026-12-15T14:46:52.000Z",
+      "title": "Présidentielle 2027 : Edouard Philippe et Gabriel Attal lestés par leur statut d’héritiers d’Emmanuel Macron - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdGJBUWUxOTU4MzFsOU16TmFvbm9OeGZKUGV4NmZERGNtZzM1aTQ3Y2hmOGZHUVFhQmc1QnlQZndLcmM2MmNjNVl1R1ROY3pGVXRUdUIzTVAycXhKOXlQY2drWjY4Um9tUlA3cnhPbFNSX2Z2QThJZDNsdkk2NkNZUHgzLXViaU81LWQ2NFlnaE1hSFIySUFzd2ZKeXpnUGhpbG1KSHcydGxhdmUwb1BhMFJjX0E4OXVxOEFEUTV2OWJCMUViTkRIRVltRWRwWmZJNGxOOTVfR3JlNW9JQXdMc0xucVplSnEyOUF5czR0R3pycVRYcmFBWjBCdDl6QTA4WnhwMU16QnpuZw?oc=5",
+      "source": "Le Monde.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxOdGJBUWUxOTU4MzFsOU16TmFvbm9OeGZKUGV4NmZERGNtZzM1aTQ3Y2hmOGZHUVFhQmc1QnlQZndLcmM2MmNjNVl1R1ROY3pGVXRUdUIzTVAycXhKOXlQY2drWjY4Um9tUlA3cnhPbFNSX2Z2QThJZDNsdkk2NkNZUHgzLXViaU81LWQ2NFlnaE1hSFIySUFzd2ZKeXpnUGhpbG1KSHcydGxhdmUwb1BhMFJjX0E4OXVxOEFEUTV2OWJCMUViTkRIRV",
+      "publishedAt": "2026-12-16T04:00:08.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -169,51 +139,6 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-16T10:20:46.918Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027: Gabriel Attal prend acte que la primaire de la droite et du centre n'aura \"pas lieu\" et entend \"maintenir\" sa candidature - BFM",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQbmxFTVgxM19yLUpGUWxVTDZvNjQwaFVQX0FKcG5iTjVzdkFMR1JoYVJXUEJKYWNVbjdkSlF2T2FRSk5HVjcyNDBaV09YblU0QkxtUEVra2xWbDRjQnlraEZ5UlZSWXI0a3VxaDhFMTdybU5taFl6b2hZNjlsbUs1bEhkYWQtNlFvWWtnMDI2a2k2Z2FRM2tvOUg0bkdqWmV0djhBaGlNdUtSZFplU3M4cEc3NFoxOElvd1g3ZGRQdkFFNUgwamlITUlIc3JqUEFFRmZHVWRzemtTMF9TRWFqYUVKRWtPZjFWZnl4R0tlX2RNbDJ1dmxkRXRwSE4xWEJqLWtvQTM4MXUtQzJLbUVVYk5nSFp6RzNfT2d0ZUMxbmR6T2dMRHRvZTVtTTRCeXAweGtya0dPNWwzazQ?oc=5",
-      "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwJBVV95cUxQbmxFTVgxM19yLUpGUWxVTDZvNjQwaFVQX0FKcG5iTjVzdkFMR1JoYVJXUEJKYWNVbjdkSlF2T2FRSk5HVjcyNDBaV09YblU0QkxtUEVra2xWbDRjQnlraEZ5UlZSWXI0a3VxaDhFMTdybU5taFl6b2hZNjlsbUs1bEhkYWQtNlFvWWtnMDI2a2k2Z2FRM2tvOUg0bkdqWmV0djhBaGlNdUtSZFplU3M4cEc3NFoxOElvd1g3ZGRQdkFFNUgwamlITU",
-      "publishedAt": "2026-12-14T17:57:47.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "« Les egos ont tué la primaire » : pourquoi Gabriel Attal maintient sa candidature - l'Opinion",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYWl3dGMtSl9zdDhQRXRhS2NGa1V6MGxaejFETko1WVd2YlhhNkxNbzM1VVRMaTU1X3A2YUxNSDV1R013X0pZSVU4OUN0XzhUOFZVWk1oYXFmbk1mTHRDMXdmRnl6V25GeGZSN3F3S2RHSTVJVmpVOXd3akNzOGxiWFBXWVQtdjJLdXpWaXQyb3FmZlBOM0x0YzFXdzN2b01nbXprM3VkNHRhY2E0TTk0?oc=5",
-      "source": "l'Opinion",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQYWl3dGMtSl9zdDhQRXRhS2NGa1V6MGxaejFETko1WVd2YlhhNkxNbzM1VVRMaTU1X3A2YUxNSDV1R013X0pZSVU4OUN0XzhUOFZVWk1oYXFmbk1mTHRDMXdmRnl6V25GeGZSN3F3S2RHSTVJVmpVOXd3akNzOGxiWFBXWVQtdjJLdXpWaXQyb3FmZlBOM0x0YzFXdzN2b01nbXprM3VkNHRhY2E0TTk0?oc=5\" target=\"_blank\">« Les egos ",
-      "publishedAt": "2026-12-14T18:27:02.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle 2027 : Gabriel Attal, François Bayrou, Xavier Bertrand… au centre droit, grandes manœuvres dans le brouillard - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQaXJJRVN1blJnUmc2ZHdqU05HMzJkdmJkTGhwU0N3eDVYUWwxWDAwa0NxdGhydzJEejRMN0p6NHRjcnFoRTNHdWFrTnRlZzg3Ukx4OC10MjBXVjFvQ1ptR0dvOUxXbGJkaFJRTWQ2TGFWRTJLQWE0LUdDR1FLUDhVWmljME0zTnRjeHZkemlNSllfT1ZCd1dCaDUwZGd6cU1LS0RVUUhmUWZCM2JXZ3NhT1dVaHluYjdNQzNQX1VhRlhsN2tmTHYxWG5rSzhtSWtWLTI1MHJIcG1fYVJ2YUVRRWZXU2dmSkg3cElqM18zTjlqRTB4YnBNRmFTRHY0MlFvdm42RExGVjU3azNja0RrblJ3SVVPY3o1UjBxQVhKUkpTTlRsdEhIUk9PVG5HMnUy?oc=5",
-      "source": "Ouest-France",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisAJBVV95cUxQaXJJRVN1blJnUmc2ZHdqU05HMzJkdmJkTGhwU0N3eDVYUWwxWDAwa0NxdGhydzJEejRMN0p6NHRjcnFoRTNHdWFrTnRlZzg3Ukx4OC10MjBXVjFvQ1ptR0dvOUxXbGJkaFJRTWQ2TGFWRTJLQWE0LUdDR1FLUDhVWmljME0zTnRjeHZkemlNSllfT1ZCd1dCaDUwZGd6cU1LS0RVUUhmUWZCM2JXZ3NhT1dVaHluYjdNQzNQX1VhRlhsN2tmTHYxWG",
-      "publishedAt": "2026-12-15T15:17:22.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
       "isNew": false
     },
     {
@@ -229,21 +154,6 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-16T10:20:46.918Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027 : en mauvaise posture, Gabriel Attal veut \"tracer sa route\" - France 24",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVGFxdXU5SFUyZ2g3TXd5S3dSUU1EdlhPbFcxZldRQVIySWdqelZaWkI4LVVkV1cyTlhUXzNtWTFlb3pEekhJZXhnaUhjclYzb3FYVzlKeVBvWkhwVkpIbm53bE5ZZ01TYTZFdFQ3SXRHWWhZbUhtendmaG9zekMzVG9GY2tYNTRFWVB0a1lxbEZzRGlhSFJqT3k5ZFY0M3gya2FJb0ZUTWROekJvZEFBeHExQW1LN0pZX0xWT3dsT21fMGsxNGVnQlhhMko?oc=5",
-      "source": "France 24",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPVGFxdXU5SFUyZ2g3TXd5S3dSUU1EdlhPbFcxZldRQVIySWdqelZaWkI4LVVkV1cyTlhUXzNtWTFlb3pEekhJZXhnaUhjclYzb3FYVzlKeVBvWkhwVkpIbm53bE5ZZ01TYTZFdFQ3SXRHWWhZbUhtendmaG9zekMzVG9GY2tYNTRFWVB0a1lxbEZzRGlhSFJqT3k5ZFY0M3gya2FJb0ZUTWROekJvZEFBeHExQW1LN0pZX0xWT3dsT21fMGsxNGVnQl",
-      "publishedAt": "2026-12-15T15:37:47.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
       "isNew": false
     },
     {
@@ -259,44 +169,14 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-16T10:20:46.918Z",
-      "isNew": true
-    },
-    {
-      "title": "Grand Oral du tourisme : Gabriel Attal veut un ministre du Tourisme de plein exercice - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Wd1VfNkJBX2VoUHM5Q1Q0eVBKMnZON1lxSWdzVzhOazJfUFVSV0YybVJYU2JuTkxoZTlsSERrVDBUMGpMQUJmYy1aQjNVV3NZZDZkVW5Ub0RxdEwxZjBHaGIxTV9WUEZYQ2EyVDNhWjkzbGRJOUh1QzBn?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9Wd1VfNkJBX2VoUHM5Q1Q0eVBKMnZON1lxSWdzVzhOazJfUFVSV0YybVJYU2JuTkxoZTlsSERrVDBUMGpMQUJmYy1aQjNVV3NZZDZkVW5Ub0RxdEwxZjBHaGIxTV9WUEZYQ2EyVDNhWjkzbGRJOUh1QzBn?oc=5\" target=\"_blank\">Grand Oral du tourisme : Gabriel Attal veut un ministre du Tourisme de plein exerci",
-      "publishedAt": "2026-12-14T11:00:03.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
       "isNew": false
     },
     {
-      "title": "Présidentielle 2027 : Gabriel Attal maintient sa candidature et accuse ses rivaux d’avoir « torpillé » la primaire - Le Parisien",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQTzM4NnJxbGhNTEVMQmtxajlYU3MzU042TWNFWkd5LS02NWlqY1JGd0xoR09HUENEVlRmY0FjY21SOFFjdldpX3NLNV9ZSmxlM1p1Zjd0YUtEckwzMlFDMVlEZjdRaTF6V0JPZUFBajI0WW1GU2MtUXhNeEs3YllsUnlzSjJHTGJxQk94TDRfOXlfNGVxWmlQbHBCZjJ1THdqVl8tcE1zc1pPS2VCcWNtRzExcEpTaldrV2lETVNYelM3QklqRktucWwza3Zlem4wWGJ3RTlIT3hXVmxiX0l1R1V6R2lGVi1uci16c3pVWERoYXJWd1ZpYkNUamdQLUFFSlNqMjI3T3AyUHB4ZkMxS09GNHhlT3g2akwyOGhlclRFWXg4X3Y4?oc=5",
-      "source": "Le Parisien",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwJBVV95cUxQTzM4NnJxbGhNTEVMQmtxajlYU3MzU042TWNFWkd5LS02NWlqY1JGd0xoR09HUENEVlRmY0FjY21SOFFjdldpX3NLNV9ZSmxlM1p1Zjd0YUtEckwzMlFDMVlEZjdRaTF6V0JPZUFBajI0WW1GU2MtUXhNeEs3YllsUnlzSjJHTGJxQk94TDRfOXlfNGVxWmlQbHBCZjJ1THdqVl8tcE1zc1pPS2VCcWNtRzExcEpTaldrV2lETVNYelM3QklqRktucW",
-      "publishedAt": "2026-12-15T14:46:46.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "Gabriel Attal maintient sa candidature, faute de primaire de la droite et du centre - TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQMlZXUVNSYVJFbGFBRmNQbW1nb0l5LUhJSDVrQUE5b214RlV4OEZsWTh4SWNvbEw2a0N4QWN3SlZmX21IUjRHMFJsOG1iYzBZTFMwQzhNd0lLb2tGRlVmQ2ZvMGRmYUZpUGJ2Znd1Qzc5STBldm93MHkwTl9KMmJJU2Z5S1BrRm9YT05RUm5UcXJSZnNDRjdpcXpjX2lBV1BMRUdEQjJSM3VVWkhjUTFzdHhhRFRMOTBlM3E0aWxkZnlyQTB5dk9WUmh3anNWWnlEY2lmU0V3ZVRzaFZRVHNjVmtIdmZ6RXlqRWxwelpwUUl6VDZBdHBfWmVGNkZnQnl0QkFteDBtNjdOVzY0Wkx2Q3Fzb290Y2tQQlZnSVM3a2hKZzBCSmc?oc=5",
-      "source": "TF1 Info",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipgJBVV95cUxQMlZXUVNSYVJFbGFBRmNQbW1nb0l5LUhJSDVrQUE5b214RlV4OEZsWTh4SWNvbEw2a0N4QWN3SlZmX21IUjRHMFJsOG1iYzBZTFMwQzhNd0lLb2tGRlVmQ2ZvMGRmYUZpUGJ2Znd1Qzc5STBldm93MHkwTl9KMmJJU2Z5S1BrRm9YT05RUm5UcXJSZnNDRjdpcXpjX2lBV1BMRUdEQjJSM3VVWkhjUTFzdHhhRFRMOTBlM3E0aWxkZnlyQTB5dk9WUm",
-      "publishedAt": "2026-12-14T18:05:59.000Z",
+      "title": "Présidentielle 2027 : actant que la primaire n’aura « pas lieu », Gabriel Attal maintient sa candidature - Regards protestants",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWEFVazV6dTV6cXlpS196U0dxckEwbWlHUUFhbU8tMElzMjZKOXVBYURqX2V1RXpVYkJiVUFKTkRCbkpYQnlzeFdYTnRfQUI0aUswZ2pkellWbGVpMWhVOEdoVmctZWZDc1JZemsycnpXS3dlMVhWYXkwbm9lc2tKWU1udVV6SHpqZ0FRVk0zMXJSV3ZyeXNGYS1TempTbDNDYWNwd1dncGJRN1k3bVZJbjlEcWplZUw5Q28xYS1NZ3FocWFpRzA5S0hPSWtXTmNZM01qbEVhTU9maTF2ME5JRw?oc=5",
+      "source": "Regards protestants",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWEFVazV6dTV6cXlpS196U0dxckEwbWlHUUFhbU8tMElzMjZKOXVBYURqX2V1RXpVYkJiVUFKTkRCbkpYQnlzeFdYTnRfQUI0aUswZ2pkellWbGVpMWhVOEdoVmctZWZDc1JZemsycnpXS3dlMVhWYXkwbm9lc2tKWU1udVV6SHpqZ0FRVk0zMXJSV3ZyeXNGYS1TempTbDNDYWNwd1dncGJRN1k3bVZJbjlEcWplZUw5Q28xYS1NZ3FocWFpRzA5S0",
+      "publishedAt": "2026-12-15T08:14:24.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -312,51 +192,6 @@
       "source": "BFM",
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwJBVV95cUxPWFRaR3VCaVQ0SFFiYnl4YlhGQnczbFhoMjdZUmZfbUstY3QtTDJSTEktNEtnTVNMODI0VnZ4UzNWcWRybElvZUFScFJEcDlBdEN3Y2dZbG9tWDZ1dUFBQVhkbE9KX0xYelhlR0FjYzlXTDVsNW1vWm9jRE1hWFVrNDl4WXMzQ2tKVWRVdS1aemRJZHRGRHVEWnEyYlNPX1hYSEloeGhmYzB1UktoMU5GbUlrZXBISVNRV1B3dUJKQU1DNVJXOHRkWl",
       "publishedAt": "2026-12-15T08:17:12.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "«Ils ont tout fait pour la torpiller» Gabriel Attal accuse ses concurrents d'avoir fait échouer la primaire de la droite et du centre et maintient sa candidature - Gentside",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLTNYS3BtTkQwZV9Dd19NVnZLajhQYk8xNUFhVWVDekJyUm96MmYyM2hLbUJlYmMyZEF0MXU4ZC1NcXB4ZHZOeWRYQ1NNQUV4VWlxTmV5Zzl1OWQwUEI2UUdCbExJRjQ1VDRNeDA0NjJtaUZRRE1FZ3BWRTBtLXRaVnduaWtIeHZWZm1RX0dmOHg5ZTlPRFJhbkJmbzRWVmdmWTh4alpXcE5CSDVNRXk1SzhPaFlCTFAydWMwWTNpNGw5am9vTkJBZ1FfWVNFMGZoeERna05n?oc=5",
-      "source": "Gentside",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLTNYS3BtTkQwZV9Dd19NVnZLajhQYk8xNUFhVWVDekJyUm96MmYyM2hLbUJlYmMyZEF0MXU4ZC1NcXB4ZHZOeWRYQ1NNQUV4VWlxTmV5Zzl1OWQwUEI2UUdCbExJRjQ1VDRNeDA0NjJtaUZRRE1FZ3BWRTBtLXRaVnduaWtIeHZWZm1RX0dmOHg5ZTlPRFJhbkJmbzRWVmdmWTh4alpXcE5CSDVNRXk1SzhPaFlCTFAydWMwWTNpNGw5am9vTkJBZ1",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-16T10:20:46.918Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027 : Gabriel Attal acte l’impossibilité d’une primaire de la droite et du centre et maintient sa candidature - L'Humanité",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWFVDVDZwQkIycno2REI0MFcwcW1UVXdhTjhPSEtzS3Yya1Zxcnp6d2hIdWZ2RGpfZFd5ZzhCNVJsNTZrczF0ZHkxZExPM3FsSHZ2SVVLRGdaUWh3cXRBbU5jM1E5eld3Nzl3QUVFT25uR2xxZEdyd1BON1FGUjc4NmFaaThrQnM4M2FuS2dlQ3RVdFloUDE1TkpONlhla0tDMkdvNDhOcGp5Mlowb2duek9LR0pUejFFZWdJT0lvRUpWRnUxNFNDQUtzTG1xQkx1WER2dnM3VDJsNWU2YUd0VHU3Uzl2R3pobmx1aGtSS3V1UHZmRG1XUlFyS1hXUQ?oc=5",
-      "source": "L'Humanité",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWFVDVDZwQkIycno2REI0MFcwcW1UVXdhTjhPSEtzS3Yya1Zxcnp6d2hIdWZ2RGpfZFd5ZzhCNVJsNTZrczF0ZHkxZExPM3FsSHZ2SVVLRGdaUWh3cXRBbU5jM1E5eld3Nzl3QUVFT25uR2xxZEdyd1BON1FGUjc4NmFaaThrQnM4M2FuS2dlQ3RVdFloUDE1TkpONlhla0tDMkdvNDhOcGp5Mlowb2duek9LR0pUejFFZWdJT0lvRUpWRnUxNFNDQU",
-      "publishedAt": "2026-12-14T19:16:25.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle 2027 : Gabriel Attal acte que la primaire n'aura «pas lieu» et maintient sa candidature - CNews",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEdOdGMxaThrZjRraXUzTl85TFA0RDhfb0p2RXVyU0ZfMGFvSC1UMVFIdEZ4V01zVWVOU1BuWXUzbkdLUU05ZW1ENEpkYWFURkVfOHFYOUU0cnZ1SUJUVWg3aGtCb1l3UUVNUml4T2xVbmR1Y0wtUEpBb3Zpd2J6SWpFc2s3dklPUk1pRDIzMThJT1pKYlc4WURJeUtENTVVaURyb2NmNmZWQkpRMTh2Ng?oc=5",
-      "source": "CNews",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEdOdGMxaThrZjRraXUzTl85TFA0RDhfb0p2RXVyU0ZfMGFvSC1UMVFIdEZ4V01zVWVOU1BuWXUzbkdLUU05ZW1ENEpkYWFURkVfOHFYOUU0cnZ1SUJUVWg3aGtCb1l3UUVNUml4T2xVbmR1Y0wtUEpBb3Zpd2J6SWpFc2s3dklPUk1pRDIzMThJT1pKYlc4WURJeUtENTVVaURyb2NmNmZWQkpRMTh2Ng?oc=5\" target=\"_blank\">Président",
-      "publishedAt": "2026-12-14T17:32:37.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -397,66 +232,6 @@
       "isNew": false
     },
     {
-      "title": "\"Je comprends qu'il dise ça\": Édouard Philippe revient sur les déclarations de Gabriel Attal, qui a acté l'échec de la primaire du centre et de la droite - BFM",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOVlMyUGljcWZHNVZhbVRkcFBUeFJwRUYtX2U4Wk9nekdBbDNyd1FZdGFPWjZicXFyekVBSFhNRTJxaVBERG5RYjhNT2xndkRqM1FMaVRhMExLeklsNUZyOE0zV3ZXMWptblJFVmhaTVpzWUhueHZuOTRRb2pia2hZaEh3M2UyMEsxVGo5N2plRlN0N2luRlNfR18yYnVoT0pxdkQ1WWR4MWs0cllOVEZpd1hWTFdEaE1aRHZDRjI5eVVBZkh0TjNhbzgtc0VBemtTNGRoUVNqUGtpcUZzQU0yS0tXemtvMFdvT0VwbnVFR3ZVRzJ6enZHUXdHSnREUmg3NzFQWDczeHJYRzd0NVJXNFhwRFpON0J6dGFxdnltaGdLcGZ4bUc1dThWT19Bb3NadlJxS3Blc1FyV0VkU0NpaXBBNVJmakdiOE1RVFI5djBTamM?oc=5",
-      "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wJBVV95cUxOVlMyUGljcWZHNVZhbVRkcFBUeFJwRUYtX2U4Wk9nekdBbDNyd1FZdGFPWjZicXFyekVBSFhNRTJxaVBERG5RYjhNT2xndkRqM1FMaVRhMExLeklsNUZyOE0zV3ZXMWptblJFVmhaTVpzWUhueHZuOTRRb2pia2hZaEh3M2UyMEsxVGo5N2plRlN0N2luRlNfR18yYnVoT0pxdkQ1WWR4MWs0cllOVEZpd1hWTFdEaE1aRHZDRjI5eVVBZkh0TjNhbz",
-      "publishedAt": "2026-12-15T18:47:05.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-16T10:20:46.918Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027 : actant que la primaire n’aura « pas lieu », Gabriel Attal maintient sa candidature - Regards protestants",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWEFVazV6dTV6cXlpS196U0dxckEwbWlHUUFhbU8tMElzMjZKOXVBYURqX2V1RXpVYkJiVUFKTkRCbkpYQnlzeFdYTnRfQUI0aUswZ2pkellWbGVpMWhVOEdoVmctZWZDc1JZemsycnpXS3dlMVhWYXkwbm9lc2tKWU1udVV6SHpqZ0FRVk0zMXJSV3ZyeXNGYS1TempTbDNDYWNwd1dncGJRN1k3bVZJbjlEcWplZUw5Q28xYS1NZ3FocWFpRzA5S0hPSWtXTmNZM01qbEVhTU9maTF2ME5JRw?oc=5",
-      "source": "Regards protestants",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWEFVazV6dTV6cXlpS196U0dxckEwbWlHUUFhbU8tMElzMjZKOXVBYURqX2V1RXpVYkJiVUFKTkRCbkpYQnlzeFdYTnRfQUI0aUswZ2pkellWbGVpMWhVOEdoVmctZWZDc1JZemsycnpXS3dlMVhWYXkwbm9lc2tKWU1udVV6SHpqZ0FRVk0zMXJSV3ZyeXNGYS1TempTbDNDYWNwd1dncGJRN1k3bVZJbjlEcWplZUw5Q28xYS1NZ3FocWFpRzA5S0",
-      "publishedAt": "2026-12-15T08:14:24.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "La tribune politique : Présidentielle, Gabriel Attal loin d'avoir renoncé - 15/12 - BFM",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWnprSFJYZ2ZMUGxPaUpVSFhBeFU4cHZ2OUU5Tm96bFVJOWxGXzB2YTJsbXRkLWN4SUhtQWdsWE44WmVHRU1jU3d1YlBnOWlocFl6bU1wWWwtc3hlejFFZkFaY1pORDhnYzdvUWVwOVlWdHhPem1QXzNaRUYzSG5PTndMN2lCbVpKUlVtLUoxTDFac2pRdE1sS0E5enV0bi1kV2s0S1I1eWVKZ1ZIQlFRTmo1THYxRk85VmdDaHpPbTExbkJ6QWpEZ1U1a0RwZE9MSWs5NmdwRUFhdVVkR1NsNnY0ZFF4a2NXRkV0ZjB0UDBrQW9IM3lzci1UbHZrNlRnRFhZ?oc=5",
-      "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxPWnprSFJYZ2ZMUGxPaUpVSFhBeFU4cHZ2OUU5Tm96bFVJOWxGXzB2YTJsbXRkLWN4SUhtQWdsWE44WmVHRU1jU3d1YlBnOWlocFl6bU1wWWwtc3hlejFFZkFaY1pORDhnYzdvUWVwOVlWdHhPem1QXzNaRUYzSG5PTndMN2lCbVpKUlVtLUoxTDFac2pRdE1sS0E5enV0bi1kV2s0S1I1eWVKZ1ZIQlFRTmo1THYxRk85VmdDaHpPbTExbkJ6QWpEZ1",
-      "publishedAt": "2026-12-15T07:21:13.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "Gabriel Attal, Bruno Retailleau et Marine Le Pen défendent leurs projets économiques face aux représentants de l'U2P - AEF info",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX0Q5U3N0VVpaR204WTVvSF9LR3kwWlFqY0dMRzdudUxJRUlrUTlZOGVtUjFmNXkza0VCeFN3WlMwbFU5eEQ0SzZRTjJQU1FfYlZRUGlmWUFTT3FsUkFwNkZNWjJpX0lTRWdSNTdCOTRQVzVhQVR3UHVBMVNfRFNHZEtTMmlhTENWdzc0dWE2Y2UzX3NCMUdkeXcxcDRrUmhYeFM5TjgzdE5GUkNZbkxlMktma19PV0VCWkl5R3c2YXU4NVMycWtKNkk2WGd2My1NbTRlY05JN0Vmb09DQmZYUjZWalhKQQ?oc=5",
-      "source": "AEF info",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX0Q5U3N0VVpaR204WTVvSF9LR3kwWlFqY0dMRzdudUxJRUlrUTlZOGVtUjFmNXkza0VCeFN3WlMwbFU5eEQ0SzZRTjJQU1FfYlZRUGlmWUFTT3FsUkFwNkZNWjJpX0lTRWdSNTdCOTRQVzVhQVR3UHVBMVNfRFNHZEtTMmlhTENWdzc0dWE2Y2UzX3NCMUdkeXcxcDRrUmhYeFM5TjgzdE5GUkNZbkxlMktma19PV0VCWkl5R3c2YXU4NVMycWtKNk",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
       "title": "Présidentielle 2027 : quand Gabriel Attal poignarde Édouard Philippe, l'analyse de Christophe Barbier - TF1 Info",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTEtkQXh6bkZCcV9uQm0zWHotOGVJWjVxdGFTOUxXZGFTVndibWdhOS1MUUI5cmpvbGN4OVVwSEwzN1dwZW1fUkttdm5LUG1OaWZlV0c0OENUMS02cFhIeDRiNWtDZjA3cl9JYkxheEptRGlPRDNMTlp0MjV3N1lIaGVFdzFzZ0JDZF85cUQzSHFzODZLUlZ3OFVrTW42U0dOWTRaSVQ2dFdXX1d1N1lkTDZvUzlDWERlem5jV2N4VEoyaVVCQ3l0cnlWVjFKWWl6dVRabVhvcTUxRjB0QVl0U1Y5OVU1YXFzcFhMemdXdDg2bVo2emlpYzlMQmp1cmU4WlJxYURoSmxvejJGTjJBdkdiV1cyLTA?oc=5",
       "source": "TF1 Info",
@@ -472,11 +247,11 @@
       "isNew": false
     },
     {
-      "title": "“Les egos ont tué la primaire” : Gabriel Attal acte l’échec du processus et annonce maintenir sa candidature à la présidentielle - La Montagne",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRlhZRzJfTm82cjhvdTNQeEhUSnBxYlhhbnRXYk9YWmc3WkxCNzdHazZOYkVWak1JNWxQVWxZSk1YVGIyVGs4VFotNTlUTjhyYVpqXy1JS2NCdFlpRXpWblh6Q0pacXVqNTZfTTZEUXNZLXk3RzB2NVBEMy1vR2NDRUxOSVZ6c3FWMjU4YXhLemhrNlozeHBEdUxrWGpXdi1aODVrcEQ0eW9vLXVTeG1mOTRpN3hBX2JUSFBfMjdoRC1UclNSRlBtWHRXbE53NlVTc1cydlRGMEdfRHJhY0hMb0tWTGRCYmhvLTZpN0lzd0otQUp2bnVQa29SbjNkSVQycFFUN203bEIxQ2xoNFNGQg?oc=5",
-      "source": "La Montagne",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxNRlhZRzJfTm82cjhvdTNQeEhUSnBxYlhhbnRXYk9YWmc3WkxCNzdHazZOYkVWak1JNWxQVWxZSk1YVGIyVGs4VFotNTlUTjhyYVpqXy1JS2NCdFlpRXpWblh6Q0pacXVqNTZfTTZEUXNZLXk3RzB2NVBEMy1vR2NDRUxOSVZ6c3FWMjU4YXhLemhrNlozeHBEdUxrWGpXdi1aODVrcEQ0eW9vLXVTeG1mOTRpN3hBX2JUSFBfMjdoRC1UclNSRlBtWH",
-      "publishedAt": "2026-12-14T17:42:00.000Z",
+      "title": "Présidentielle 2027 : en mauvaise posture, Gabriel Attal veut \"tracer sa route\" - France 24",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVGFxdXU5SFUyZ2g3TXd5S3dSUU1EdlhPbFcxZldRQVIySWdqelZaWkI4LVVkV1cyTlhUXzNtWTFlb3pEekhJZXhnaUhjclYzb3FYVzlKeVBvWkhwVkpIbm53bE5ZZ01TYTZFdFQ3SXRHWWhZbUhtendmaG9zekMzVG9GY2tYNTRFWVB0a1lxbEZzRGlhSFJqT3k5ZFY0M3gya2FJb0ZUTWROekJvZEFBeHExQW1LN0pZX0xWT3dsT21fMGsxNGVnQlhhMko?oc=5",
+      "source": "France 24",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPVGFxdXU5SFUyZ2g3TXd5S3dSUU1EdlhPbFcxZldRQVIySWdqelZaWkI4LVVkV1cyTlhUXzNtWTFlb3pEekhJZXhnaUhjclYzb3FYVzlKeVBvWkhwVkpIbm53bE5ZZ01TYTZFdFQ3SXRHWWhZbUhtendmaG9zekMzVG9GY2tYNTRFWVB0a1lxbEZzRGlhSFJqT3k5ZFY0M3gya2FJb0ZUTWROekJvZEFBeHExQW1LN0pZX0xWT3dsT21fMGsxNGVnQl",
+      "publishedAt": "2026-12-15T15:37:47.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -487,41 +262,11 @@
       "isNew": false
     },
     {
-      "title": "Présidentielle 2027 : Gabriel Attal confirme sa candidature malgré l’annulation de la primaire et son faible score dans les sondages - Midi Libre",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOWENIaFZhcS12U2FKNmFtU1VwOElhRkRTZC1iNUxJTkFYdWVBLURkaXR1cVpLWF9heFg2T2JseHh3SndEVDhfdGZsa0xMeWdoUm5YdEV1NG0zc3g0U21mbTBPeHZLM1Budmlhdi1XRE14eURRV3BlY1diUkNrd0FEU1Z2U2c1Q0tTZURCVzNoOHdnQkMtcDh3amMzSDZVUzB4bmVLUTdEMlBVeUdFdm1OZlFaMkxDWHNUR29DRC1zVkdUbW5xRzRVMkIyV2VZLTVsMnJlSER6X3VRZGtlY00teFVKZEVNZi0wRVg0ZDIxNmtzd3hDN3c3WTBPcjUtUDFXMG9SN29ZZVY3UQ?oc=5",
-      "source": "Midi Libre",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxOWENIaFZhcS12U2FKNmFtU1VwOElhRkRTZC1iNUxJTkFYdWVBLURkaXR1cVpLWF9heFg2T2JseHh3SndEVDhfdGZsa0xMeWdoUm5YdEV1NG0zc3g0U21mbTBPeHZLM1Budmlhdi1XRE14eURRV3BlY1diUkNrd0FEU1Z2U2c1Q0tTZURCVzNoOHdnQkMtcDh3amMzSDZVUzB4bmVLUTdEMlBVeUdFdm1OZlFaMkxDWHNUR29DRC1zVkdUbW5xRzRVMk",
-      "publishedAt": "2026-12-14T19:24:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle 2027 : « Les égos ont tué la primaire », Gabriel Attal maintient sa candidature et tacle David Lisnard - Nice-Matin",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMHJzcFl1aXN4ZmNsdlpiMnlRRTNXaHZCZ3cyb2JPY2pIOVJwYU9qNFM4Smh1ZFNBR05DbnNqUHF4Mi14WC03M3BFVEhnY0tvVDR4ZDBjZV80WFlFakxfZHJDWDJhNXZMS1VmcG84RVZjZ1pMTUxqRktRczl0MDkyLTJtTGJNSWtHOU5HSUNuVUFaOG9wM2RtSkJ0YnJEZkZlYUdrMENGNzdTS25INmZWTkx5dU5xVVBSUXJseGRYVWg0YXVMX1R6YUVYNkVUUWJSdnM5cENuMFJaV0xBRXNNM05IQ19tUUw0QVB2cG0wZUk4MDl2S3c?oc=5",
-      "source": "Nice-Matin",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMHJzcFl1aXN4ZmNsdlpiMnlRRTNXaHZCZ3cyb2JPY2pIOVJwYU9qNFM4Smh1ZFNBR05DbnNqUHF4Mi14WC03M3BFVEhnY0tvVDR4ZDBjZV80WFlFakxfZHJDWDJhNXZMS1VmcG84RVZjZ1pMTUxqRktRczl0MDkyLTJtTGJNSWtHOU5HSUNuVUFaOG9wM2RtSkJ0YnJEZkZlYUdrMENGNzdTS25INmZWTkx5dU5xVVBSUXJseGRYVWg0YXVMX1R6YU",
-      "publishedAt": "2026-12-14T21:17:06.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "INFO OUEST-FRANCE. Présidentielle 2027 : il affirme être le représentant de Gabriel Attal aux États-Unis… mais l’équipe du candidat dément - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPbS1rcGFmZEFRVjRfd1JWN1o3ZElyYnN6RDJCZTNtbTdTV2ROdHRJRnl3dXlwNVBTTWtsRGVQLXRWS2wtUjVDSXplVUxiMl80V2ZRSmRnZ2xEY3Y5ay1EWFctQ3ByQS1rbnprMl9Dc2ZQQzRYZU1JUVdsNHRyVl8yYzdGZVMwdEVyLWExQkFCSFFOdzNkMkRuVDdDTUE1THV5cWgwMHViTHYzUWl3XzZCVGNrUWo1RzAtV0hScHlIdlBxWWZ0dmZCVEJvMkwxVTFZYmxHd3d1dzI0Z2UyMHlqd21LSzM1MEJFeVFXYjdyMmc1Z2FPOEtLVGpWMFg4Z1Z1TVIzTXFUU2xSSi1PSFBnWlpwdGVWdzdFVl9Gc19QSWZmQ1ZFc1oyS2sxclB0cXNtaW9jTjVWenpEdElzYjFBbDAtUWNjQQ?oc=5",
+      "title": "Présidentielle 2027 : Gabriel Attal, François Bayrou, Xavier Bertrand… au centre droit, grandes manœuvres dans le brouillard - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQaXJJRVN1blJnUmc2ZHdqU05HMzJkdmJkTGhwU0N3eDVYUWwxWDAwa0NxdGhydzJEejRMN0p6NHRjcnFoRTNHdWFrTnRlZzg3Ukx4OC10MjBXVjFvQ1ptR0dvOUxXbGJkaFJRTWQ2TGFWRTJLQWE0LUdDR1FLUDhVWmljME0zTnRjeHZkemlNSllfT1ZCd1dCaDUwZGd6cU1LS0RVUUhmUWZCM2JXZ3NhT1dVaHluYjdNQzNQX1VhRlhsN2tmTHYxWG5rSzhtSWtWLTI1MHJIcG1fYVJ2YUVRRWZXU2dmSkg3cElqM18zTjlqRTB4YnBNRmFTRHY0MlFvdm42RExGVjU3azNja0RrblJ3SVVPY3o1UjBxQVhKUkpTTlRsdEhIUk9PVG5HMnUy?oc=5",
       "source": "Ouest-France",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixgJBVV95cUxPbS1rcGFmZEFRVjRfd1JWN1o3ZElyYnN6RDJCZTNtbTdTV2ROdHRJRnl3dXlwNVBTTWtsRGVQLXRWS2wtUjVDSXplVUxiMl80V2ZRSmRnZ2xEY3Y5ay1EWFctQ3ByQS1rbnprMl9Dc2ZQQzRYZU1JUVdsNHRyVl8yYzdGZVMwdEVyLWExQkFCSFFOdzNkMkRuVDdDTUE1THV5cWgwMHViTHYzUWl3XzZCVGNrUWo1RzAtV0hScHlIdlBxWWZ0dmZCVE",
-      "publishedAt": "2026-12-14T17:32:01.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisAJBVV95cUxQaXJJRVN1blJnUmc2ZHdqU05HMzJkdmJkTGhwU0N3eDVYUWwxWDAwa0NxdGhydzJEejRMN0p6NHRjcnFoRTNHdWFrTnRlZzg3Ukx4OC10MjBXVjFvQ1ptR0dvOUxXbGJkaFJRTWQ2TGFWRTJLQWE0LUdDR1FLUDhVWmljME0zTnRjeHZkemlNSllfT1ZCd1dCaDUwZGd6cU1LS0RVUUhmUWZCM2JXZ3NhT1dVaHluYjdNQzNQX1VhRlhsN2tmTHYxWG",
+      "publishedAt": "2026-12-15T15:17:22.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -532,11 +277,11 @@
       "isNew": false
     },
     {
-      "title": "« Les égos ont tué la primaire » : Gabriel Attal enterre un mode de départage et maintient sa candidature - Le Dauphiné Libéré",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0dYdVN6TTN1bXk5UnJUdWk5R0VKcVhqV2ZYSjl5eXpETHdZdmVKUWo0QXg4eHJsaFpZTFNrQjBqNmFIenJXRTAwczdZd1NLRFhhRUpyTkVJcjZrOGQ4YUxqTTZ0c0dVdkJCclY0SnprN2xuczRkS0JJazdUdEluanp2bWtiQzU5X19nazBXTmVITFEzSGgwdVZvRlRoU3VXYWZOeWdRRS1TX3NzQ1E?oc=5",
-      "source": "Le Dauphiné Libéré",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0dYdVN6TTN1bXk5UnJUdWk5R0VKcVhqV2ZYSjl5eXpETHdZdmVKUWo0QXg4eHJsaFpZTFNrQjBqNmFIenJXRTAwczdZd1NLRFhhRUpyTkVJcjZrOGQ4YUxqTTZ0c0dVdkJCclY0SnprN2xuczRkS0JJazdUdEluanp2bWtiQzU5X19nazBXTmVITFEzSGgwdVZvRlRoU3VXYWZOeWdRRS1TX3NzQ1E?oc=5\" target=\"_blank\">« Les égos o",
-      "publishedAt": "2026-12-14T20:18:00.000Z",
+      "title": "Face à Lisnard, Attal s'accroche envers et contre tout, Retailleau prépare un rapprochement - Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ3JtRDlscmJXX2ZjSk5JVDhsajJENjJBQkdQcEY4eE1JdjBseWlMaE9Vc1ZLUnZFWFg2dy1tMVBWa0VFc3ZXaGtCRlItTEsxa2xNVC0yMmk3UDNlMmxoLVJkeXJEMEpnVm0xTVcwcGxYLXFNQ0g0bWdMaHhiZWpuOEVRcXdvSDJFWTc2YURPeXhJd2pKeEpfNTFBZUk3eHVSc2lJbkZnWW9qWkpOenZjckJfRTczMFFQVnpWVFRSck9Pb1ZUQzgyUDJXNTltRkVMZTZxdFRoV1FjRlhWU0E?oc=5",
+      "source": "Les Echos",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ3JtRDlscmJXX2ZjSk5JVDhsajJENjJBQkdQcEY4eE1JdjBseWlMaE9Vc1ZLUnZFWFg2dy1tMVBWa0VFc3ZXaGtCRlItTEsxa2xNVC0yMmk3UDNlMmxoLVJkeXJEMEpnVm0xTVcwcGxYLXFNQ0g0bWdMaHhiZWpuOEVRcXdvSDJFWTc2YURPeXhJd2pKeEpfNTFBZUk3eHVSc2lJbkZnWW9qWkpOenZjckJfRTczMFFQVnpWVFRSck9Pb1ZUQzgyUD",
+      "publishedAt": "2026-12-15T16:52:26.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -547,11 +292,11 @@
       "isNew": false
     },
     {
-      "title": "Présidentielle 2027 : Gabriel Attal prend acte que la primaire n'aura \"pas lieu\" et entend \"maintenir\" sa candidature - La Provence",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSEJ5SVM3RGRtT2JMcHRIRFBJb1ktMjByUmFrRV9fc2pUMjlmekxCMFF6WlMwY09MSzF3UlIxUl95UDFKelpkdHNTaFZmV0J5dG5RakJqVUNHd3hmVHItU0xUbng1SWg0UWk3clJTQVpHT3RHd0phMU91enp2eDc1XzNjM0ZLSlZaTXFqbjkxbzA1a0dQSmRRSXJDVko0d3Z6cjVpLS1wbDJ3MFU2RXRjZWJ4M1lZVFR1dnpPX3NkSTRaUEFNMmZnMnhTa3hYcVVUR1k1TmNjVjhkQjZHS3hhZkVVdjBKTkJYbHdON1MtbFoyYWF1RDU4QlZlRGFyampCUnI0?oc=5",
-      "source": "La Provence",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxQSEJ5SVM3RGRtT2JMcHRIRFBJb1ktMjByUmFrRV9fc2pUMjlmekxCMFF6WlMwY09MSzF3UlIxUl95UDFKelpkdHNTaFZmV0J5dG5RakJqVUNHd3hmVHItU0xUbng1SWg0UWk3clJTQVpHT3RHd0phMU91enp2eDc1XzNjM0ZLSlZaTXFqbjkxbzA1a0dQSmRRSXJDVko0d3Z6cjVpLS1wbDJ3MFU2RXRjZWJ4M1lZVFR1dnpPX3NkSTRaUEFNMmZnMn",
-      "publishedAt": "2026-12-14T17:49:08.000Z",
+      "title": "Présidentielle 2027 : Gabriel Attal maintient sa candidature et accuse ses rivaux d’avoir « torpillé » la primaire - Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQTzM4NnJxbGhNTEVMQmtxajlYU3MzU042TWNFWkd5LS02NWlqY1JGd0xoR09HUENEVlRmY0FjY21SOFFjdldpX3NLNV9ZSmxlM1p1Zjd0YUtEckwzMlFDMVlEZjdRaTF6V0JPZUFBajI0WW1GU2MtUXhNeEs3YllsUnlzSjJHTGJxQk94TDRfOXlfNGVxWmlQbHBCZjJ1THdqVl8tcE1zc1pPS2VCcWNtRzExcEpTaldrV2lETVNYelM3QklqRktucWwza3Zlem4wWGJ3RTlIT3hXVmxiX0l1R1V6R2lGVi1uci16c3pVWERoYXJWd1ZpYkNUamdQLUFFSlNqMjI3T3AyUHB4ZkMxS09GNHhlT3g2akwyOGhlclRFWXg4X3Y4?oc=5",
+      "source": "Le Parisien",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwJBVV95cUxQTzM4NnJxbGhNTEVMQmtxajlYU3MzU042TWNFWkd5LS02NWlqY1JGd0xoR09HUENEVlRmY0FjY21SOFFjdldpX3NLNV9ZSmxlM1p1Zjd0YUtEckwzMlFDMVlEZjdRaTF6V0JPZUFBajI0WW1GU2MtUXhNeEs3YllsUnlzSjJHTGJxQk94TDRfOXlfNGVxWmlQbHBCZjJ1THdqVl8tcE1zc1pPS2VCcWNtRzExcEpTaldrV2lETVNYelM3QklqRktucW",
+      "publishedAt": "2026-12-15T14:46:46.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -562,18 +307,18 @@
       "isNew": false
     },
     {
-      "title": "Présidentielle 2027 : pourquoi Gabriel Attal \"torpille\" Édouard Philippe et choisit de maintenir sa candidature \"jusqu'au bout\" - ladepeche.fr",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbV9USnB3ekFwdjhmSTZiV3BWaHpLMkJWTlZ6dkI1TU1mMVBBVWJLU2ZSeFZyYnI5dzBTdkNxNE9wcHJaWGJvN3RGbmdHenNSdTZieXhfaFdxWTVjOVRiUTNicUxFMmhvdkpBRTdHcGZPZ2Z5UkVxRG55dXVuek5obHZNczlxYldmeEduT1dyakJXT3M3bmNjSDZTV0Zoanp5eGI1OUttR24tc3lpRDhSR0N4ek1zOThQVmJyTGhzVmZxc2QtOEZEQlAtcExXVEtpeW02MWpqU09JOXhqZFloeXZaNGNtNGF4YmtmdjVEYU5xZ21fS0RCa3VuM3IxZw?oc=5",
-      "source": "ladepeche.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbV9USnB3ekFwdjhmSTZiV3BWaHpLMkJWTlZ6dkI1TU1mMVBBVWJLU2ZSeFZyYnI5dzBTdkNxNE9wcHJaWGJvN3RGbmdHenNSdTZieXhfaFdxWTVjOVRiUTNicUxFMmhvdkpBRTdHcGZPZ2Z5UkVxRG55dXVuek5obHZNczlxYldmeEduT1dyakJXT3M3bmNjSDZTV0Zoanp5eGI1OUttR24tc3lpRDhSR0N4ek1zOThQVmJyTGhzVmZxc2QtOEZEQl",
-      "publishedAt": "2026-12-14T17:39:00.000Z",
+      "title": "«Ils ont tout fait pour la torpiller» Gabriel Attal accuse ses concurrents d'avoir fait échouer la primaire de la droite et du centre et maintient sa candidature - Gentside",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLTNYS3BtTkQwZV9Dd19NVnZLajhQYk8xNUFhVWVDekJyUm96MmYyM2hLbUJlYmMyZEF0MXU4ZC1NcXB4ZHZOeWRYQ1NNQUV4VWlxTmV5Zzl1OWQwUEI2UUdCbExJRjQ1VDRNeDA0NjJtaUZRRE1FZ3BWRTBtLXRaVnduaWtIeHZWZm1RX0dmOHg5ZTlPRFJhbkJmbzRWVmdmWTh4alpXcE5CSDVNRXk1SzhPaFlCTFAydWMwWTNpNGw5am9vTkJBZ1FfWVNFMGZoeERna05n?oc=5",
+      "source": "Gentside",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLTNYS3BtTkQwZV9Dd19NVnZLajhQYk8xNUFhVWVDekJyUm96MmYyM2hLbUJlYmMyZEF0MXU4ZC1NcXB4ZHZOeWRYQ1NNQUV4VWlxTmV5Zzl1OWQwUEI2UUdCbExJRjQ1VDRNeDA0NjJtaUZRRE1FZ3BWRTBtLXRaVnduaWtIeHZWZm1RX0dmOHg5ZTlPRFJhbkJmbzRWVmdmWTh4alpXcE5CSDVNRXk1SzhPaFlCTFAydWMwWTNpNGw5am9vTkJBZ1",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
+      "firstSeenAt": "2026-12-16T10:20:46.918Z",
       "isNew": false
     },
     {
@@ -592,6 +337,21 @@
       "isNew": false
     },
     {
+      "title": "\"Je comprends qu'il dise ça\": Édouard Philippe revient sur les déclarations de Gabriel Attal, qui a acté l'échec de la primaire du centre et de la droite - BFM",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOVlMyUGljcWZHNVZhbVRkcFBUeFJwRUYtX2U4Wk9nekdBbDNyd1FZdGFPWjZicXFyekVBSFhNRTJxaVBERG5RYjhNT2xndkRqM1FMaVRhMExLeklsNUZyOE0zV3ZXMWptblJFVmhaTVpzWUhueHZuOTRRb2pia2hZaEh3M2UyMEsxVGo5N2plRlN0N2luRlNfR18yYnVoT0pxdkQ1WWR4MWs0cllOVEZpd1hWTFdEaE1aRHZDRjI5eVVBZkh0TjNhbzgtc0VBemtTNGRoUVNqUGtpcUZzQU0yS0tXemtvMFdvT0VwbnVFR3ZVRzJ6enZHUXdHSnREUmg3NzFQWDczeHJYRzd0NVJXNFhwRFpON0J6dGFxdnltaGdLcGZ4bUc1dThWT19Bb3NadlJxS3Blc1FyV0VkU0NpaXBBNVJmakdiOE1RVFI5djBTamM?oc=5",
+      "source": "BFM",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wJBVV95cUxOVlMyUGljcWZHNVZhbVRkcFBUeFJwRUYtX2U4Wk9nekdBbDNyd1FZdGFPWjZicXFyekVBSFhNRTJxaVBERG5RYjhNT2xndkRqM1FMaVRhMExLeklsNUZyOE0zV3ZXMWptblJFVmhaTVpzWUhueHZuOTRRb2pia2hZaEh3M2UyMEsxVGo5N2plRlN0N2luRlNfR18yYnVoT0pxdkQ1WWR4MWs0cllOVEZpd1hWTFdEaE1aRHZDRjI5eVVBZkh0TjNhbz",
+      "publishedAt": "2026-12-15T18:47:05.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-16T10:20:46.918Z",
+      "isNew": false
+    },
+    {
       "title": "[NATALITÉ] Gabriel Attal passé au crible - Boulevard Voltaire",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHODBVWVNxNmU0WVV3MTRJVnQ1czVRSVJrdDJuLU9wb3JURXdfcDRINGdWZFd6S0pjS3lHUWdKUmlQTU9GX29VcllsUklTemliLTdJbDFWalVRcjN0Zjk1OUpZQzM2ZWNyYTRqYmY2aEJVQQ?oc=5",
       "source": "Boulevard Voltaire",
@@ -607,123 +367,63 @@
       "isNew": false
     },
     {
-      "title": "Présidentielle 2027 : la primaire du centre et de la droite enterrée, Gabriel Attal renonce à une alliance avec Édouard Philippe - L'Indépendant",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOM3VWa3JDM2hBeXdSb2gzczJFQk9Ba3lhNzVqNEpGVmQ3YXVOLU50emtXSDB1N01VMDdkd1VSd3pJal9JWWpuUTlVbElfbjJKb2FSUVY5LXAteDJNd2NnV3pmT0k5dmZ6NHA0elA2VTVqNVhwTjJ2M0YzR19GSFphU0VvZmF6VVlzb0dnLWZ6SmRqOTVSektQeDk2UE8xRnhCQnN1Wi0ycDEtdlBBcEJUX1gwWExrVm1xZXFlSFBUVGIyX0ZKMHVDU2duSFpOTFI1SHhuU3hoSUItNDVpajNOejF4Mnd6SkMzNHMzYnBVM1lnX1FCZm54dmQ5cm81ZW9FSjFFaDcxbGc?oc=5",
-      "source": "L'Indépendant",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxOM3VWa3JDM2hBeXdSb2gzczJFQk9Ba3lhNzVqNEpGVmQ3YXVOLU50emtXSDB1N01VMDdkd1VSd3pJal9JWWpuUTlVbElfbjJKb2FSUVY5LXAteDJNd2NnV3pmT0k5dmZ6NHA0elA2VTVqNVhwTjJ2M0YzR19GSFphU0VvZmF6VVlzb0dnLWZ6SmRqOTVSektQeDk2UE8xRnhCQnN1Wi0ycDEtdlBBcEJUX1gwWExrVm1xZXFlSFBUVGIyX0ZKMHVDU2",
-      "publishedAt": "2026-12-14T17:52:00.000Z",
+      "title": "David Lisnard, Marine Le Pen, Ségolène Royal… Les phrases politiques distinguées comme les plus drôles de 2026 - LCP-Assemblée nationale",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFdISG1LN05UdzdhQ3A4NGlZdVV2MFlROENDeHVNOHlPTkFaOXVobjE2Q1J1OS1fU0pXQkZ1YjlLR3FzY2RuQ0V4QWYxLW9INlRtOXN3Nzh5Y3FiVXdIUE1Wa0w0QkYtdzZ6VW1rV1VMNmpTUnNUZ1FIRXdjNHpZWGVVdWtlWnNKZXd0MzlWc2x3QmJMMDNXNXQzSjd0WmREa3hDaE1BdndGcFFVa1ppMmFhWQ?oc=5",
+      "source": "LCP-Assemblée nationale",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFdISG1LN05UdzdhQ3A4NGlZdVV2MFlROENDeHVNOHlPTkFaOXVobjE2Q1J1OS1fU0pXQkZ1YjlLR3FzY2RuQ0V4QWYxLW9INlRtOXN3Nzh5Y3FiVXdIUE1Wa0w0QkYtdzZ6VW1rV1VMNmpTUnNUZ1FIRXdjNHpZWGVVdWtlWnNKZXd0MzlWc2x3QmJMMDNXNXQzSjd0WmREa3hDaE1BdndGcFFVa1ppMmFhWQ?oc=5\" target=\"_blank\">David",
+      "publishedAt": "2026-12-16T07:23:17.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "Dans Le Figaro, Gabriel Attal acte la fin du projet de primaire et maintient sa candidature - Politique Matin",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOVBvWER6SEpKTWtMQmpudFIxQjJOaEJsTUdvMmxZb2djd3p1Ulc2Mk9vQXpDMlJLcWRDUF96VUtFb3RYZmZxeWFjMzJlejdMMWVkV1ZJT3pJby15WGJOZzRMYS1icEhzM200dlNCenkzNWIyZXl3NUg1Zl92VVgtR0NSQjFIUUowZC1vODE0YU5hd1FUcGxrSQ?oc=5",
-      "source": "Politique Matin",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQOVBvWER6SEpKTWtMQmpudFIxQjJOaEJsTUdvMmxZb2djd3p1Ulc2Mk9vQXpDMlJLcWRDUF96VUtFb3RYZmZxeWFjMzJlejdMMWVkV1ZJT3pJby15WGJOZzRMYS1icEhzM200dlNCenkzNWIyZXl3NUg1Zl92VVgtR0NSQjFIUUowZC1vODE0YU5hd1FUcGxrSQ?oc=5\" target=\"_blank\">Dans Le Figaro, Gabriel Attal acte la fin",
-      "publishedAt": "2026-12-14T19:14:58.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "Malgré la percée de Lisnard, les héritiers de Macron continuent de s’abîmer - Le HuffPost",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYTQ5M2RYUkhoYUhuUEt3MEN1YUZObS0wUVo3WXpvbm50VDlKSXdZZ0FaUF94b2FGa0kxZXVoa0M4R182cVVDWWtfNmN1VE1qb2hGaENOWkV1SFlTMXJFTUxPUnN3R2xoaHd5MVJ2bzM5TmdRREI2VVU0Q0pNQXAxQ09aZmliOW42U3JHeGJyNnRkWGEwamFBYXAtU2k2dG12UWliTV8tWDBmbktKVUthdmU5OTRVNmo5U1BGZUdEaS1LUXlwT1hCS0otNndyU1NUMk55dzdEeG9hZXFRUFc3V20tcnlKNjNBVVVReVk1YVB3azB4alpaTWZMRVM?oc=5",
-      "source": "Le HuffPost",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYTQ5M2RYUkhoYUhuUEt3MEN1YUZObS0wUVo3WXpvbm50VDlKSXdZZ0FaUF94b2FGa0kxZXVoa0M4R182cVVDWWtfNmN1VE1qb2hGaENOWkV1SFlTMXJFTUxPUnN3R2xoaHd5MVJ2bzM5TmdRREI2VVU0Q0pNQXAxQ09aZmliOW42U3JHeGJyNnRkWGEwamFBYXAtU2k2dG12UWliTV8tWDBmbktKVUthdmU5OTRVNmo5U1BGZUdEaS1LUXlwT1hCS0",
-      "publishedAt": "2026-12-15T19:00:05.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-16T10:20:46.918Z",
+      "firstSeenAt": "2026-12-17T03:34:59.965Z",
       "isNew": true
     },
     {
-      "title": "Gabriel Attal : le péché du talent... - Justice au Singulier - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NbVMzeU9ybzhGMmd0MU52YWhoNHhuTUg2S29HLUYxUUxOMldCMVJYV25sTTUtcjVWaU84?oc=5",
-      "source": "Howl.Link",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE1NbVMzeU9ybzhGMmd0MU52YWhoNHhuTUg2S29HLUYxUUxOMldCMVJYV25sTTUtcjVWaU84?oc=5\" target=\"_blank\">Gabriel Attal : le péché du talent... - Justice au Singulier</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
-      "publishedAt": "2026-12-15T16:32:10.000Z",
+      "title": "Attal et Philippe ont-ils vocation à garder la place au chaud jusqu’en 2032? - Causeur",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTktpaFh5Z1RIR3hjZU1mSHNaaC00VV9GVzVEMERoSmZpRG5WMW9PWURtVTRuRzF2Tl9rMnJGc2N6eTFVb2h3eG9oQkhPQWUzUzg3ei0yUW1WUjRPRkFaakhwOGoxaGpJazJYalg1V3otWDFKeHlTM205NjNfOV9qajVva1gybndKcFZwVzVVN3k4R290NkIyNDgwYlc1d2s4U2c1cWZ5Zw?oc=5",
+      "source": "Causeur",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNTktpaFh5Z1RIR3hjZU1mSHNaaC00VV9GVzVEMERoSmZpRG5WMW9PWURtVTRuRzF2Tl9rMnJGc2N6eTFVb2h3eG9oQkhPQWUzUzg3ei0yUW1WUjRPRkFaakhwOGoxaGpJazJYalg1V3otWDFKeHlTM205NjNfOV9qajVva1gybndKcFZwVzVVN3k4R290NkIyNDgwYlc1d2s4U2c1cWZ5Zw?oc=5\" target=\"_blank\">Attal et Philippe ont",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "Gabriel Attal tourne la page de la primaire et repart seul - Le Singulier",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQU1KZFZUZFhPUmdsSVpGYVRnWGM1RHRKZWFJZGc2a3hnLWpGVnBvYzJLNFQ4ajR5QXFqTFBDV2t1WTNrbEFyTHRINFhQSnFrbUVkTjB2WUo3Y0xNdUxEcGpTeU5zcl84NDRtOF9aQ1N1WG1HU01DZzEybFYyLW5fczlOOVMyV1d5ZGx3dDNvWQ?oc=5",
-      "source": "Le Singulier",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOQU1KZFZUZFhPUmdsSVpGYVRnWGM1RHRKZWFJZGc2a3hnLWpGVnBvYzJLNFQ4ajR5QXFqTFBDV2t1WTNrbEFyTHRINFhQSnFrbUVkTjB2WUo3Y0xNdUxEcGpTeU5zcl84NDRtOF9aQ1N1WG1HU01DZzEybFYyLW5fczlOOVMyV1d5ZGx3dDNvWQ?oc=5\" target=\"_blank\">Gabriel Attal tourne la page de la primaire et repart",
-      "publishedAt": "2026-12-14T20:54:24.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "Gabriel Attal prend acte que la primaire de la droite et du centre n’aura “pas lieu” et maintient sa candidature - Orange Actualités",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNam1sR3FQWW9RUGZBcVZTS2pzRjc1R2NuMjQ3TUJpOVo5dEZXZEwyb0xWemRIVVJUYV93M2g3MXRhd1JtcUc5alExTXdzZzdYc0h3cjAwakhtX1l6ZGRGZ3FkdkhQLWpIUFFDMld6QVNvTFpOeURoWlZHcFF4Q1dWWE5VNTdDZEJBTTZsV2ZIS212aFoxUm00UWVIcEdOS19Gc2FHa3l4TkY5b0g1cmllaTYzMXZKVUlRbDBsaHJmTW50ZFAwT0ltdzU5OGw1NXVvTEQ4eFFHUWlKRTlWRzRMYzAyOS1CVGNfRW1sbXBYTmR6aFJwVExNYXk2UUkwbHc?oc=5",
-      "source": "Orange Actualités",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxNam1sR3FQWW9RUGZBcVZTS2pzRjc1R2NuMjQ3TUJpOVo5dEZXZEwyb0xWemRIVVJUYV93M2g3MXRhd1JtcUc5alExTXdzZzdYc0h3cjAwakhtX1l6ZGRGZ3FkdkhQLWpIUFFDMld6QVNvTFpOeURoWlZHcFF4Q1dWWE5VNTdDZEJBTTZsV2ZIS212aFoxUm00UWVIcEdOS19Gc2FHa3l4TkY5b0g1cmllaTYzMXZKVUlRbDBsaHJmTW50ZFAwT0ltdz",
-      "publishedAt": "2026-12-14T18:39:58.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-16T10:20:46.918Z",
+      "firstSeenAt": "2026-12-17T03:34:59.965Z",
       "isNew": true
     },
     {
-      "title": "Présidentielle française : Gabriel Attal prend acte de l’échec de la primaire de la droite et entend « maintenir » sa candidature - Le Soir",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNenkyc0V5bXRLU1Fvc2stMW9WNlFaMnhDQ21vekRMVml4bVR0cVRpd1BpYThkN0szVVhGLXN0X2kzemhEajRoXzBSOG1aV0FBc1JELUZVOHVzd3JGYWV4cTFWNUtzMEdsR1FrWTRTMlZkT05FQWw5NGJHQVZOUG9hOUVrWlNsZVdQTXdoX1cybG9qZDEzaVdobHNzUVFYM0N1Ti1SUmZQSjlsMmFxcnk3bzBxRUl3cU9EaW9XVnpMaV9xZlBsRWNv?oc=5",
-      "source": "Le Soir",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNenkyc0V5bXRLU1Fvc2stMW9WNlFaMnhDQ21vekRMVml4bVR0cVRpd1BpYThkN0szVVhGLXN0X2kzemhEajRoXzBSOG1aV0FBc1JELUZVOHVzd3JGYWV4cTFWNUtzMEdsR1FrWTRTMlZkT05FQWw5NGJHQVZOUG9hOUVrWlNsZVdQTXdoX1cybG9qZDEzaVdobHNzUVFYM0N1Ti1SUmZQSjlsMmFxcnk3bzBxRUl3cU9EaW9XVnpMaV9xZlBsRWNv?o",
-      "publishedAt": "2026-12-14T17:36:37.000Z",
+      "title": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel - Franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPX2NIOS0ybk5DYXRETWNNUlpfTUlPM21CVE92WE93UkJrU2E4VXFtcHR0cHRnelhkVjZQdXlIdU9sTmh6R1BfNDRDMEpOVG9UaVdDX2I3M1VHZnF3VWFWOE43Ui1rcG81TjJQTVM4cC10Y2Z0dEJuQmRWUGppN1NvQjNLN1VpSS1aQmk1dld5cEFKYlMtX3hEWXQ4VWF3VDItOGdzcGY0VDRnaVV2R29pbnRvTUdfLWFMcTJUT2JnSW8xOXpRSlpJdWZmXzJHQjZMeHA4WHNXTlJFd2tkZ0t3czVxdXJOQ05fcGVkME1hcmRxVjVKR1dWMXBtUnFfZGgzV0tF?oc=5",
+      "source": "Franceinfo",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxPX2NIOS0ybk5DYXRETWNNUlpfTUlPM21CVE92WE93UkJrU2E4VXFtcHR0cHRnelhkVjZQdXlIdU9sTmh6R1BfNDRDMEpOVG9UaVdDX2I3M1VHZnF3VWFWOE43Ui1rcG81TjJQTVM4cC10Y2Z0dEJuQmRWUGppN1NvQjNLN1VpSS1aQmk1dld5cEFKYlMtX3hEWXQ4VWF3VDItOGdzcGY0VDRnaVV2R29pbnRvTUdfLWFMcTJUT2JnSW8xOXpRSlpJdW",
+      "publishedAt": "2026-12-15T17:59:11.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-17T03:34:59.965Z",
+      "isNew": true
     },
     {
-      "title": "France / Présidentielle 2027 : divisions au centre et à droite, Le Pen et Mélenchon poursuivent leur campagne outre-mer - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTzBia292bUZoaTNCZ3JxcjlGNlJrT05Ba08yLWUwX3BFVkQ1bTRyT29LRWNlbExiOEp2ZHBDWmwwNUYwYzdPeFdTTjFTeHBkUmVWNHotZVdNTVZyMWYyRzBCaTBNWVRDR1VmVmxYdFNVNE96Wjh0MEZDaWNYbEVqM1BBZnZQTmtOcnhNNWc2T3F0dE5NM2JETm5QLVNPRUpNY3V5QlF5Ry1rVWY4S3pwSlVWQXJ6a0JNdk5MVldfSFpQc1hKWndhdmwyTW8yVUdoVDkzcVVfNjhXeDhlclJHbGUxYkZaODhmLXNzckdPektvaTJVY0JIWHZCWFpxQQ?oc=5",
-      "source": "Anadolu Ajansı",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTzBia292bUZoaTNCZ3JxcjlGNlJrT05Ba08yLWUwX3BFVkQ1bTRyT29LRWNlbExiOEp2ZHBDWmwwNUYwYzdPeFdTTjFTeHBkUmVWNHotZVdNTVZyMWYyRzBCaTBNWVRDR1VmVmxYdFNVNE96Wjh0MEZDaWNYbEVqM1BBZnZQTmtOcnhNNWc2T3F0dE5NM2JETm5QLVNPRUpNY3V5QlF5Ry1rVWY4S3pwSlVWQXJ6a0JNdk5MVldfSFpQc1hKWndhdm",
-      "publishedAt": "2026-12-15T21:41:27.000Z",
+      "title": "Présidentielle 2027 : ce que les sondages ne disent pas, par Jean-François Copé - L'Express",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdlQzb2NRVzRudTY3VEdCb2xhMHpXU25EUHZEYW1zbzdhMHJzZXVtb0VmRzFwUzh3Uml1YXNpUGNMSVlRQWtxMm1lVDV3Uk5kVl9FWXQtdm5vdUhGaEc4d0xYN3NhaTZQQTNXem13anBERHNTUzZGaUpBcE1jdTVKdldJZmUtLUdOeS12N2F4dEFlVGpHVE5HeUJ2NHpDUldSV0RoZkNraXZENFg0V1IyaGd3Q05zNHlGMXFrdzBOS3ZUX092QzU1dGhDZGlOYW8?oc=5",
+      "source": "L'Express",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQdlQzb2NRVzRudTY3VEdCb2xhMHpXU25EUHZEYW1zbzdhMHJzZXVtb0VmRzFwUzh3Uml1YXNpUGNMSVlRQWtxMm1lVDV3Uk5kVl9FWXQtdm5vdUhGaEc4d0xYN3NhaTZQQTNXem13anBERHNTUzZGaUpBcE1jdTVKdldJZmUtLUdOeS12N2F4dEFlVGpHVE5HeUJ2NHpDUldSV0RoZkNraXZENFg0V1IyaGd3Q05zNHlGMXFrdzBOS3ZUX092QzU1dG",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-16T10:20:46.918Z",
+      "firstSeenAt": "2026-12-17T03:34:59.965Z",
       "isNew": true
     },
     {
@@ -732,36 +432,6 @@
       "source": "Orange Actualités",
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWUpMaWZSbWRTWWlMWTRxWkNWajlSZkMtRTl2QWtwaXdFTnNMQlBya3k4LTRCc3UxNTctR0dfampXTll1ZDlGcHRqM2dYUm5zX25XdE9OR05lWGZXNDBlWEtkd2NMellILXlJOU5saldZeFNJZEhUVGhad0tSb0owd29rNGlnUlpQMHgxWS0yMF9UX2FBZzhxMkU2NmtEbVIwNE5RbXZ5ZUYxUHBHb1dDNXI2d2hZYmU4VHlLTGtZXzA3QWVUNnlUWW",
       "publishedAt": "2026-12-15T07:21:58.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
-      "title": "Gabriel Attal : « Les egos ont tué la primaire », il reste candidat jusqu’au bout - Stéphane Larue News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2w2QXNyWjR4Z1VrRDdtR1liNE1Ceno0TnlQZlpMTUo3ajhPSHJuREdlbU1EOHNRQ19rM0h4cVByazhQRHFHaEE0c25Bd2paZkNWdWpQd24tM0pLdFU0WnA5UWEzd0pBUnQwcHRvdTN0QWw2VlZoYjFqbnB5VlctSkpJb1d5UzFPMHpjajAzOEQzdkJ4dDkyUk9nTEEtbElLb3c?oc=5",
-      "source": "Stéphane Larue News",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2w2QXNyWjR4Z1VrRDdtR1liNE1Ceno0TnlQZlpMTUo3ajhPSHJuREdlbU1EOHNRQ19rM0h4cVByazhQRHFHaEE0c25Bd2paZkNWdWpQd24tM0pLdFU0WnA5UWEzd0pBUnQwcHRvdTN0QWw2VlZoYjFqbnB5VlctSkpJb1d5UzFPMHpjajAzOEQzdkJ4dDkyUk9nTEEtbElLb3c?oc=5\" target=\"_blank\">Gabriel Attal : « Les egos o",
-      "publishedAt": "2026-12-14T18:24:55.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-16T10:20:46.918Z",
-      "isNew": true
-    },
-    {
-      "title": "Gabriel Attal maintient sa candidature après l’échec de la primaire - www.prudencia.media",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmwwNEhrMlBpTGhkVS02VmtuS3Q1cV9DZUh0Z0RrVm9CaU5YbnRneUVNVUFYQXgyczV2WVVOUmVYbjAyMWFOQXAzWVhhOVYxbWxCb2V2VXFjX2EzZjVzWUxleGlNTElwTWVQdnFkYkxyM0UxVkhyR0RIMHY0NFk2NXVTLW5FOFBLVmcxcmlnZ3lRTGJ0LU5LM3hMWWh2bXBab0tURzI2WVlwaEZWN1BtT0lOTQ?oc=5",
-      "source": "www.prudencia.media",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmwwNEhrMlBpTGhkVS02VmtuS3Q1cV9DZUh0Z0RrVm9CaU5YbnRneUVNVUFYQXgyczV2WVVOUmVYbjAyMWFOQXAzWVhhOVYxbWxCb2V2VXFjX2EzZjVzWUxleGlNTElwTWVQdnFkYkxyM0UxVkhyR0RIMHY0NFk2NXVTLW5FOFBLVmcxcmlnZ3lRTGJ0LU5LM3hMWWh2bXBab0tURzI2WVlwaEZWN1BtT0lOTQ?oc=5\" target=\"_blank\">Gabri",
-      "publishedAt": "2026-12-15T00:46:44.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -787,21 +457,6 @@
       "isNew": false
     },
     {
-      "title": "À l’Ehpad ! », les aînés font passer le grand oral aux candidats - L'Hémicycle",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05eU82LXhVNy1jSElKN2xPMTgtSUp6LU9jZEVDd1JoYkpuUDNOSkFvVzQ2OHdpZmlPbFdISEJxMXZEeDFUcW5nRw?oc=5",
-      "source": "L'Hémicycle",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE05eU82LXhVNy1jSElKN2xPMTgtSUp6LU9jZEVDd1JoYkpuUDNOSkFvVzQ2OHdpZmlPbFdISEJxMXZEeDFUcW5nRw?oc=5\" target=\"_blank\">À l’Ehpad ! », les aînés font passer le grand oral aux candidats</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">L'Hémicycle</font>",
-      "publishedAt": "2026-12-15T13:48:33.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
-    },
-    {
       "title": "\"The egos killed the primary\": Gabriel Attal accuses Édouard Philippe and maintains his candidacy - Entrevue.fr",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOGhDdGs3NkdvS0FfMFdTN20zYmgxaFFFS0V4d1ltQm4zVFJRZl9jU2pXeVZ3LTNraFZCZFdUakRUaFFFVDJveWRhV1ZZUXlRYUVlMmpDMWRUWmx5QkR1M1NSZUdNRkd0SW16elRERUhNZ1JBVzFzSHJjNzdFSjJKWVczNHVBdTlrd3EyX3k5UUNDQzZ3S0VjQ2RSbnQxQXVuSlpFMGozaGZIMFlNTDY1b0ItNDdKczk4TGtXRA?oc=5",
       "source": "Entrevue.fr",
@@ -814,6 +469,21 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-16T10:20:46.918Z",
+      "isNew": false
+    },
+    {
+      "title": "«Simplifier les échanges à l’intérieur de l’Europe» : Bruxelles veut abattre les frontières nationales qui compliquent le recyclage - Le Figaro",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONXNNYnFReWNuTFVKQkVaaVBkMjFpTHp4czJQdXJ6YUVrcXV2TUtKVjRLT1UwNXJXSG1OSkpaSjBZZExNdndUYlhhdDZPcy1QMTBIVWZGYjdOZTEzUEgtOHRSNTFvMWktRnNzWGNfaG5WVTZSR1NYT1pRWHF2TVl6YkFEQWwySkRQeVZjYW1yaEs1LXE5eVhoSUd4VXVsYkRkM3pWM29ESy1FTUtqTkQ3S1NHcGdMNDhUbU9seUFuTEs2M0t5alBISXhKcHJBX0FfSnFiY1NiOVNhTGxZa3Y2dS1lay1CSkJHeVpoMTF3RUIxWUlnY1Y0ZU95MHRBZw?oc=5",
+      "source": "Le Figaro",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxONXNNYnFReWNuTFVKQkVaaVBkMjFpTHp4czJQdXJ6YUVrcXV2TUtKVjRLT1UwNXJXSG1OSkpaSjBZZExNdndUYlhhdDZPcy1QMTBIVWZGYjdOZTEzUEgtOHRSNTFvMWktRnNzWGNfaG5WVTZSR1NYT1pRWHF2TVl6YkFEQWwySkRQeVZjYW1yaEs1LXE5eVhoSUd4VXVsYkRkM3pWM29ESy1FTUtqTkQ3S1NHcGdMNDhUbU9seUFuTEs2M0t5alBISX",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "sejourne"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-17T03:34:59.965Z",
       "isNew": true
     },
     {
@@ -833,31 +503,15 @@
       "official": "Commission européenne — agenda du commissaire",
       "firstSeenAt": "2026-12-15T17:06:17.428Z",
       "isNew": false
-    },
-    {
-      "title": "« Je veux que le travail paie davantage et tout de suite » : le plan de Gabriel Attal pour les salaires",
-      "url": "https://attalpresident.fr/actualites/gabriel-attal-plan-salaires-travail",
-      "source": "Gabriel Attal — site officiel (actualités)",
-      "snippet": "Aujourd&#x27;hui, un salarié touche à peine plus de la moitié de ce que verse son employeur. Gabriel Attal veut réduire cet écart entre le brut et le net, laisser travailler davantage ceux qui le veulent et mieux partager les résultats de l&#x27;entreprise.",
-      "publishedAt": "2026-12-14T17:00:02.491Z",
-      "lang": "fr",
-      "type": "official",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "official": "Gabriel Attal — site officiel (actualités)",
-      "firstSeenAt": "2026-12-15T17:06:17.428Z",
-      "isNew": false
     }
   ],
   "stats": {
-    "total": 56,
-    "new": 14,
-    "carried": 42,
-    "media": 54,
+    "total": 33,
+    "new": 7,
+    "carried": 26,
+    "media": 32,
     "agenda": 1,
-    "official": 1,
+    "official": 0,
     "coOccurrence": 0
   }
 }
