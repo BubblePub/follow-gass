@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:45:56.056Z",
+  "generatedAt": "2026-12-22T04:26:48.551Z",
   "persons": [
     "attal",
     "sejourne"
@@ -7,19 +7,19 @@
   "lookbackHours": 48,
   "items": [
     {
-      "title": "\"David Lisnard est un candidat extrêmement ambigu\", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal - Franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOa3ZISUNHZkZldmQ5alVGTzRDbjFhZzJiUlFnWTI0d2FURHhKM2p1czJUVWVDTU1hMDVrOEJBclRWSEx2SGFfaDkzOHNMeklqc2loRzVGV3ZXdmQwLTNMbVdFbXVnaGE4cmRjdXgxMGl4bUQycHozRldkaWxuWXU1aTRnd250QkpWbkpnYUt6X3ptNjRmbjNoNnpvT05kTHNMTVdCWkgzZGJYMWl2eEtxZ3ZlbkRxaXNxV0tSYnVYUFJRVGlIRFczbjlaQnI3eWpzY3ZuNDJpSGF1a1BNN1FpTGNldkl2VUdYNUNWTm10R0M3R1pYSlg0RWtjZ0JlQ1RxVV80T0ZCYkJVLTlZWmlMVWw0N3B0cjV0ckVXcm9mcVRxSEQ3eXpadVJHaS1sSk9U?oc=5",
-      "source": "Franceinfo",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisAJBVV95cUxOa3ZISUNHZkZldmQ5alVGTzRDbjFhZzJiUlFnWTI0d2FURHhKM2p1czJUVWVDTU1hMDVrOEJBclRWSEx2SGFfaDkzOHNMeklqc2loRzVGV3ZXdmQwLTNMbVdFbXVnaGE4cmRjdXgxMGl4bUQycHozRldkaWxuWXU1aTRnd250QkpWbkpnYUt6X3ptNjRmbjNoNnpvT05kTHNMTVdCWkgzZGJYMWl2eEtxZ3ZlbkRxaXNxV0tSYnVYUFJRVGlIRFczbj",
-      "publishedAt": "2026-12-19T08:33:55.000Z",
+      "title": "\"Édouard Philippe, comme Gabriel Attal et comme dans une certaine mesure Bruno Retailleau, souffre dans l'opinion d'être en permanence associé à l'expérience du pouvoir macronien\", affirme Jérôme Fourquet, directeur du département Opinion de l'Ifop - Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQNkZ1OXZPWGFCUzg0NE5rTmd4RlQ5MUk0WjV6R19GalZSRUEtenlMM2YtejYtZmFKVHlmWW94b2VxNGx1OGdtai1ZR0RFYXlzOExGaHE1NExraEpSeXdKWV9xYUJESkh6WnhqdktDX2RiTzk1OUI5YldDYkk4NkJFbVNHQ21PV2VmbHMtOU11NTd5MlVUMDVCOG54RUx4V3dxMXBWR3NnVjZ4X20wVEQ0OVY5MXJLRkhMN1hQRmMzZ2lvQVBaN202YXVYbXlGbzhsU1dyVU10UzJOV18ySVk1aFk0SjFaa0NlZlRTRDQ4VURNc1lYTk9DdjFZT29RWjVtaWtydzBQSFVQSjQ5bmp2UzBLRVRweUZYeVpQQzlPQ2FPR3h0OGlkcG85eFJRVHRrcVEtQlpFa240T0tCV2RpUnpINjRZbE9oYXZWekhQdEtjcnNJUlZJbHd3LXhWLUJpM1gwUHViMVFEM21XX1J1eVI0WU9sMTZmQzdxbmYxcmZLa1NZQ2Q0UnNjLXBKdnV0bmtaMDhtcUhWdmtUS2hFMHhhNlVBWUhjcU1R?oc=5",
+      "source": "Orange Actualités",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqwNBVV95cUxQNkZ1OXZPWGFCUzg0NE5rTmd4RlQ5MUk0WjV6R19GalZSRUEtenlMM2YtejYtZmFKVHlmWW94b2VxNGx1OGdtai1ZR0RFYXlzOExGaHE1NExraEpSeXdKWV9xYUJESkh6WnhqdktDX2RiTzk1OUI5YldDYkk4NkJFbVNHQ21PV2VmbHMtOU11NTd5MlVUMDVCOG54RUx4V3dxMXBWR3NnVjZ4X20wVEQ0OVY5MXJLRkhMN1hQRmMzZ2lvQVBaN202YX",
+      "publishedAt": "2026-12-21T07:54:07.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-20T02:27:38.759Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
+      "isNew": true
     },
     {
       "title": "“Il n’est pas prêt à être first gentleman” : Gabriel Attal se confie sur son couple avec Stéphane Séjourné face à la perspective de l’Élysée - Gala",
@@ -35,21 +35,21 @@
       ],
       "coOccurrence": true,
       "firstSeenAt": "2026-12-21T02:45:56.056Z",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "Présidentielle 2027 : Gabriel Attal, Édouard Philippe, Jean-Luc Mélenchon... La stratégie des candidats pour s'inviter au réveillon de Noël - ladepeche.fr",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaGZOWWNLRFoyQnFCVy1qY1R1aEEwV3JkVUpmY3I4b2loUnpxLVc2ZkdQVzFwZURPOXBmSDZWQ1dZOS1uNWJlS1RUaTNHZUtGclhaMmtXYUkybXZsR25LdVBUS21tQ3dQNVJqWDB5S2E2aHo2enh4ZTJoSjBqNjJhS2s2ZjJpRl9pOVlPVnd4ZVU5M3ktTEZROWE4d0VNQ29vVlJtZzJFNUEtM2IxSGtYVWpIcHdiUlMyUU9JZVdwUFNZR3N6cE1LNmR5Vy1oM085dlN4T1I0QWZLd095YUVkTWgxbXN6ZGUxMmdpNW9LeWlYNnRVWE5HTHJ1WkVBakVSSEZ3UEU3SEVWM1hT?oc=5",
-      "source": "ladepeche.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxQaGZOWWNLRFoyQnFCVy1qY1R1aEEwV3JkVUpmY3I4b2loUnpxLVc2ZkdQVzFwZURPOXBmSDZWQ1dZOS1uNWJlS1RUaTNHZUtGclhaMmtXYUkybXZsR25LdVBUS21tQ3dQNVJqWDB5S2E2aHo2enh4ZTJoSjBqNjJhS2s2ZjJpRl9pOVlPVnd4ZVU5M3ktTEZROWE4d0VNQ29vVlJtZzJFNUEtM2IxSGtYVWpIcHdiUlMyUU9JZVdwUFNZR3N6cE1LNm",
-      "publishedAt": "2026-12-20T05:15:00.000Z",
+      "title": "Le Noël du futur : le jeu vidéo de Noël de la campagne de Gabriel Attal est sorti - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1AtSWh6SDFueVIwcVk1MkZpTzA1Wi1RcGo5bm5xaTFFQWhkbDVTbzdhQ1Y5OFlZdUJGRUU4UV9pNzNITm4xZ2FNR1JpUjFPcmZWaC1vUGJwM0NYR2pvdUpraE9SRm92OHVwUVdlM0g3VVh6N2x5Qk1mRlVUdnVxT1ZQNmhwcFNHWXIw?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1AtSWh6SDFueVIwcVk1MkZpTzA1Wi1RcGo5bm5xaTFFQWhkbDVTbzdhQ1Y5OFlZdUJGRUU4UV9pNzNITm4xZ2FNR1JpUjFPcmZWaC1vUGJwM0NYR2pvdUpraE9SRm92OHVwUVdlM0g3VVh6N2x5Qk1mRlVUdnVxT1ZQNmhwcFNHWXIw?oc=5\" target=\"_blank\">Le Noël du futur : le jeu vidéo de Noël de la campagne de G",
+      "publishedAt": "2026-12-21T17:00:01.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-21T02:45:56.056Z",
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
       "isNew": true
     },
     {
@@ -64,8 +64,23 @@
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-13T10:20:46.283Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
+      "isNew": true
+    },
+    {
+      "title": "Joël, le robot IA de Gabriel Attal, disponible dans l'appli… - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYTB6WHR1NEJiZUhsWTNCRFpGN29SU2pPTHpzdWNFQ3gtYTQwSTJ1RzFFbzdxUmlVNnVWSEFpd3F3OFdZYVJEdXE4M09JRlRIZVR4TFFJcHA3R3dkOGZlOWxKaFFNeG12cjhINGFOMUJSYURmcWg2SUptcThrRzNfWnpzUms?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOYTB6WHR1NEJiZUhsWTNCRFpGN29SU2pPTHpzdWNFQ3gtYTQwSTJ1RzFFbzdxUmlVNnVWSEFpd3F3OFdZYVJEdXE4M09JRlRIZVR4TFFJcHA3R3dkOGZlOWxKaFFNeG12cjhINGFOMUJSYURmcWg2SUptcThrRzNfWnpzUms?oc=5\" target=\"_blank\">Joël, le robot IA de Gabriel Attal, disponible dans l'appli…</a>&nbs",
+      "publishedAt": "2026-12-21T15:30:02.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
+      "isNew": true
     },
     {
       "title": "Joël, l'intelligence artificielle de la campagne de Gabriel Attal, arrive pour Noël - attalpresident.fr",
@@ -80,6 +95,66 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-21T02:45:56.056Z",
+      "isNew": false
+    },
+    {
+      "title": "Trois jours en Ukraine : le récit du déplacement de Gabriel Attal à Kyiv - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjYtLUtHUzdRUmxZX1Z1Y1JfUWdheUd1eHB3a2ozZVR3UHEtNkx3dGdvYklkRGdQSk1qNHZ0TXFqV0pHTXB3YWFpVTI0M2NRZFU1MW9Ic2RiU0lEX3JzX01aNUhpLVp4OGlmWWR4alM5YXNIdmxqb3BEd2JEX3N1Slg4c1Q0WGpH?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjYtLUtHUzdRUmxZX1Z1Y1JfUWdheUd1eHB3a2ozZVR3UHEtNkx3dGdvYklkRGdQSk1qNHZ0TXFqV0pHTXB3YWFpVTI0M2NRZFU1MW9Ic2RiU0lEX3JzX01aNUhpLVp4OGlmWWR4alM5YXNIdmxqb3BEd2JEX3N1Slg4c1Q0WGpH?oc=5\" target=\"_blank\">Trois jours en Ukraine : le récit du déplacement de Gabriel Att",
+      "publishedAt": "2026-12-21T09:00:01.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
+      "isNew": true
+    },
+    {
+      "title": "Hugo Weber : « Pourquoi je m'engage aux côtés de Gabriel Attal sur l'intelligence artificielle » - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXdsdTUtbG40NjIxRE5uYjRwWG1NeTVrWmZkRnNndklDNnpsLTFUQnNua2c4OGxIZFg3VEhuOEt6OHFkRDg1SnExN1Z0RjFZbFdHUHlUODNmUUYxSm5iRHNCMXhwaDUyQ0k4VVoxajhXWlA5UnIwWU1seEFRMTNiZVNsVUJmU1Fy?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXdsdTUtbG40NjIxRE5uYjRwWG1NeTVrWmZkRnNndklDNnpsLTFUQnNua2c4OGxIZFg3VEhuOEt6OHFkRDg1SnExN1Z0RjFZbFdHUHlUODNmUUYxSm5iRHNCMXhwaDUyQ0k4VVoxajhXWlA5UnIwWU1seEFRMTNiZVNsVUJmU1Fy?oc=5\" target=\"_blank\">Hugo Weber : « Pourquoi je m'engage aux côtés de Gabriel Attal ",
+      "publishedAt": "2026-12-21T11:00:01.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
+      "isNew": true
+    },
+    {
+      "title": "Un jeu de Noël : la campagne de Gabriel Attal prépare une surprise pour les fêtes - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tUEJKU2REVGtDS2FiOUhrLU9TclRIelhzNFlzUHM5UVhwbUtMb2dHaUJLdFhLMUJ4RzNVOTcwdzdWaEdsX3ZRNEFZcUt6Y3pEc2F4SmNHbjQ5NExURXRFRGEtSEpzZEFKZE9INDd1OFAtUEs3cnFYeXFuUQ?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1tUEJKU2REVGtDS2FiOUhrLU9TclRIelhzNFlzUHM5UVhwbUtMb2dHaUJLdFhLMUJ4RzNVOTcwdzdWaEdsX3ZRNEFZcUt6Y3pEc2F4SmNHbjQ5NExURXRFRGEtSEpzZEFKZE9INDd1OFAtUEs3cnFYeXFuUQ?oc=5\" target=\"_blank\">Un jeu de Noël : la campagne de Gabriel Attal prépare une surprise pour les fêtes",
+      "publishedAt": "2026-12-20T17:00:01.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
+      "isNew": true
+    },
+    {
+      "title": "À l'hôpital pédiatrique de Kyiv, Gabriel Attal rencontre une jeune fille blessée par une frappe russe - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWGhiNVpqWVlrcVc4SzRVRF9PSHNUOU1EWGtrZTZkZUN2TFNNT2Y5bE00Mm01TDFlOWM4azlxdFBLUHU3SE5qUWMzc2lROTk5OXFMLWh6RFNPU3U5c3NkWmQwSVljdER0NjhGdGdja3hqVG1QSzM5UU4wX2RDdm5DUA?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNWGhiNVpqWVlrcVc4SzRVRF9PSHNUOU1EWGtrZTZkZUN2TFNNT2Y5bE00Mm01TDFlOWM4azlxdFBLUHU3SE5qUWMzc2lROTk5OXFMLWh6RFNPU3U5c3NkWmQwSVljdER0NjhGdGdja3hqVG1QSzM5UU4wX2RDdm5DUA?oc=5\" target=\"_blank\">À l'hôpital pédiatrique de Kyiv, Gabriel Attal rencontre une jeune fille ",
+      "publishedAt": "2026-12-20T22:15:02.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
       "isNew": true
     },
     {
@@ -95,59 +170,14 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-21T02:45:56.056Z",
-      "isNew": true
-    },
-    {
-      "title": "Médecin, école, justice : l'intelligence artificielle au service des Français selon Gabriel Attal - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcjBJUW5iNEQ4elYwQVAxcmZ4UXpfVkV2ZXFreDdJc09nR0Q4M1g4T2I1OFZEVVVmWjNGNXpMQ1NsUjJqbnZtLTNIQ0YtclVoMTh3OFpUVS1GNkZmYkZIejdacUJablJISkFxdkNDRy1IQzZGc1VPaTB5X2MwUGh2VWhUc3JLQ19mOVlvWnA2T2paWnJwcTJqaA?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOcjBJUW5iNEQ4elYwQVAxcmZ4UXpfVkV2ZXFreDdJc09nR0Q4M1g4T2I1OFZEVVVmWjNGNXpMQ1NsUjJqbnZtLTNIQ0YtclVoMTh3OFpUVS1GNkZmYkZIejdacUJablJISkFxdkNDRy1IQzZGc1VPaTB5X2MwUGh2VWhUc3JLQ19mOVlvWnA2T2paWnJwcTJqaA?oc=5\" target=\"_blank\">Médecin, école, justice : l'intelligence ",
-      "publishedAt": "2026-12-19T11:00:01.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-20T02:27:38.759Z",
       "isNew": false
     },
     {
-      "title": "Présidentielles 2027. Dans le Tarn, Jad Zahab, porte-parole de Gabriel Attal dévoile les ambitions du candidat de Renaissance - letarnlibre.com",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRGJEbDVtZmw1X2J0V0NOd2Yxa185R3kycEVtQ1NGMjFDd0x4dGdsdUlnWVhpRjdZY2JXVjFDNndpdDdLRDVqN1FHMGMwYTlvaFNNcE0tUlMzOENDN1dWMXBjYmtCNTVqZUZMdjNYUGhGTTByUTdsd3ZrSUhmci1uVGxqWVh4V2s4YzVmREYtMS1PN2hZNENOaG5ka2d6QlpZNjhiTE5iV2gzekhEVjV1anZJZHVvQm9QcHhGcWtoTUl2UDdwNzNoWGZodWxaMmxwN1hQZF9zVnF3UjlkMnFmVVROeUl2Q29oTENlZVNWSF84NzZuX2sxUDNR?oc=5",
-      "source": "letarnlibre.com",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRGJEbDVtZmw1X2J0V0NOd2Yxa185R3kycEVtQ1NGMjFDd0x4dGdsdUlnWVhpRjdZY2JXVjFDNndpdDdLRDVqN1FHMGMwYTlvaFNNcE0tUlMzOENDN1dWMXBjYmtCNTVqZUZMdjNYUGhGTTByUTdsd3ZrSUhmci1uVGxqWVh4V2s4YzVmREYtMS1PN2hZNENOaG5ka2d6QlpZNjhiTE5iV2gzekhEVjV1anZJZHVvQm9QcHhGcWtoTUl2UDdwNzNoWG",
-      "publishedAt": "2026-12-19T09:00:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-20T02:27:38.759Z",
-      "isNew": false
-    },
-    {
-      "title": "« Empreintes » (Le Figaro TV) : Gabriel Attal, l’élégance et la complexité - TV Magazine",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSkI2YmxjVzhwZjN5R0VXV1pGLVM5eE1UYTJxV0toenU5WDBsOEVwcWQwMFVUeWhSVkQ3MHR4WWs2ZTM0SXBFMkVRSl9WbS1qUkwzSm82UU5mVDRMRXdibElsU2lmRkRMMVI1NlRpTldBRm5MU0ZHUi04M3J0MVdiRlVGR1JEWHlIai13X2lBS0I1Mjl2Qks1V040cVZfQndTSWtKWjAxcXhpalZlRUVfWU00Z1dWbWtuQm1HUlRMQzF5YmU0?oc=5",
-      "source": "TV Magazine",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNSkI2YmxjVzhwZjN5R0VXV1pGLVM5eE1UYTJxV0toenU5WDBsOEVwcWQwMFVUeWhSVkQ3MHR4WWs2ZTM0SXBFMkVRSl9WbS1qUkwzSm82UU5mVDRMRXdibElsU2lmRkRMMVI1NlRpTldBRm5MU0ZHUi04M3J0MVdiRlVGR1JEWHlIai13X2lBS0I1Mjl2Qks1V040cVZfQndTSWtKWjAxcXhpalZlRUVfWU00Z1dWbWtuQm1HUlRMQzF5YmU0?oc=5\"",
-      "publishedAt": "2026-12-19T06:00:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-20T02:27:38.759Z",
-      "isNew": false
-    },
-    {
-      "title": "Pour Noël, les candidats à la présidentielle comptent bien s’inviter chez vous, voici comment - Le HuffPost",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQmRySFhsNkY0RUdOQWZ6MDNLcldYR194a0RlUllXYzFsX2NkUkduUWNOTnY1QXdsRUQ1RXRTQ1pMaDhubGtZSkRvR0JBSTVyV2NQc3Jfc0xHOFJ4Y2FOVkRPUW4ya0xZY05tRllvN3RzRFV6bDduWWxmZTVXd1I0cmZaNVh4NFBtd3g0MERPaVA5WUlCSVJSaE14YUVRN0k3T2tGNmNSSlF0T25YdWUwbUt1SURCSklQby1NZ2pFMkRraGdLM1FwUFNDX3d5dlhKaWkwZFh5dWt5UktDTjgzSjVSUXRFQQ?oc=5",
-      "source": "Le HuffPost",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQmRySFhsNkY0RUdOQWZ6MDNLcldYR194a0RlUllXYzFsX2NkUkduUWNOTnY1QXdsRUQ1RXRTQ1pMaDhubGtZSkRvR0JBSTVyV2NQc3Jfc0xHOFJ4Y2FOVkRPUW4ya0xZY05tRllvN3RzRFV6bDduWWxmZTVXd1I0cmZaNVh4NFBtd3g0MERPaVA5WUlCSVJSaE14YUVRN0k3T2tGNmNSSlF0T25YdWUwbUt1SURCSklQby1NZ2pFMkRraGdLM1FwUF",
-      "publishedAt": "2026-12-20T06:40:07.000Z",
+      "title": "Présidentielle 2027 : Gabriel Attal, Édouard Philippe, Jean-Luc Mélenchon... La stratégie des candidats pour s'inviter au réveillon de Noël - ladepeche.fr",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaGZOWWNLRFoyQnFCVy1qY1R1aEEwV3JkVUpmY3I4b2loUnpxLVc2ZkdQVzFwZURPOXBmSDZWQ1dZOS1uNWJlS1RUaTNHZUtGclhaMmtXYUkybXZsR25LdVBUS21tQ3dQNVJqWDB5S2E2aHo2enh4ZTJoSjBqNjJhS2s2ZjJpRl9pOVlPVnd4ZVU5M3ktTEZROWE4d0VNQ29vVlJtZzJFNUEtM2IxSGtYVWpIcHdiUlMyUU9JZVdwUFNZR3N6cE1LNmR5Vy1oM085dlN4T1I0QWZLd095YUVkTWgxbXN6ZGUxMmdpNW9LeWlYNnRVWE5HTHJ1WkVBakVSSEZ3UEU3SEVWM1hT?oc=5",
+      "source": "ladepeche.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxQaGZOWWNLRFoyQnFCVy1qY1R1aEEwV3JkVUpmY3I4b2loUnpxLVc2ZkdQVzFwZURPOXBmSDZWQ1dZOS1uNWJlS1RUaTNHZUtGclhaMmtXYUkybXZsR25LdVBUS21tQ3dQNVJqWDB5S2E2aHo2enh4ZTJoSjBqNjJhS2s2ZjJpRl9pOVlPVnd4ZVU5M3ktTEZROWE4d0VNQ29vVlJtZzJFNUEtM2IxSGtYVWpIcHdiUlMyUU9JZVdwUFNZR3N6cE1LNm",
+      "publishedAt": "2026-12-20T05:15:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
@@ -155,119 +185,89 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-21T02:45:56.056Z",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "Borne et Hollande en quête d’un candidat, la rentrée de Knafo… Les indiscrets du JDD - lejdd.fr",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaVE2TzNER050ci1EU1NiblZCcTdQVzB6bWZ0ZUlDVUhBVXV5Q3F6ZE9uOTRaWFVqNUhFbGZkalNiT3Z3OEVSeXQzVDZBYkRvaVkwNWtXMk9JcGZJMjdiZmdfTEFocHF5dXpFWHF1cmhka3dycWRvekNKVUhsVEszNFRmRlhfY0J0TnZkX0RwY1J2dFppdEROckJBTnpVRjAtamJQZmhDWDFmbk5yMEQwRE1ObjIzdmh0NWhj?oc=5",
-      "source": "lejdd.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaVE2TzNER050ci1EU1NiblZCcTdQVzB6bWZ0ZUlDVUhBVXV5Q3F6ZE9uOTRaWFVqNUhFbGZkalNiT3Z3OEVSeXQzVDZBYkRvaVkwNWtXMk9JcGZJMjdiZmdfTEFocHF5dXpFWHF1cmhka3dycWRvekNKVUhsVEszNFRmRlhfY0J0TnZkX0RwY1J2dFppdEROckJBTnpVRjAtamJQZmhDWDFmbk5yMEQwRE1ObjIzdmh0NWhj?oc=5\" target=\"_bl",
-      "publishedAt": "2026-12-20T11:05:04.000Z",
+      "title": "Quiz, appli… Comment les candidats à l’Elysée s’incrustent à table à Noël ? - 20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS3hZWF9lRE1RQzF0Yk0ybFRNRFhyUFZmc0xpVDUzRHpITVVrTXcteFRFV1hFcmlpa3EzUGdkMDljZDRuc1EtMlBCbFI5M1RYdWxuUUF6OUx2QmZneGpmbm43N0RxcThHbWN4dm14WDFaTnVTQTlVc3dESDNHcnZyM3YtVUtDTndua2E1N1gwTVRFdlB6THV6d3M3U21GQ1E4dU4tVURpZ053ZS1BV0ZYbWZheXpVdVpDdEFndnBkSW1YRVFmdVNZ?oc=5",
+      "source": "20 Minutes",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPS3hZWF9lRE1RQzF0Yk0ybFRNRFhyUFZmc0xpVDUzRHpITVVrTXcteFRFV1hFcmlpa3EzUGdkMDljZDRuc1EtMlBCbFI5M1RYdWxuUUF6OUx2QmZneGpmbm43N0RxcThHbWN4dm14WDFaTnVTQTlVc3dESDNHcnZyM3YtVUtDTndua2E1N1gwTVRFdlB6THV6d3M3U21GQ1E4dU4tVURpZ053ZS1BV0ZYbWZheXpVdVpDdEFndnBkSW1YRVFmdVNZ?o",
+      "publishedAt": "2026-12-22T04:02:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-21T02:45:56.056Z",
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
       "isNew": true
     },
     {
-      "title": "Gabriel Attal takes aim at French pensioners in bid for presidency - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWkJ6VXE4YnJCQUlWUDkyN3Y5TjBNdWhDbGp0N2N3QkFIYjUzeE5xaDF1TDJDazBnQTNBaUNNX1F1YjV4SXpRNW50S1lRN0d1bi1lLTMyT0h4NVhqT1BqdjBIamVpYkdmU2pNRjNwMGszazdtTFh4WkNmc2k4eDB3QUdUREc?oc=5",
-      "source": "Financial Times",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOWkJ6VXE4YnJCQUlWUDkyN3Y5TjBNdWhDbGp0N2N3QkFIYjUzeE5xaDF1TDJDazBnQTNBaUNNX1F1YjV4SXpRNW50S1lRN0d1bi1lLTMyT0h4NVhqT1BqdjBIamVpYkdmU2pNRjNwMGszazdtTFh4WkNmc2k4eDB3QUdUREc?oc=5\" target=\"_blank\">Gabriel Attal takes aim at French pensioners in bid for presidency</",
-      "publishedAt": "2026-12-19T05:02:05.000Z",
+      "title": "Repas de Noël : quatre outils des candidats à la présidentielle pour assaisonner le menu - Libération",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMno3MGFkUW1SQVEtRzZ4UzZUS0prVnE4SXJUdzNwQUJkV0hMX1lheTBiZXFZUVdRbG1WYjNCbE9vVklrbU91S1Q3eTZRM3R2cmZsZERfLVRYQWJJUHUzZEJqb3NLQzhRcm9lb2I1SGhhS29VVm5GV2x1Y25WNy1wZ05Hc1cyNmFUdGxlRlVOQXZocDNFZHJ0OHVKTVltZGRieklOZmwwN3FCVkRTemJNSnNwcXR6SWFDZ0hycFFXNTFsaER6bjZWeF8tTjk5ZkNBaW50TElJdTNfQ0RoWk5tdlNwWF9Ya3llbjNpSkhYSnA5V1c5SmNsZ2w5VC0tQQ?oc=5",
+      "source": "Libération",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMno3MGFkUW1SQVEtRzZ4UzZUS0prVnE4SXJUdzNwQUJkV0hMX1lheTBiZXFZUVdRbG1WYjNCbE9vVklrbU91S1Q3eTZRM3R2cmZsZERfLVRYQWJJUHUzZEJqb3NLQzhRcm9lb2I1SGhhS29VVm5GV2x1Y25WNy1wZ05Hc1cyNmFUdGxlRlVOQXZocDNFZHJ0OHVKTVltZGRieklOZmwwN3FCVkRTemJNSnNwcXR6SWFDZ0hycFFXNTFsaER6bjZWeF",
+      "publishedAt": "2026-12-21T06:47:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : IA, applications, QCM… Les candidats veulent s’inviter à votre table pour Noël - Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMmtGSnhoblZ0U0FtalllNWdENEYwYVVHR01uNFk0a1ptRl9IdjVNMzBJdl82Q29pd19ER2hwZVRmbnlwT1pNTGJNc1RTLTFvMzJxSjBpSEZQV0xaYk0zQmU0bGJ4ZnpvVVRqUXhOcXc4R3ZLYy1zMFhvWDZGaUhocTkyajdCa1hyMFNURTd3?oc=5",
+      "source": "Yahoo Actualités",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNMmtGSnhoblZ0U0FtalllNWdENEYwYVVHR01uNFk0a1ptRl9IdjVNMzBJdl82Q29pd19ER2hwZVRmbnlwT1pNTGJNc1RTLTFvMzJxSjBpSEZQV0xaYk0zQmU0bGJ4ZnpvVVRqUXhOcXc4R3ZLYy1zMFhvWDZGaUhocTkyajdCa1hyMFNURTd3?oc=5\" target=\"_blank\">Présidentielle 2027 : IA, applications, QCM… Les candid",
+      "publishedAt": "2026-12-21T20:02:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
+      "isNew": true
+    },
+    {
+      "title": "Société. Fêtes 2026 : bourrasque politique dans les familles françaises ? - lamanchelibre.fr",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbE9vZkZaa2R5bXVIck1fNFlWRF9EMUhUSHRvanJxa2U0NUxLd3lTdzFQQlQyajR2TzA5SWU5ZGNWLXFndm9kR3R2NzJ5bWR2LUYtOHJMZ2lOQnliZEFBNDItR2IwUEt4eXJ6cUJXaEE2amRrYUktdi1WOFo0NThfbGFZWEFPWUNyWC03MjFVRnBUYmpkUHdRSl9CV0tDdGpxdFZsc09MTHF5WFJYZmFkMjRWb2ljdw?oc=5",
+      "source": "lamanchelibre.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQbE9vZkZaa2R5bXVIck1fNFlWRF9EMUhUSHRvanJxa2U0NUxLd3lTdzFQQlQyajR2TzA5SWU5ZGNWLXFndm9kR3R2NzJ5bWR2LUYtOHJMZ2lOQnliZEFBNDItR2IwUEt4eXJ6cUJXaEE2amRrYUktdi1WOFo0NThfbGFZWEFPWUNyWC03MjFVRnBUYmpkUHdRSl9CV0tDdGpxdFZsc09MTHF5WFJYZmFkMjRWb2ljdw?oc=5\" target=\"_blank\">S",
+      "publishedAt": "2026-12-21T11:45:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
+      "isNew": true
+    },
+    {
+      "title": "2027 French presidential election: Philippe and Attal weighed down by status as Macron's heirs - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWkZxR0Q2VXZaSFkxdENxbDBjU2hWYkFGWFhaVjB0VUNaRXVEY29ZZWk1SkZzSW45REpGWnZ6Q1owSklXWDc1VTgxS05odlVTeGhsUW1GSVM3OUhMcmVnY3FLNndteHk3czlxaTlJZTcwa2pWSVlXMWV3UGhIS2FLSzRIb2hKakZBMGxnTkNvWHJNaExhd1p6bVk3aXhtUEZfTWRNcm5qMGJ3WGZtcHpzM0U4MXdqcmZBWWZKdklLbkpTWVd6U0J0UjgtV0FPcVNzX1lMMS1lWWl2bmpSWGtMeVVCRVhfOWUzRVk4Q1FNX3lJcXB4?oc=5",
+      "source": "Le Monde.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWkZxR0Q2VXZaSFkxdENxbDBjU2hWYkFGWFhaVjB0VUNaRXVEY29ZZWk1SkZzSW45REpGWnZ6Q1owSklXWDc1VTgxS05odlVTeGhsUW1GSVM3OUhMcmVnY3FLNndteHk3czlxaTlJZTcwa2pWSVlXMWV3UGhIS2FLSzRIb2hKakZBMGxnTkNvWHJNaExhd1p6bVk3aXhtUEZfTWRNcm5qMGJ3WGZtcHpzM0U4MXdqcmZBWWZKdklLbkpTWVd6U0J0Uj",
+      "publishedAt": "2026-12-22T04:00:06.000Z",
       "lang": "en",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-20T02:27:38.759Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
+      "isNew": true
     },
     {
-      "title": "Trump's statements play into Kremlin narratives, says French presidential candidate - Українська правда",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yRXpWYVZ1V09ZeFpseXQ2QjV6b3N4Ql9vWDV6SHg2d2RCUTN5VHU5Sjg5RFFkSnpOWWk2SEo5WWx1dm1Hbjd3STlyclNjUHFIaGtVbzhMUDVwNFBSei1uWkNlYlrSAXBBVV95cUxPQ0pEM3o1T2x0QURpanFZUDRRbl8zN3FrdmFLeW5rbE0ya05nclNDMGRQUHlpYV9pcE9BM21tQ1I5NlVteTRweUZFTWhmTm4ta0FYWTBDT0dWWmtLMVVjSlh4bWxnNGE3b3Y4YjA1UkdS?oc=5",
-      "source": "Українська правда",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yRXpWYVZ1V09ZeFpseXQ2QjV6b3N4Ql9vWDV6SHg2d2RCUTN5VHU5Sjg5RFFkSnpOWWk2SEo5WWx1dm1Hbjd3STlyclNjUHFIaGtVbzhMUDVwNFBSei1uWkNlYlrSAXBBVV95cUxPQ0pEM3o1T2x0QURpanFZUDRRbl8zN3FrdmFLeW5rbE0ya05nclNDMGRQUHlpYV9pcE9BM21tQ1I5NlVteTRweUZFTWhmTm4ta0FYWTBDT0dWWmtLMVVjSlh4bW",
-      "publishedAt": "2026-12-19T11:20:00.000Z",
-      "lang": "en",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-20T02:27:38.759Z",
-      "isNew": false
-    },
-    {
-      "title": "Attal is not a fool: If the French lived in Ukraine, they would not be at the Christmas table - EADaily",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTWgwb09rbkVJOEoyOXg3ZlUwT2N6VXNJSjhHRVc3LS1Oc3FidzMxOXpNMldWYk9ramMxQzF3OVB1am9DeFBtbXhPN3VZeFlmb0draDVFdVdJYzNrYTJhWm9qeGFmVFphZE1ZZ1BCUExVd01Td3VHdG05ZnZ3eTFzX1RwQnBqcXpYNERjNWU1UFQ2VHV6NHBGeW84S1ZkSlNaQUJDVHFicVFvVmdrQ1N3b0tHdTloMXZVUHBnbnZ0dmJzdFFyT3pCd1pB0gHOAUFVX3lxTFA1MzNDTHNmQl82SzUzT2dBeHJxdVE5MGVTM295QTA5RFBkVi15S2plcUMzNUJFSlZjTGZZQXZWNVJ2S05vT2xYaXM1aWJXMzRaV2d3Wnl6Z0dTUFE4akkwRVIyRkhtbEd6UUdoNEk3TXktMExwZXRHOUVEbmlqVDBMTXBsN0trYURHQWFrNW1WcGk4R0dQRnBmaHgzUW1JQnlUMHZOY2pNeWZRRnhOTkRZS25iZENlNmJyRmlqLW1weEpXWS0zT1YxSnFfUUd3?oc=5",
-      "source": "EADaily",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNTWgwb09rbkVJOEoyOXg3ZlUwT2N6VXNJSjhHRVc3LS1Oc3FidzMxOXpNMldWYk9ramMxQzF3OVB1am9DeFBtbXhPN3VZeFlmb0draDVFdVdJYzNrYTJhWm9qeGFmVFphZE1ZZ1BCUExVd01Td3VHdG05ZnZ3eTFzX1RwQnBqcXpYNERjNWU1UFQ2VHV6NHBGeW84S1ZkSlNaQUJDVHFicVFvVmdrQ1N3b0tHdTloMXZVUHBnbnZ0dmJzdFFyT3pCd1",
-      "publishedAt": "2026-12-19T13:48:00.000Z",
-      "lang": "en",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-20T02:27:38.759Z",
-      "isNew": false
-    },
-    {
-      "title": "Attal, speaking in Kyiv, called Le Pen’s possible election as president of France a disaster for Ukraine - LIGA.net",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeS1iLWFabXVic0FPQjdCMkRiTkoxR19aRzJCd1JobWt4X3cyM1V3NWNLYmxoNktrNURXMFNaeFhpWHRQQnQxeGpFYmhqUWRLUGlOZERXSV9NbHh1NFJFZnNuQWF6OWtsVld5WmFWdmgyRG95NXVkNjIzaW4wV1dsX2VfcDdTUDV1Mzc5SU5sb0doeVN0dnlkUGRFUkExMTg2OV9KcHlZdlNoRldnWndkOTlqNTJqZVUtRTd4bk1yd1Z3Y0U3UXU3TjZGQ0ZFa2MwOFFv0gHYAUFVX3lxTE9wYWhoc2RvV1l2eFQ5cGZPcER2LXJXeDNvV3dGeHZmQWNpUjNsbXhsMVduamxjdDRkTEhOb21jdHpfNnpReHZfbGc5OWt0aDJwRUkyZk10dmNidUxaNkc1M0tqdGtaa3F3NzVUeUtQcjRIWG9rUW5VWUpvYlY1Z1I1Z1ltS2xicGlNYVVaV2F4eTBrWWlzd09iTFR5c2FySDRyanFNRWhuVVluMi00QzhNNVZhcWNjQUpQWUllMXBZdWlBeW1WQlE3T05kZFJwLVNBaXFtN2hkSA?oc=5",
-      "source": "LIGA.net",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeS1iLWFabXVic0FPQjdCMkRiTkoxR19aRzJCd1JobWt4X3cyM1V3NWNLYmxoNktrNURXMFNaeFhpWHRQQnQxeGpFYmhqUWRLUGlOZERXSV9NbHh1NFJFZnNuQWF6OWtsVld5WmFWdmgyRG95NXVkNjIzaW4wV1dsX2VfcDdTUDV1Mzc5SU5sb0doeVN0dnlkUGRFUkExMTg2OV9KcHlZdlNoRldnWndkOTlqNTJqZVUtRTd4bk1yd1Z3Y0U3UXU3Tj",
-      "publishedAt": "2026-12-19T09:15:00.000Z",
-      "lang": "en",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-20T02:27:38.759Z",
-      "isNew": false
-    },
-    {
-      "title": "Presidential election: Attal admits his government past complicates his promise of change - Entrevue.fr",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOENKc19rRnBOVExvYUNUU1RhS1h0MU1vSHk0XzVzZ3h4SnZVVmhnTHZneEp6UHZJa1I3ejRHZGk2VkVobGJIRkt6dnV4Y09wR09MTHNTVnNFd182TElfclF6dlRFeXlIZ1YyNE9UQjIyTzRYdDFqODlnbDRveGg1WWpJclRzYzNTd2I1T1UxeV81M3VxUzdxcTZpZzNsWjhiOVJvWnFQU0V2OGEyWXJXWFc0MzRmNFRUYm1aalV5N3BvQQ?oc=5",
-      "source": "Entrevue.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOENKc19rRnBOVExvYUNUU1RhS1h0MU1vSHk0XzVzZ3h4SnZVVmhnTHZneEp6UHZJa1I3ejRHZGk2VkVobGJIRkt6dnV4Y09wR09MTHNTVnNFd182TElfclF6dlRFeXlIZ1YyNE9UQjIyTzRYdDFqODlnbDRveGg1WWpJclRzYzNTd2I1T1UxeV81M3VxUzdxcTZpZzNsWjhiOVJvWnFQU0V2OGEyWXJXWFc0MzRmNFRUYm1aalV5N3BvQQ?oc=5\" t",
-      "publishedAt": "2026-12-19T08:31:00.000Z",
-      "lang": "en",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-20T02:27:38.759Z",
-      "isNew": false
-    },
-    {
-      "title": "Gabriel Attal proposes spending freeze to save France €100bn - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ1M5Z3VabFNQZDZfUDhQT252UURhTFlBczFiZW1DaVNoU2Z3VWY0Z1JvbDdjS2FBa2NOWHVpd2VZeG9jbTktRmxsVmd4ZE1CMHNzMzRhTmhaREVCdlA0bkRJdVV5WGM2b0t1dGptcVNXdnB5NjBHa3RoNEZIMmh1cjhvbG1VRFd4RkVyOFB2dm8tWVo1X0d4bXJ5S09ZMjZISGNac29qNA?oc=5",
-      "source": "Traders Union",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ1M5Z3VabFNQZDZfUDhQT252UURhTFlBczFiZW1DaVNoU2Z3VWY0Z1JvbDdjS2FBa2NOWHVpd2VZeG9jbTktRmxsVmd4ZE1CMHNzMzRhTmhaREVCdlA0bkRJdVV5WGM2b0t1dGptcVNXdnB5NjBHa3RoNEZIMmh1cjhvbG1VRFd4RkVyOFB2dm8tWVo1X0d4bXJ5S09ZMjZISGNac29qNA?oc=5\" target=\"_blank\">Gabriel Attal propose",
-      "publishedAt": "2026-12-19T05:41:38.000Z",
-      "lang": "en",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-20T02:27:38.759Z",
-      "isNew": false
-    },
-    {
-      "title": "À l&#x27;hôpital pédiatrique de Kyiv, Gabriel Attal rencontre une jeune fille blessée par une frappe russe",
-      "url": "https://attalpresident.fr/actualites/gabriel-attal-hopital-pediatrique-kyiv",
+      "title": "Le Noël du futur : le jeu vidéo de Noël de la campagne de Gabriel Attal est sorti",
+      "url": "https://attalpresident.fr/actualites/noel-du-futur-jeu-video-campagne-gabriel-attal",
       "source": "Gabriel Attal — site officiel (actualités)",
-      "snippet": "À Kyiv, Gabriel Attal s&#x27;est rendu à l&#x27;hôpital pédiatrique, où il a rencontré une jeune fille de 12 ans gravement blessée par une explosion. Il a remercié les soignants qui se dévouent pour sauver des vies.",
-      "publishedAt": "2026-12-20T22:15:02.176Z",
+      "snippet": "Quatre Noëls en famille, dix choix pour le pays et le Noël que ça donne en 2030 : le jeu vidéo de la campagne de Gabriel Attal se joue gratuitement sur noel.attal.app.",
+      "publishedAt": "2026-12-21T17:00:01.937Z",
       "lang": "fr",
       "type": "official",
       "persons": [
@@ -275,14 +275,14 @@
       ],
       "coOccurrence": false,
       "official": "Gabriel Attal — site officiel (actualités)",
-      "firstSeenAt": "2026-12-21T02:45:56.056Z",
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
       "isNew": true
     }
   ],
   "stats": {
     "total": 18,
-    "new": 7,
-    "carried": 11,
+    "new": 14,
+    "carried": 4,
     "media": 17,
     "agenda": 0,
     "official": 1,
