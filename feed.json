@@ -1,11 +1,57 @@
 {
-  "generatedAt": "2026-12-23T03:42:47.823Z",
+  "generatedAt": "2026-12-24T03:45:44.078Z",
   "persons": [
     "attal",
     "sejourne"
   ],
   "lookbackHours": 48,
   "items": [
+    {
+      "title": "\"Les Français ont de la mémoire\": Gaëtan Dussausaye, député RN des Vosges et porte-parole de campagne de Marine Le Pen, répond aux critiques formulées par Édouard Philippe et Gabriel Attal à l’égard d’Emmanuel Macron - BFM",
+      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPdG5iQ0lJR2RoX1RWU3U4M0poeEJ2M3dnLW5KOFNNQkhLSFllZ2g3Z0ZlRG1uM0JJMVZ3N2Znc3pxUjFjaW9GV0Mxa1hkOWRBcWZIOGRUMUp1bUItQUdUSXZsckllQVRxeXlJTkR6YjNDSXNvaHpockJydzlIcGlXaEpwek5kdmphX1FaanhYUUoyQU92WWl6WHMwR2dJX29fTGxIaWZQcUpDTUdSZ09lTkVKVE5iakJhaVlBTUFjMGtpYi1HNkpfdW52UzNDRFFjNGtRcVluRXJiaDlxNzVtSXk0V0tzM0NUZVQxMEdOQTNQSkljcUp4ZVdkZjR2VjN0MlJVTzhlOUpocWhacVowRmY2Y2ZnaGVXX2FjYk9OX0FtMHdXMHFvOGhQTklOUzhMVUtYZ0x3WlFabkFseHRTcU4wNUNVQmFvUWIzOC00QUZ0TzVFQ0EtcVJ2eFNKVGZORE02TmxCcFhDdzVUX3g2Z2d6ZDdEZlV6RUdZYkgtaUpyUkFOd3p5VDdQR2thY0ltazBpUXBKNHhSN0hYVWl2b0FXVTVpQQ?oc=5",
+      "source": "BFM",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipgNBVV95cUxPdG5iQ0lJR2RoX1RWU3U4M0poeEJ2M3dnLW5KOFNNQkhLSFllZ2g3Z0ZlRG1uM0JJMVZ3N2Znc3pxUjFjaW9GV0Mxa1hkOWRBcWZIOGRUMUp1bUItQUdUSXZsckllQVRxeXlJTkR6YjNDSXNvaHpockJydzlIcGlXaEpwek5kdmphX1FaanhYUUoyQU92WWl6WHMwR2dJX29fTGxIaWZQcUpDTUdSZ09lTkVKVE5iakJhaVlBTUFjMGtpYi1HNkpfdW",
+      "publishedAt": "2026-12-23T22:55:52.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal et son compagnon Stéphane Séjourné ont franchi une étape importante : c’est à Paris, près de Montmartre, que leur couple a pris un nouveau tournant - Gala",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNQ0JsLWx6ZllVRlItN28zSG1LdmVaMFM1bFNaNjRyWUJncGZUejl1SGxXdXpybU5vTHlicjAxcWNqTTJUU0ZFc3FCYnlIWmZ3ZWtDQ3ZRMWdWOTZvX0xILUF4YXpUd2ZPaC1pOHpqbkRIR25PVkloQWxCZ1ZkbHpNT2hqX0xJbHFqUTlVczNKd19EOUdkZ21QYmZSODRqS3dTeWpQUDg0RUc5bmZwREJVa1BJY1NUQ0p3RHJvdExiMkpzLXh4bjJkSmVnM1hDa0d5eHNhY1BlbFhRT3U3THlKU09lRjFqaVVqN3JfVTFpZWtkMUhEa1FtTTFMYVczX2VwZEJEX2VubTIza3FhNGV0VmlyWXRqdmJBNEN6UHdiRzB1UQ?oc=5",
+      "source": "Gala",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxNQ0JsLWx6ZllVRlItN28zSG1LdmVaMFM1bFNaNjRyWUJncGZUejl1SGxXdXpybU5vTHlicjAxcWNqTTJUU0ZFc3FCYnlIWmZ3ZWtDQ3ZRMWdWOTZvX0xILUF4YXpUd2ZPaC1pOHpqbkRIR25PVkloQWxCZ1ZkbHpNT2hqX0xJbHFqUTlVczNKd19EOUdkZ21QYmZSODRqS3dTeWpQUDg0RUc5bmZwREJVa1BJY1NUQ0p3RHJvdExiMkpzLXh4bjJkSm",
+      "publishedAt": "2026-12-23T20:46:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal",
+        "sejourne"
+      ],
+      "coOccurrence": true,
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
+      "isNew": true
+    },
+    {
+      "title": "Jeu de cartes LFI, appli Edouard Philippe, robot IA Gabriel Attal… Quand les candidats à la présidentielle essaient de s’inviter à Noël - Le Nouvel Obs",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQNlduNC1zRXRSSVZObDlnVTBVZjZRX3pVOUxnYWMwU1hmSGItcGlqdHlnRGFCUzg2V0VSV3BrSkpKWFRxOWJ1SWJuRG9vbXl6enpwMmdkZWdhbmkwczU0TzByVFF1TXRLejhJeGgtTVRLdFQ4UlFsaWU3VkRDOUJGZTg1dzJhX3p0eXJoN2E0TGpmc3I4NmVaZ0JjSE1RRC04eDZuVWRGNkh3S3dacHZwamoxaXh4WEtUZUxaV3plMmVnbUJWN1MzWGw5NzFhTW9oOXA4dXJ2VWVfU0JESE54dDFMeF9yNzR2X2xvS3h0X0NMVzRkNkdqcEVKZ1RFYXlWRHhPdVhKekZROXdrdmMxdENLTU1zSDBiOVV0Tw?oc=5",
+      "source": "Le Nouvel Obs",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinAJBVV95cUxQNlduNC1zRXRSSVZObDlnVTBVZjZRX3pVOUxnYWMwU1hmSGItcGlqdHlnRGFCUzg2V0VSV3BrSkpKWFRxOWJ1SWJuRG9vbXl6enpwMmdkZWdhbmkwczU0TzByVFF1TXRLejhJeGgtTVRLdFQ4UlFsaWU3VkRDOUJGZTg1dzJhX3p0eXJoN2E0TGpmc3I4NmVaZ0JjSE1RRC04eDZuVWRGNkh3S3dacHZwamoxaXh4WEtUZUxaV3plMmVnbUJWN1MzWG",
+      "publishedAt": "2026-12-23T07:00:12.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
+      "isNew": true
+    },
     {
       "title": "\"Les propositions de David Lisnard risquent de mettre à mal l'accessibilité à la Sécurité sociale\", estime Xavier Iacovelli, soutien de Gabriel Attal - BFM",
       "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQaTZYdFhkNHhfb1JiaXR3LUV6TXF1MWlubkdOWDhFYTcwZFRQdF9IdHNXQnBYTy1GbzBRbXdOanpfNmcxX3daTy1ybUt3QW1oeXJ6LXlENW1uaVROUnlmeFI2N2ZPWGg0NXFMMzlFWWgxVzF6M2QyV1Bla3JtSnF5LWlMWmt6MFBpeXFJcElfYzZycTYwWFdMdVJiUkNEbGduS0NBRVZLMTRtUkVhVHMyVXJZT0F5c3IwQ2JQSlhBQlB1MnFVMjhFMDJLVVdsZkZWdEdVMHBPYjd2S1A5SlA3b2lLZ0J5bzFBX01nOFVybXdOdGdwaUJEYUpLXzUtRzZpUVh0bFJnWWYzbVAtSVNVVnJoVVlfUjJDV29KVnFfUDgxT2JyeWhHaUNpa0xqM3ZYSmlYdmZRM3lJX1JYYVpQUWpLTmFuX0Q5Z2dDclRn?oc=5",
@@ -19,6 +65,97 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-23T03:42:47.823Z",
+      "isNew": false
+    },
+    {
+      "title": "Présidentielle 2027 : entre défections et hypercommunication, l’étrange campagne de Gabriel Attal - Valeurs actuelles",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc2RNLWl4cW1qNzMzSlJ3eUJCaVRhM3JGVzRVUlNiMjgtM3BwVFptUlUxUmZSUDdHYTQ0R2hqWndIQUdJeXhHOFdmb1phMjlVUVlod3lPcjIwMnN2WDBHREYyWUQ0NXNUVHFXei1pbFdONVBhX2thLWlRRFVZS19CMXpBb2xjR3EzZVBKaUtTZjU1azRqS1libUgweUF2OV8wNk0xTC1DU19iNWFrcW9lY1daQWxvbW9BaERLSU1fRmUzMWNzY1k5VGpwZDZwVUI4Yk80bExNVUVBcTFZNS1hX0ZR?oc=5",
+      "source": "Valeurs actuelles",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc2RNLWl4cW1qNzMzSlJ3eUJCaVRhM3JGVzRVUlNiMjgtM3BwVFptUlUxUmZSUDdHYTQ0R2hqWndIQUdJeXhHOFdmb1phMjlVUVlod3lPcjIwMnN2WDBHREYyWUQ0NXNUVHFXei1pbFdONVBhX2thLWlRRFVZS19CMXpBb2xjR3EzZVBKaUtTZjU1azRqS1libUgweUF2OV8wNk0xTC1DU19iNWFrcW9lY1daQWxvbW9BaERLSU1fRmUzMWNzY1k5VG",
+      "publishedAt": "2026-12-23T19:00:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal a été séduit par une femme avant d'être \"amoureux\" de Stéphane Séjourné qui ne \"rêve pas\" de devenir Premier homme : \"on peut tous être attirés par un homme, une femme, sans éprouver du désir\" - Closer",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPVEpZaldVQTlBWkNtXzNJdExHSnhKNG9lQ3J6Y3FFLU5KUFpUNkktTWRNWnNlYjRRcWRDc3VqamlZVmNVVHlFUGs5YWsxNElnWjd1S0hwSGp1MUdFeXpKMlgweGNSZlpENmctTFVFcjJaWVFmbXpKV0VoR3dvMllMOXFuS1pXQ2dYUEJscGttZEsyQ3VSSndBYUVMVkF1SXdiNHh5OUNyNERad0JLRDUyWVhIVFktNXlBTEVFbHFiQXdIRWdCdnF2d0lTakdIaThlbWdHeUJ0QzNhcUZSOUtPWFBVX29PbUJYNEN1RGVfNzFTQzZpcDdPQjdJLTFEeXNoSWdsajNsVXFkeHlocUs3MTFxZGZGZGZwN2RSTDliUUQ4MEVNNDAwMU4wc2VSOFRZM3pHdFFvY1pjSmxCaHBUU2hKR1FDU2M?oc=5",
+      "source": "Closer",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixwJBVV95cUxPVEpZaldVQTlBWkNtXzNJdExHSnhKNG9lQ3J6Y3FFLU5KUFpUNkktTWRNWnNlYjRRcWRDc3VqamlZVmNVVHlFUGs5YWsxNElnWjd1S0hwSGp1MUdFeXpKMlgweGNSZlpENmctTFVFcjJaWVFmbXpKV0VoR3dvMllMOXFuS1pXQ2dYUEJscGttZEsyQ3VSSndBYUVMVkF1SXdiNHh5OUNyNERad0JLRDUyWVhIVFktNXlBTEVFbHFiQXdIRWdCdnF2d0",
+      "publishedAt": "2026-12-23T21:30:15.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal",
+        "sejourne"
+      ],
+      "coOccurrence": true,
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal présidentielle 2027 : programme, sondages et actualité - L'Hémicycle",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydC1fRlBncTdmajJ6ZzByM1ZWbjBVeXNvNVZqNm1xMkFxX0JSbDZncVFsbnM2THFNeWtjMFc3Q096V215MWNnVmdfalRWeFVlMDJRS1JDOFloZw?oc=5",
+      "source": "L'Hémicycle",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydC1fRlBncTdmajJ6ZzByM1ZWbjBVeXNvNVZqNm1xMkFxX0JSbDZncVFsbnM2THFNeWtjMFc3Q096V215MWNnVmdfalRWeFVlMDJRS1JDOFloZw?oc=5\" target=\"_blank\">Gabriel Attal présidentielle 2027 : programme, sondages et actualité</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">L'Hémicycle</font>",
+      "publishedAt": "2026-12-23T03:27:01.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
+      "isNew": false
+    },
+    {
+      "title": "Électrifier la France : pourquoi le plan de Gabriel Attal fait baisser nos factures et nos dépendances - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTTh2Q3o0T2hNOHk1Q3NMZk04ejFIV1RGVkdpbkJSMWpfd1lab3NuSG95Z01xQ2xQNDFSbDVxV2dJYkpnM0ZXS0kzbVNfS0NPUXFvYWJQZGxuUDU0cmh0dng3WVlKYzlKaHJvQkdZcnQ0SmVhYjFyRi1zMlY1RzRMUENxbFJKXzRhYXdaRW1n?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQTTh2Q3o0T2hNOHk1Q3NMZk04ejFIV1RGVkdpbkJSMWpfd1lab3NuSG95Z01xQ2xQNDFSbDVxV2dJYkpnM0ZXS0kzbVNfS0NPUXFvYWJQZGxuUDU0cmh0dng3WVlKYzlKaHJvQkdZcnQ0SmVhYjFyRi1zMlY1RzRMUENxbFJKXzRhYXdaRW1n?oc=5\" target=\"_blank\">Électrifier la France : pourquoi le plan de Gabriel Att",
+      "publishedAt": "2026-12-23T14:00:19.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
+      "isNew": true
+    },
+    {
+      "title": "Frappes russes à la veille de Noël : pour Gabriel Attal, les Ukrainiens sont « les héros de l'Europe » - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcno2Z1I1ZFNiSEV1TlVQaW5mOExlc1haVGExUDFtMVVVRHNqbk9hOEhZbjVBYmMyWmg3ZWpiTE5ic0FhdzFUcG4zOEREc2NlMUxUQ1FsMkRMRklZTUlvNU1KMm5mODZFQUUzTzllaEZUNy1HXzBRVHFGNFh2aGF2Qmh3a3pLNk5ZNTBzenVn?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQcno2Z1I1ZFNiSEV1TlVQaW5mOExlc1haVGExUDFtMVVVRHNqbk9hOEhZbjVBYmMyWmg3ZWpiTE5ic0FhdzFUcG4zOEREc2NlMUxUQ1FsMkRMRklZTUlvNU1KMm5mODZFQUUzTzllaEZUNy1HXzBRVHFGNFh2aGF2Qmh3a3pLNk5ZNTBzenVn?oc=5\" target=\"_blank\">Frappes russes à la veille de Noël : pour Gabriel Attal",
+      "publishedAt": "2026-12-23T16:37:30.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
+      "isNew": true
+    },
+    {
+      "title": "Lettre à la communauté éducative, par Anne Genetet - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeTBRa3JiWFNzNjE1UnYtbE9CVndfTXhOWGJoZFQwbWdhRUd1Sjctem81NFRJX3N0MjBhYlJVYmdGdElHUTZ3aUNqWkE5alVONUxTMWY0XzFnaklERERGSzRQb1J0ZlRvbGhjWnZJZEpHUXA2UFpYc3JjalFlODNzVFJJUQ?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPeTBRa3JiWFNzNjE1UnYtbE9CVndfTXhOWGJoZFQwbWdhRUd1Sjctem81NFRJX3N0MjBhYlJVYmdGdElHUTZ3aUNqWkE5alVONUxTMWY0XzFnaklERERGSzRQb1J0ZlRvbGhjWnZJZEpHUXA2UFpYc3JjalFlODNzVFJJUQ?oc=5\" target=\"_blank\">Lettre à la communauté éducative, par Anne Genetet</a>&nbsp;&nbsp;<fo",
+      "publishedAt": "2026-12-23T10:00:20.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
       "isNew": true
     },
     {
@@ -34,68 +171,7 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-23T03:42:47.823Z",
-      "isNew": true
-    },
-    {
-      "title": "Repas de Noël : quatre outils des candidats à la présidentielle pour assaisonner le menu - Libération",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMno3MGFkUW1SQVEtRzZ4UzZUS0prVnE4SXJUdzNwQUJkV0hMX1lheTBiZXFZUVdRbG1WYjNCbE9vVklrbU91S1Q3eTZRM3R2cmZsZERfLVRYQWJJUHUzZEJqb3NLQzhRcm9lb2I1SGhhS29VVm5GV2x1Y25WNy1wZ05Hc1cyNmFUdGxlRlVOQXZocDNFZHJ0OHVKTVltZGRieklOZmwwN3FCVkRTemJNSnNwcXR6SWFDZ0hycFFXNTFsaER6bjZWeF8tTjk5ZkNBaW50TElJdTNfQ0RoWk5tdlNwWF9Ya3llbjNpSkhYSnA5V1c5SmNsZ2w5VC0tQQ?oc=5",
-      "source": "Libération",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMno3MGFkUW1SQVEtRzZ4UzZUS0prVnE4SXJUdzNwQUJkV0hMX1lheTBiZXFZUVdRbG1WYjNCbE9vVklrbU91S1Q3eTZRM3R2cmZsZERfLVRYQWJJUHUzZEJqb3NLQzhRcm9lb2I1SGhhS29VVm5GV2x1Y25WNy1wZ05Hc1cyNmFUdGxlRlVOQXZocDNFZHJ0OHVKTVltZGRieklOZmwwN3FCVkRTemJNSnNwcXR6SWFDZ0hycFFXNTFsaER6bjZWeF",
-      "publishedAt": "2026-12-21T06:47:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-22T04:26:48.551Z",
       "isNew": false
-    },
-    {
-      "title": "\"Édouard Philippe, comme Gabriel Attal et comme dans une certaine mesure Bruno Retailleau, souffre dans l'opinion d'être en permanence associé à l'expérience du pouvoir macronien\", affirme Jérôme Fourquet, directeur du département Opinion de l'Ifop - BFM",
-      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQVlgwemxZNlZLemRmVFRKS2NSNjJ5WjNocUlidmRHemtDOFVMRzVRQnBscnhyUXFIdzJZRDcxZmJNNS01RVN2TG0xeldudG5BMTdvd09pT2Q3dW9LVV9YQkhkOVE2aFBKTnVPQ1RVa1dMamhMQml2Z3d1X2FWaG1MTGJtZEp3N1VBMGlpbjBIeUxWYU1HV3czcENMQjdMTXV2QnRsdVpSMjEydGdNS2FXaHJJTXcwQ25zU25saVRDamJvZXFqMWtOV00zbnpqMWxpRkNaU3JIMnpjUjM3MWlNcmJ1VHNfVzVPcEczekdhaWU2ZE9POWtCNWRrTTJOWVVNcDlhMXBWQTVqRDFvUEdlTWJUZFVTYnJvSUZMQjkyQVZ0NkVDNjJEdWVaU1VaRkRHbEZuc3RXN1gydThkUFZEeHJLTGd5Zk5LT2lvcUJJWUVCRU9GTFU5THplRTNjMnlwOEJRM2dvWG9mbTJZWnpMQmRnVDV6M3pVMlVsQ2s3azhhTU5wcm1kVGlqYkItTVMxby12LTRFSXV1N3o1QV9jZ254M2hpZ2xrMENmbWZB?oc=5",
-      "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirgNBVV95cUxQVlgwemxZNlZLemRmVFRKS2NSNjJ5WjNocUlidmRHemtDOFVMRzVRQnBscnhyUXFIdzJZRDcxZmJNNS01RVN2TG0xeldudG5BMTdvd09pT2Q3dW9LVV9YQkhkOVE2aFBKTnVPQ1RVa1dMamhMQml2Z3d1X2FWaG1MTGJtZEp3N1VBMGlpbjBIeUxWYU1HV3czcENMQjdMTXV2QnRsdVpSMjEydGdNS2FXaHJJTXcwQ25zU25saVRDamJvZXFqMWtOV0",
-      "publishedAt": "2026-12-21T07:53:52.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-23T03:42:47.823Z",
-      "isNew": true
-    },
-    {
-      "title": "Le Noël du futur : le jeu vidéo de Noël de la campagne de Gabriel Attal est sorti - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1AtSWh6SDFueVIwcVk1MkZpTzA1Wi1RcGo5bm5xaTFFQWhkbDVTbzdhQ1Y5OFlZdUJGRUU4UV9pNzNITm4xZ2FNR1JpUjFPcmZWaC1vUGJwM0NYR2pvdUpraE9SRm92OHVwUVdlM0g3VVh6N2x5Qk1mRlVUdnVxT1ZQNmhwcFNHWXIw?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1AtSWh6SDFueVIwcVk1MkZpTzA1Wi1RcGo5bm5xaTFFQWhkbDVTbzdhQ1Y5OFlZdUJGRUU4UV9pNzNITm4xZ2FNR1JpUjFPcmZWaC1vUGJwM0NYR2pvdUpraE9SRm92OHVwUVdlM0g3VVh6N2x5Qk1mRlVUdnVxT1ZQNmhwcFNHWXIw?oc=5\" target=\"_blank\">Le Noël du futur : le jeu vidéo de Noël de la campagne de G",
-      "publishedAt": "2026-12-21T17:00:01.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-22T04:26:48.551Z",
-      "isNew": false
-    },
-    {
-      "title": "L’improbable ascension de Stéphane Séjourné, de «Mister nobody» à baron noir de la macronie - Libération",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOC1qR2o1WV9EVFJmdldSdWhxd2hTY1BNdlNkR0pqWS1BaHVTcmRZVHpybkRvT0NqTDZuT2IxdGZLWS1iMjRRWnhEWjFETDhQWHFITEVCN21nMEx1Qjk5SUR1YU80RnRvRVdDQkJlTmJUaEhZeFR1MnRnbGFyUHJiY1MtTU5DbEVXVlBLQkc2RzZ3Ni1qdHQwaEdOMlpCVG03U1B6WlFBYmdFY0dacXJRTEZXUGJ5S1NhQ2FveWFON0s5cm43RS1PcGR4Y3RURHhBYktKSDFoZkRWaVdwR1lLcDNzQzJCcllwQnhDaGFlNFpEUQ?oc=5",
-      "source": "Libération",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOC1qR2o1WV9EVFJmdldSdWhxd2hTY1BNdlNkR0pqWS1BaHVTcmRZVHpybkRvT0NqTDZuT2IxdGZLWS1iMjRRWnhEWjFETDhQWHFITEVCN21nMEx1Qjk5SUR1YU80RnRvRVdDQkJlTmJUaEhZeFR1MnRnbGFyUHJiY1MtTU5DbEVXVlBLQkc2RzZ3Ni1qdHQwaEdOMlpCVG03U1B6WlFBYmdFY0dacXJRTEZXUGJ5S1NhQ2FveWFON0s5cm43RS1PcG",
-      "publishedAt": "2026-12-22T15:21:17.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal",
-        "sejourne"
-      ],
-      "coOccurrence": true,
-      "firstSeenAt": "2026-12-23T03:42:47.823Z",
-      "isNew": true
     },
     {
       "title": "Présidentielle 2027 : les choix de Gabriel Attal sur les salaires et l’école pèseront directement sur les ménages - https://www.parlons-politique.fr/",
@@ -110,37 +186,83 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-23T03:42:47.823Z",
+      "isNew": false
+    },
+    {
+      "title": "L’improbable ascension de Stéphane Séjourné, de «Mister nobody» à baron noir de la macronie - Libération",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOC1qR2o1WV9EVFJmdldSdWhxd2hTY1BNdlNkR0pqWS1BaHVTcmRZVHpybkRvT0NqTDZuT2IxdGZLWS1iMjRRWnhEWjFETDhQWHFITEVCN21nMEx1Qjk5SUR1YU80RnRvRVdDQkJlTmJUaEhZeFR1MnRnbGFyUHJiY1MtTU5DbEVXVlBLQkc2RzZ3Ni1qdHQwaEdOMlpCVG03U1B6WlFBYmdFY0dacXJRTEZXUGJ5S1NhQ2FveWFON0s5cm43RS1PcGR4Y3RURHhBYktKSDFoZkRWaVdwR1lLcDNzQzJCcllwQnhDaGFlNFpEUQ?oc=5",
+      "source": "Libération",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOC1qR2o1WV9EVFJmdldSdWhxd2hTY1BNdlNkR0pqWS1BaHVTcmRZVHpybkRvT0NqTDZuT2IxdGZLWS1iMjRRWnhEWjFETDhQWHFITEVCN21nMEx1Qjk5SUR1YU80RnRvRVdDQkJlTmJUaEhZeFR1MnRnbGFyUHJiY1MtTU5DbEVXVlBLQkc2RzZ3Ni1qdHQwaEdOMlpCVG03U1B6WlFBYmdFY0dacXJRTEZXUGJ5S1NhQ2FveWFON0s5cm43RS1PcG",
+      "publishedAt": "2026-12-22T15:19:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal",
+        "sejourne"
+      ],
+      "coOccurrence": true,
+      "firstSeenAt": "2026-12-23T03:42:47.823Z",
+      "isNew": false
+    },
+    {
+      "title": "En 2027, le centre doit convaincre les électeurs qu’il peut tourner la page sans esquiver son bilan - https://www.parlons-politique.fr/",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLWVlekh0eExqcnNRRk5WaE9COGtOeWhmaXpBWFRXVmo0RkozWmJBTWJLR3pCUDBkVm1wRjlKWXZSYU40REhpT1JybTcxNldlSG9abWhKOGJ2bTBRREViQTFITWd6UTczbjFuTEhSTTdLbURZVmFWQTEwYllsa2NyUktTanJDS3NGb1hmNmYwb2NMQ2NUR0lXZ1RWY1RfUVRkVFkyMTFPNDhDMWhZWTJSV19OZ1hhem1QdE1hbFRXR0pNcW9kT21lbU1aMUF1ZnFtbjdLb21WeF8wVzdHNDc2aw?oc=5",
+      "source": "https://www.parlons-politique.fr/",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLWVlekh0eExqcnNRRk5WaE9COGtOeWhmaXpBWFRXVmo0RkozWmJBTWJLR3pCUDBkVm1wRjlKWXZSYU40REhpT1JybTcxNldlSG9abWhKOGJ2bTBRREViQTFITWd6UTczbjFuTEhSTTdLbURZVmFWQTEwYllsa2NyUktTanJDS3NGb1hmNmYwb2NMQ2NUR0lXZ1RWY1RfUVRkVFkyMTFPNDhDMWhZWTJSV19OZ1hhem1QdE1hbFRXR0pNcW9kT21lbU",
+      "publishedAt": "2026-12-23T10:09:53.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
       "isNew": true
     },
     {
-      "title": "Joël, le robot IA de Gabriel Attal, disponible dans l'appli… - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYTB6WHR1NEJiZUhsWTNCRFpGN29SU2pPTHpzdWNFQ3gtYTQwSTJ1RzFFbzdxUmlVNnVWSEFpd3F3OFdZYVJEdXE4M09JRlRIZVR4TFFJcHA3R3dkOGZlOWxKaFFNeG12cjhINGFOMUJSYURmcWg2SUptcThrRzNfWnpzUms?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOYTB6WHR1NEJiZUhsWTNCRFpGN29SU2pPTHpzdWNFQ3gtYTQwSTJ1RzFFbzdxUmlVNnVWSEFpd3F3OFdZYVJEdXE4M09JRlRIZVR4TFFJcHA3R3dkOGZlOWxKaFFNeG12cjhINGFOMUJSYURmcWg2SUptcThrRzNfWnpzUms?oc=5\" target=\"_blank\">Joël, le robot IA de Gabriel Attal, disponible dans l'appli…</a>&nbs",
-      "publishedAt": "2026-12-21T15:30:02.000Z",
+      "title": "Avant la présidentielle, \"le mois de janvier sera un mois de clarification\" pour le bloc central, selon Agnès Pannier-Runacher - franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1JOUzluUlU1QzVXTjg5NllRMXhlenNLLU9TYWM1MzJsMGtBUWNmUjBVUUpQb2E1T0RlZjdNYllwTU82azdiUnJ3VXlDODhpNnNPbGhnYWlNeXZ4QWdDNkRKQkN2V3RXaXo2MC1OaDBCbkZRdlpUMzFxWTQxZTlFSTdGRGV5ZmtjWElzQ3lqUU1POVBDMmM1NWNRemEyTnVQeWNkRXJkZ1BLei1KSS1ZS015Uk90N25hblFIVUxYWjRsd29UWFFKa2hUd0gyTWJUUnROSDZGWGxLTVB4cldaUG9IWExfZDRHNHJhYVpZMDVLdUtQOWRZSFMzQ0FxVFBU?oc=5",
+      "source": "franceinfo",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1JOUzluUlU1QzVXTjg5NllRMXhlenNLLU9TYWM1MzJsMGtBUWNmUjBVUUpQb2E1T0RlZjdNYllwTU82azdiUnJ3VXlDODhpNnNPbGhnYWlNeXZ4QWdDNkRKQkN2V3RXaXo2MC1OaDBCbkZRdlpUMzFxWTQxZTlFSTdGRGV5ZmtjWElzQ3lqUU1POVBDMmM1NWNRemEyTnVQeWNkRXJkZ1BLei1KSS1ZS015Uk90N25hblFIVUxYWjRsd29UWFFKa2",
+      "publishedAt": "2026-12-23T08:51:09.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-22T04:26:48.551Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
+      "isNew": true
     },
     {
-      "title": "Trois jours en Ukraine : le récit du déplacement de Gabriel Attal à Kyiv - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjYtLUtHUzdRUmxZX1Z1Y1JfUWdheUd1eHB3a2ozZVR3UHEtNkx3dGdvYklkRGdQSk1qNHZ0TXFqV0pHTXB3YWFpVTI0M2NRZFU1MW9Ic2RiU0lEX3JzX01aNUhpLVp4OGlmWWR4alM5YXNIdmxqb3BEd2JEX3N1Slg4c1Q0WGpH?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjYtLUtHUzdRUmxZX1Z1Y1JfUWdheUd1eHB3a2ozZVR3UHEtNkx3dGdvYklkRGdQSk1qNHZ0TXFqV0pHTXB3YWFpVTI0M2NRZFU1MW9Ic2RiU0lEX3JzX01aNUhpLVp4OGlmWWR4alM5YXNIdmxqb3BEd2JEX3N1Slg4c1Q0WGpH?oc=5\" target=\"_blank\">Trois jours en Ukraine : le récit du déplacement de Gabriel Att",
-      "publishedAt": "2026-12-21T09:00:01.000Z",
+      "title": "Attal, Philippe, Retailleau, Hollande… On a fait tester les jeux de Noël des candidats à la présidentielle par deux créateurs de jeux vidéo - Le Point",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOek5vR3VfckZxYy1ZNTFnQ044aWhzV2ZtX0ljb1ZhUjRwcjVMSkdoZ09yLUZVUXh2TkxjWEhvUkRkZ1FFSHFfaS0xTjVPdmx2Ml9NVVQzQTRGWWhLZGdhRERldEVCTnJMeFY4eTIwV21NcGJIUlFwRnlLVkdKaVkxYmtDdXpKMFRiY3dNMkhzU3NKQTFoaXB1NklUY1RIVGlTVE9FbFZHUFJOcUduMkI4Nkowb242T2VYdm9DYm1uZEs0el9yNE9wekR2dmEzS1FUc0JNMGZmZDB1RTMzX0FWME1n?oc=5",
+      "source": "Le Point",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxOek5vR3VfckZxYy1ZNTFnQ044aWhzV2ZtX0ljb1ZhUjRwcjVMSkdoZ09yLUZVUXh2TkxjWEhvUkRkZ1FFSHFfaS0xTjVPdmx2Ml9NVVQzQTRGWWhLZGdhRERldEVCTnJMeFY4eTIwV21NcGJIUlFwRnlLVkdKaVkxYmtDdXpKMFRiY3dNMkhzU3NKQTFoaXB1NklUY1RIVGlTVE9FbFZHUFJOcUduMkI4Nkowb242T2VYdm9DYm1uZEs0el9yNE9wek",
+      "publishedAt": "2026-12-23T15:18:07.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-22T04:26:48.551Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
+      "isNew": true
+    },
+    {
+      "title": "Alain Minc soutient David Lisnard pour l'élection présidentielle - Presse Agence",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLU5UNm9NNGY1N3ZocnJyQ2ROazI0N3d4RVJ0NlAzZmVzd0VSczlmNURDdDVicnY5ZURpV2pXazhOSm5Hbk01anFndEFqa0k5V3QtYXp2bTVEUS1tc2dUVi1Xb1NqVUJpYmtvX05LUWhfd2ZTVzZNNklybm5ZdGRKbnhERHh4RnNGaUpYektmaGFYWVlQeVlUTkdIdTA?oc=5",
+      "source": "Presse Agence",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPLU5UNm9NNGY1N3ZocnJyQ2ROazI0N3d4RVJ0NlAzZmVzd0VSczlmNURDdDVicnY5ZURpV2pXazhOSm5Hbk01anFndEFqa0k5V3QtYXp2bTVEUS1tc2dUVi1Xb1NqVUJpYmtvX05LUWhfd2ZTVzZNNklybm5ZdGRKbnhERHh4RnNGaUpYektmaGFYWVlQeVlUTkdIdTA?oc=5\" target=\"_blank\">Alain Minc soutient David Lisnard po",
+      "publishedAt": "2026-12-23T14:00:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
+      "isNew": true
     },
     {
       "title": "2027 French presidential election: Philippe and Attal weighed down by status as Macron's heirs - Le Monde.fr",
@@ -170,14 +292,14 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-23T03:42:47.823Z",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "Soirée de Noël : Gabriel Attal réunit celles et ceux qui portent son projet",
-      "url": "https://attalpresident.fr/actualites/soiree-noel-ambassadeurs-gabriel-attal",
+      "title": "Frappes russes à la veille de Noël : pour Gabriel Attal, les Ukrainiens sont « les héros de l&#x27;Europe »",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-frappes-russes-ukraine-veille-noel",
       "source": "Gabriel Attal — site officiel (actualités)",
-      "snippet": "Mardi 15 décembre, Gabriel Attal a réuni ses ambassadeurs thématiques au siège de Renaissance pour une soirée de Noël, avant une année décisive pour le pays.",
-      "publishedAt": "2026-12-22T17:00:24.951Z",
+      "snippet": "À la veille de la trêve de Noël, la Russie a frappé Zaporijjia et Kyiv. Gabriel Attal dénonce ces frappes et redit son soutien aux Ukrainiens : protéger l&#x27;Ukraine, c&#x27;est protéger les Français.",
+      "publishedAt": "2026-12-23T16:37:30.677Z",
       "lang": "fr",
       "type": "official",
       "persons": [
@@ -185,17 +307,17 @@
       ],
       "coOccurrence": false,
       "official": "Gabriel Attal — site officiel (actualités)",
-      "firstSeenAt": "2026-12-23T03:42:47.823Z",
+      "firstSeenAt": "2026-12-24T03:45:44.078Z",
       "isNew": true
     }
   ],
   "stats": {
-    "total": 12,
-    "new": 7,
-    "carried": 5,
-    "media": 11,
+    "total": 20,
+    "new": 13,
+    "carried": 7,
+    "media": 19,
     "agenda": 0,
     "official": 1,
-    "coOccurrence": 1
+    "coOccurrence": 3
   }
 }
