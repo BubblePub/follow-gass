@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:28:05.238Z",
+  "generatedAt": "2026-12-27T02:56:02.502Z",
   "persons": [
     "attal",
     "sejourne"
@@ -7,18 +7,18 @@
   "lookbackHours": 48,
   "items": [
     {
-      "title": "Présidentielle 2027: Jean-Charles Orsucci, porte-parole de Gabriel Attal, espère que \"le changement de date ne provoquera pas un désintérêt\" - BFM",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQSXhXT3h4ZjJ6U2plUUtJOC1HUE11SmZzRWxsN291UDFlMUFhYmFLUjVpaU12NE40UV9zcnRQNHpqaEI4WWI0UktiNWpYekxScllmSEwxU09TUnJzTnkza0Q2N1F4aHc0enJvOGYtZXNfcXJBNElGdklQVlBuc2w2QWItTnd1X1Y3a1ItYlpxd0JaVDZSS2ZlUmdlNW5Vd2pzQVZaXzRsaHZHNGEwY051LWVfR3lyZ1dHalNLZWxjYXVrYVRZelpUUmlQVUotaUJiMkpxNkwwYkhMc3Z1eWV1TUJRXzJyX0RyLXRfeTFMd3FzVWh4amJmSjdhdVdiZFFGMmo2UUk2NTNVOF9tQU4zV2VnVFlVYXdYVWlwUG81dmRWZWZFNlpDRHRMTDltZ0drNGx0ZEhMUGdvcjc0Yk1RMw?oc=5",
-      "source": "BFM",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwAJBVV95cUxQSXhXT3h4ZjJ6U2plUUtJOC1HUE11SmZzRWxsN291UDFlMUFhYmFLUjVpaU12NE40UV9zcnRQNHpqaEI4WWI0UktiNWpYekxScllmSEwxU09TUnJzTnkza0Q2N1F4aHc0enJvOGYtZXNfcXJBNElGdklQVlBuc2w2QWItTnd1X1Y3a1ItYlpxd0JaVDZSS2ZlUmdlNW5Vd2pzQVZaXzRsaHZHNGEwY051LWVfR3lyZ1dHalNLZWxjYXVrYVRZelpUUm",
-      "publishedAt": "2026-12-24T08:43:44.000Z",
+      "title": "DÉCRYPTAGE. Présidentielle 2027 : ralliement ou désistement de Gabriel Attal et Bruno Retailleau, candidature de François Hollande contrariée... Que peuvent changer les nouvelles dates - ladepeche.fr",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQdmZ0c3NlTkQ4aWg5U3Z6aFJhOXNVRWpTSEVsZ1RKcG1Td1lsa2JfOVRlb3dTZ0VUUmViaHlPaGlEcnlPb01YclJRaTBWT21MN1hPdFdSOWYwWFAtUTV4Z1FLMGtQU1JqMkRVcVNhSDUtQ1BEZ0NSRm0tSE1Edm1XQUJ4LWFUNEx5THc3OGJBTUZXNE5MUnktU1dINU9IUHVWalpPSGVFRG9SOHAxaXFXUnVrWkNDcGJ0WFVvQXJmTzVBcEROOWoxMDBDY1d5cl95a1o4N2xaZFdpMFRxamhWbTFsanZTZ1QxOUpKaVlCQkU5VWVmSnFTMTU3WlNLMk1IMUdEM1JERkk1blAybjdzQl9MOHcxZjg5QXN6WmJsTTg1bW9E?oc=5",
+      "source": "ladepeche.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipAJBVV95cUxQdmZ0c3NlTkQ4aWg5U3Z6aFJhOXNVRWpTSEVsZ1RKcG1Td1lsa2JfOVRlb3dTZ0VUUmViaHlPaGlEcnlPb01YclJRaTBWT21MN1hPdFdSOWYwWFAtUTV4Z1FLMGtQU1JqMkRVcVNhSDUtQ1BEZ0NSRm0tSE1Edm1XQUJ4LWFUNEx5THc3OGJBTUZXNE5MUnktU1dINU9IUHVWalpPSGVFRG9SOHAxaXFXUnVrWkNDcGJ0WFVvQXJmTzVBcEROOWoxMD",
+      "publishedAt": "2026-12-25T05:34:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-25T03:29:03.618Z",
+      "firstSeenAt": "2026-12-26T03:28:05.237Z",
       "isNew": false
     },
     {
@@ -34,52 +34,68 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": true
-    },
-    {
-      "title": "DÉCRYPTAGE. Présidentielle 2027 : ralliement ou désistement de Gabriel Attal et Bruno Retailleau, candidature de François Hollande contrariée... Que peuvent changer les nouvelles dates - ladepeche.fr",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQdmZ0c3NlTkQ4aWg5U3Z6aFJhOXNVRWpTSEVsZ1RKcG1Td1lsa2JfOVRlb3dTZ0VUUmViaHlPaGlEcnlPb01YclJRaTBWT21MN1hPdFdSOWYwWFAtUTV4Z1FLMGtQU1JqMkRVcVNhSDUtQ1BEZ0NSRm0tSE1Edm1XQUJ4LWFUNEx5THc3OGJBTUZXNE5MUnktU1dINU9IUHVWalpPSGVFRG9SOHAxaXFXUnVrWkNDcGJ0WFVvQXJmTzVBcEROOWoxMDBDY1d5cl95a1o4N2xaZFdpMFRxamhWbTFsanZTZ1QxOUpKaVlCQkU5VWVmSnFTMTU3WlNLMk1IMUdEM1JERkk1blAybjdzQl9MOHcxZjg5QXN6WmJsTTg1bW9E?oc=5",
-      "source": "ladepeche.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipAJBVV95cUxQdmZ0c3NlTkQ4aWg5U3Z6aFJhOXNVRWpTSEVsZ1RKcG1Td1lsa2JfOVRlb3dTZ0VUUmViaHlPaGlEcnlPb01YclJRaTBWT21MN1hPdFdSOWYwWFAtUTV4Z1FLMGtQU1JqMkRVcVNhSDUtQ1BEZ0NSRm0tSE1Edm1XQUJ4LWFUNEx5THc3OGJBTUZXNE5MUnktU1dINU9IUHVWalpPSGVFRG9SOHAxaXFXUnVrWkNDcGJ0WFVvQXJmTzVBcEROOWoxMD",
-      "publishedAt": "2026-12-25T05:34:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": true
-    },
-    {
-      "title": "\"Je voulais voir des Français qui travaillent à Noël\" : pourquoi Gabriel Attal s’est-il rendu dans un Ehpad de Touraine, ce 24 décembre 2026 ? - lanouvellerepublique.fr",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNYm9qc2pWRktHcGZsZnkzb3k0cnd3VDJFd1JIeVNwMjBERW55eXhEYTRWa2dRT2RNOFhRTW5Sc2dhZzFHUGJyUjZ3TGZCSV8xOGRwbHk3T1IzcWRRekpKWXR1MW9kdFBHOEZacVFJSTE1dkYweUFTYlNaUUN4SDltZ2F5cEZsc1dFMUdSeWNxaV9nNnAzMW1iNkpfYlktTUwxMUIza2hlVHI5eWVyU0lTN3N5UXhsYTd6NHdvZUZTS3NpbEZGeWtUbHl3YkhLdTluNjZzNlJuTGdvRW1UbHN5Ql9ZOXVJNVQyNW5XU2VlY3oxdTBXM1F0UXR4V3drQUpkQXQ3MzlJcHdMOEIxUkYyQlhFTXZoWUp0ZUdqQnFoYWZ1YUNLeTktZlJIWWMzVnBEcy0zUi13?oc=5",
-      "source": "lanouvellerepublique.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitgJBVV95cUxNYm9qc2pWRktHcGZsZnkzb3k0cnd3VDJFd1JIeVNwMjBERW55eXhEYTRWa2dRT2RNOFhRTW5Sc2dhZzFHUGJyUjZ3TGZCSV8xOGRwbHk3T1IzcWRRekpKWXR1MW9kdFBHOEZacVFJSTE1dkYweUFTYlNaUUN4SDltZ2F5cEZsc1dFMUdSeWNxaV9nNnAzMW1iNkpfYlktTUwxMUIza2hlVHI5eWVyU0lTN3N5UXhsYTd6NHdvZUZTS3NpbEZGeWtUbH",
-      "publishedAt": "2026-12-24T18:16:11.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-25T03:29:03.618Z",
       "isNew": false
     },
     {
-      "title": "Pour Noël, les candidats à la présidentielle comptent bien s’inviter chez vous, voici comment - Le HuffPost",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOUNlZmRkWWNuVmpBUGZjSkZ5cm1GRXRBZVRXd1VxZXNVa0Y5U2tUVkx2VjNVNHVRVjVMR1ZmRi1XVDBrZ2tVeE9PWUJSbmFqSHVXdVc0YnA5NDNEcXVEX0xnOEFSN3N2VTFnakx0RDBNckJ5S3QxaXhucGlfTURkRHBiT194ZnJMTXZpLTRCTTE2bVhWTDFUZTB1N3ZZR2NLdU0zejVJb0htOXVHT1JNNWhuVFo3SWZHcmpQOWo2NG5uOU92bHMtR1lCNmhpenRyel91ajNKVURfNWNVZHp2S0VIYTlnVTE5Ui1YSw?oc=5",
-      "source": "Le HuffPost",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOUNlZmRkWWNuVmpBUGZjSkZ5cm1GRXRBZVRXd1VxZXNVa0Y5U2tUVkx2VjNVNHVRVjVMR1ZmRi1XVDBrZ2tVeE9PWUJSbmFqSHVXdVc0YnA5NDNEcXVEX0xnOEFSN3N2VTFnakx0RDBNckJ5S3QxaXhucGlfTURkRHBiT194ZnJMTXZpLTRCTTE2bVhWTDFUZTB1N3ZZR2NLdU0zejVJb0htOXVHT1JNNWhuVFo3SWZHcmpQOWo2NG5uOU92bHMtR1",
-      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "title": "«270 euros de plus chaque mois dès l'été 2027» : Gabriel Attal relance en vidéo sa promesse… qui aurait un plafond - Capital.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWlMVGxRU3ZLTmZPdGVUck9wamF5QTNzeERMR3ctQXZQODhfVlNsWGtHeU1oZy1KYTFGQWczSGpHZ3o5OHhSM0pDRXZKcUZQV3F3eUtQV1RNQUtUT1FBY2tyemEtdS1XQ0Y2MnhoWWQyb0xZTmE1eDZyX0szbzczVExQUkVMOVZHOUtZYW9rYVNvYlk3ZlQtOG1YMDVDbHhjNGdRenp2WU1KYWZidmJGS1AyNDdtNWRRUHhDakxVTUpaU2wwNGJYTjFOdHZmMnB3dGlJWW5aUF83RkZrVThvTjJZZ0JhYXJaZWZN?oc=5",
+      "source": "Capital.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWlMVGxRU3ZLTmZPdGVUck9wamF5QTNzeERMR3ctQXZQODhfVlNsWGtHeU1oZy1KYTFGQWczSGpHZ3o5OHhSM0pDRXZKcUZQV3F3eUtQV1RNQUtUT1FBY2tyemEtdS1XQ0Y2MnhoWWQyb0xZTmE1eDZyX0szbzczVExQUkVMOVZHOUtZYW9rYVNvYlk3ZlQtOG1YMDVDbHhjNGdRenp2WU1KYWZidmJGS1AyNDdtNWRRUHhDakxVTUpaU2wwNGJYTj",
+      "publishedAt": "2026-12-26T14:01:47.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-25T03:29:03.618Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-27T02:56:02.501Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal et Stéphane Séjourné installés près de Montmartre à Paris… Avant les retrouvailles, leur éphémère rupture ne s’était pas faite sans heurt : “Il était meurtri, un zombie” - Gala",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQME1XVjJaV3NKNGlUbUExT05ENTU5ZGMzV2d5Z0xvN2lCa2p0WjdIT09CMUFWVUZPVTZUMkk0dEFlWGtBeS1nN2ZDQ1p6RzBET29ITk5GMUd6aUttYVY2MGZia1kzY0FXTnVvXzFjZ3ZiUURtNWxkS3JaVkVYczBsZll5Q0xDYUdNdUotWkVNemlaalBqaWx6MGJpNGllRkhZUzlEVlZFRWI0VndmdFJFOE1rbGFzbFFRNENVWGt3UXR5dGVyMXFRTWcyQTduOU9iRy1WOG1BWk92MGFKZkV2OWpsZ05xUHF3eHE4RVVJdTFTUlBwZ3RMelowX1ZmU0NMYzZaaHhEaUdIWjk0OFFxdDloTzRVVHA0cHItUzJ0WU1sUlRzM3RQUDlSYU9oWGVzX3dsQVZWUXhXa00?oc=5",
+      "source": "Gala",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwJBVV95cUxQME1XVjJaV3NKNGlUbUExT05ENTU5ZGMzV2d5Z0xvN2lCa2p0WjdIT09CMUFWVUZPVTZUMkk0dEFlWGtBeS1nN2ZDQ1p6RzBET29ITk5GMUd6aUttYVY2MGZia1kzY0FXTnVvXzFjZ3ZiUURtNWxkS3JaVkVYczBsZll5Q0xDYUdNdUotWkVNemlaalBqaWx6MGJpNGllRkhZUzlEVlZFRWI0VndmdFJFOE1rbGFzbFFRNENVWGt3UXR5dGVyMXFRTW",
+      "publishedAt": "2026-12-26T10:10:44.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal",
+        "sejourne"
+      ],
+      "coOccurrence": true,
+      "firstSeenAt": "2026-12-27T02:56:02.501Z",
+      "isNew": true
+    },
+    {
+      "title": "« Attal qui tipp-ex nos fiches de paie là ?? » : dans une vidéo, Gabriel Attal explique le droit au brut - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM293dDRUN1hRZnFxYmowd0RUTDA3Mk1pbEt4c01zeHk0V0NCcm5pSTh6X1dTQzdCN2FHaWhvblJVOXV5c1NvRU1MN3VWQVJlX05aWUlCRlQyZC1kdlRVS29oVkhtbWtKVDRyMDUxQ1ZwNndXWDN6TUcyLWF6SXZVckdnRVZBNDNFdUJndw?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQM293dDRUN1hRZnFxYmowd0RUTDA3Mk1pbEt4c01zeHk0V0NCcm5pSTh6X1dTQzdCN2FHaWhvblJVOXV5c1NvRU1MN3VWQVJlX05aWUlCRlQyZC1kdlRVS29oVkhtbWtKVDRyMDUxQ1ZwNndXWDN6TUcyLWF6SXZVckdnRVZBNDNFdUJndw?oc=5\" target=\"_blank\">« Attal qui tipp-ex nos fiches de paie là ?? » : dans une",
+      "publishedAt": "2026-12-26T21:44:01.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-27T02:56:02.501Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal et Sandra Diniz s'adressent aux commerçants - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQk5IZFFmdjlrM0NKSGNBaklHSzM1Y1g2OUpPeDhuWGRBbzc2R1VIRE9NQW1aT0ZsSkJDbE43cklwcFF4U1g3QUdhZnIwbHJpM1J5T3V0ME1aM1JRLVJOUDBUQjNSNzZCSzBRMERWMURhNG1LUERxUDhoN3pTXzhoeG1XTFljX0d4Zkk0ZA?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPQk5IZFFmdjlrM0NKSGNBaklHSzM1Y1g2OUpPeDhuWGRBbzc2R1VIRE9NQW1aT0ZsSkJDbE43cklwcFF4U1g3QUdhZnIwbHJpM1J5T3V0ME1aM1JRLVJOUDBUQjNSNzZCSzBRMERWMURhNG1LUERxUDhoN3pTXzhoeG1XTFljX0d4Zkk0ZA?oc=5\" target=\"_blank\">Gabriel Attal et Sandra Diniz s'adressent aux commerçants",
+      "publishedAt": "2026-12-26T15:30:01.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-27T02:56:02.501Z",
+      "isNew": true
     },
     {
       "title": "Élection présidentielle 2027 : dates et vote | Gabriel Attal 2027 - attalpresident.fr",
@@ -94,126 +110,6 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": true
-    },
-    {
-      "title": "Famille, pouvoir, Élysée : ce qu'a dit Gabriel Attal dans Dos à Dos - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa3RVSnpjb01XczNnRWJaZXdkdmpfRTNxcjZPVWlZQmkxLXVfa1p5Y1ZIQVhDLWRybmFFZFBwSEVGRGoxRUJFTDlxWkhsRl96Vl91ZnhBZl9uZXVYNlZwcDFTaFdzQ3pnUU4zamNYQk91T1BpbUhKUFZCeWZxVjhMZ0NieGREQWRJYm5sNTNJV1puaU5JS2cyRg?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQa3RVSnpjb01XczNnRWJaZXdkdmpfRTNxcjZPVWlZQmkxLXVfa1p5Y1ZIQVhDLWRybmFFZFBwSEVGRGoxRUJFTDlxWkhsRl96Vl91ZnhBZl9uZXVYNlZwcDFTaFdzQ3pnUU4zamNYQk91T1BpbUhKUFZCeWZxVjhMZ0NieGREQWRJYm5sNTNJV1puaU5JS2cyRg?oc=5\" target=\"_blank\">Famille, pouvoir, Élysée : ce qu'a dit Ga",
-      "publishedAt": "2026-12-24T10:30:01.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-25T03:29:03.618Z",
-      "isNew": false
-    },
-    {
-      "title": "Une voiture électrique à 10 000 € : le plan de Gabriel Attal face à la flambée des carburants - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeW5JNHVjOVhaS0tvazRReFZtSzZBSkhpNm5zRFNFN3lMMUVUcjdWc05YZVlJQlpXUk9MT1B1Z2VMU2UwX1hIamZnTDFaX0xWcXpwb25BcFRucmhyR3l3MFppUVRURmNqdktjMVN0d2pjWTNVRXNQWHJyUjRiU3FjLW9YbU1ydFE?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPeW5JNHVjOVhaS0tvazRReFZtSzZBSkhpNm5zRFNFN3lMMUVUcjdWc05YZVlJQlpXUk9MT1B1Z2VMU2UwX1hIamZnTDFaX0xWcXpwb25BcFRucmhyR3l3MFppUVRURmNqdktjMVN0d2pjWTNVRXNQWHJyUjRiU3FjLW9YbU1ydFE?oc=5\" target=\"_blank\">Une voiture électrique à 10 000 € : le plan de Gabriel Attal fac",
-      "publishedAt": "2026-12-25T14:00:03.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": true
-    },
-    {
-      "title": "Formation professionnelle : Robin Reda porte le projet de Gabriel Attal devant le Medef - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUGNISXRINWhoLWlEUHBnbm4yWjFFd05SV2c4ZTRPQ1VHVGphcGh0OW5VLTlZWkVsMDBic2RUc1lYaWowNUlzaWE0VFZhQkluWnJOVkc0SlM4MldoYjBtMkJBNVNxeGZwMGdHUEJYbTJ5VmdqSHV0emFsWUZyRUlqMmt6VE5Pdw?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOUGNISXRINWhoLWlEUHBnbm4yWjFFd05SV2c4ZTRPQ1VHVGphcGh0OW5VLTlZWkVsMDBic2RUc1lYaWowNUlzaWE0VFZhQkluWnJOVkc0SlM4MldoYjBtMkJBNVNxeGZwMGdHUEJYbTJ5VmdqSHV0emFsWUZyRUlqMmt6VE5Pdw?oc=5\" target=\"_blank\">Formation professionnelle : Robin Reda porte le projet de Gabriel",
-      "publishedAt": "2026-12-25T10:30:01.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": true
-    },
-    {
-      "title": "Retraites : le projet de Gabriel Attal pour un système libre, simple et universel - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHFIR095MzF3eHkxZ3NDaWNYOU5ueVJlRHpJZEtDQ3RvTmhIUlhJVExMYXdhaVJpOTFXaDI0a1lFVHV0NDdodnVickhPVnlpZlBueDdJS2VXTXhEM0tFSlZwRk9wOEtRaFVZbDJQOWU4OTJNZ09sX2VDMGxkSVBrVV9nc3g3UGNGSUdjTXhuOUpHWklUNFE?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxONHFIR095MzF3eHkxZ3NDaWNYOU5ueVJlRHpJZEtDQ3RvTmhIUlhJVExMYXdhaVJpOTFXaDI0a1lFVHV0NDdodnVickhPVnlpZlBueDdJS2VXTXhEM0tFSlZwRk9wOEtRaFVZbDJQOWU4OTJNZ09sX2VDMGxkSVBrVV9nc3g3UGNGSUdjTXhuOUpHWklUNFE?oc=5\" target=\"_blank\">Retraites : le projet de Gabriel Attal pour ",
-      "publishedAt": "2026-12-24T09:00:01.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": true
-    },
-    {
-      "title": "Débat sur l'école : Robin Reda porte la vision de Gabriel Attal - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2JReWhramEtdXp5MGxZdXFwLU1mUHRmeHBmNEZNNnBUcF9BdjRCZlpmdjFpbWRIZHdJdWMzd3I5bFQ4dXV0X2w5UEZCekxqeVVVMEtRYWxfdGVUWWlSQTVVZmtYZ2ZpNjR4VWxpRUtScHR2Ymd2QUIwMHlHZWtDVlhFdW5EYl82cGtR?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV2JReWhramEtdXp5MGxZdXFwLU1mUHRmeHBmNEZNNnBUcF9BdjRCZlpmdjFpbWRIZHdJdWMzd3I5bFQ4dXV0X2w5UEZCekxqeVVVMEtRYWxfdGVUWWlSQTVVZmtYZ2ZpNjR4VWxpRUtScHR2Ymd2QUIwMHlHZWtDVlhFdW5EYl82cGtR?oc=5\" target=\"_blank\">Débat sur l'école : Robin Reda porte la vision de Gabriel A",
-      "publishedAt": "2026-12-24T15:30:01.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-25T03:29:03.618Z",
-      "isNew": false
-    },
-    {
-      "title": "Photo de l'année de l'UNICEF : l'hommage de Gabriel Attal à Roman - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWm9rb1RzSTM1VXJmR1lzYkEwM0QwMER2N3lKdlBaZE5GbDl3TjBEdzJldm1vMVZhTHQwdHpxdmNtUTFGSDViQXFSbEtoaWhaZkIteW0yTTB6bE01Vi05VjkwVksxNXNvT2M4QkVnYnpRSXRYQjhrSXdqcm5RelpwT3hkTDVaTEpHcWxfNFlR?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQWm9rb1RzSTM1VXJmR1lzYkEwM0QwMER2N3lKdlBaZE5GbDl3TjBEdzJldm1vMVZhTHQwdHpxdmNtUTFGSDViQXFSbEtoaWhaZkIteW0yTTB6bE01Vi05VjkwVksxNXNvT2M4QkVnYnpRSXRYQjhrSXdqcm5RelpwT3hkTDVaTEpHcWxfNFlR?oc=5\" target=\"_blank\">Photo de l'année de l'UNICEF : l'hommage de Gabriel Att",
-      "publishedAt": "2026-12-24T15:35:19.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-25T03:29:03.618Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle en France: les vidéos de Noël, un passage obligé pour les candidats? - RFI",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcC1NOWl6RE9CTzBpNTFJZnE1TGFTRkc0WEp6T2s4WDJXaEFxMDlvWjZQZ2s5XzdzU25OYzB2SHdoRDNQYWJza1Q2T284NVNGclJhRFlQcm5Ec3ExRXY5R3VjSmN0OER5Z1BtNTNXaS1zQlFCSkQ3ZnRYRndwSkk2N1dia1daZVJmN29VdEVReEc5eE92blQyTFl5SmRkQ1p0TGZsTldPc0lyRzNtVFFMcTlkVjNRdGNPYmRyUWRveVFyTlBrOHh0WC1vOXE0cVMxWDF2bw?oc=5",
-      "source": "RFI",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcC1NOWl6RE9CTzBpNTFJZnE1TGFTRkc0WEp6T2s4WDJXaEFxMDlvWjZQZ2s5XzdzU25OYzB2SHdoRDNQYWJza1Q2T284NVNGclJhRFlQcm5Ec3ExRXY5R3VjSmN0OER5Z1BtNTNXaS1zQlFCSkQ3ZnRYRndwSkk2N1dia1daZVJmN29VdEVReEc5eE92blQyTFl5SmRkQ1p0TGZsTldPc0lyRzNtVFFMcTlkVjNRdGNPYmRyUWRveVFyTlBrOHh0WC",
-      "publishedAt": "2026-12-25T17:31:02.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027 : quelles sont les 5 principales différences entre Edouard Philippe et Gabriel Attal ? - CNews",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdnFHUEtxa21yemVuZzlSUFBCMzVpMC1zTk1raDFyeXRNdWRpLTMyZW5vanBCaXhUZTlRdzJxMFBycTBTQ1hQeE5uSmxjZEt6NFRiRjhvMWZaUWQwbXR3V0lkMVFVVXNrVFRfTWZ4S3ZiZEMwZU1zVWFjNFF4cFdVRWhONWNNb2kyc2JjbXcwT1VJYThDWVNmR0VfWjNaRHh5eENzZUtUalNGbXNyeDRGVmYzUTJDdw?oc=5",
-      "source": "CNews",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQdnFHUEtxa21yemVuZzlSUFBCMzVpMC1zTk1raDFyeXRNdWRpLTMyZW5vanBCaXhUZTlRdzJxMFBycTBTQ1hQeE5uSmxjZEt6NFRiRjhvMWZaUWQwbXR3V0lkMVFVVXNrVFRfTWZ4S3ZiZEMwZU1zVWFjNFF4cFdVRWhONWNNb2kyc2JjbXcwT1VJYThDWVNmR0VfWjNaRHh5eENzZUtUalNGbXNyeDRGVmYzUTJDdw?oc=5\" target=\"_blank\">P",
-      "publishedAt": "2026-12-24T05:03:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-25T03:29:03.618Z",
       "isNew": false
     },
     {
@@ -230,37 +126,37 @@
       ],
       "coOccurrence": true,
       "firstSeenAt": "2026-12-26T03:28:05.237Z",
+      "isNew": false
+    },
+    {
+      "title": "Présidentielle en France: les vidéos de Noël, un passage obligé pour les candidats? - RFI",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcC1NOWl6RE9CTzBpNTFJZnE1TGFTRkc0WEp6T2s4WDJXaEFxMDlvWjZQZ2s5XzdzU25OYzB2SHdoRDNQYWJza1Q2T284NVNGclJhRFlQcm5Ec3ExRXY5R3VjSmN0OER5Z1BtNTNXaS1zQlFCSkQ3ZnRYRndwSkk2N1dia1daZVJmN29VdEVReEc5eE92blQyTFl5SmRkQ1p0TGZsTldPc0lyRzNtVFFMcTlkVjNRdGNPYmRyUWRveVFyTlBrOHh0WC1vOXE0cVMxWDF2bw?oc=5",
+      "source": "RFI",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcC1NOWl6RE9CTzBpNTFJZnE1TGFTRkc0WEp6T2s4WDJXaEFxMDlvWjZQZ2s5XzdzU25OYzB2SHdoRDNQYWJza1Q2T284NVNGclJhRFlQcm5Ec3ExRXY5R3VjSmN0OER5Z1BtNTNXaS1zQlFCSkQ3ZnRYRndwSkk2N1dia1daZVJmN29VdEVReEc5eE92blQyTFl5SmRkQ1p0TGZsTldPc0lyRzNtVFFMcTlkVjNRdGNPYmRyUWRveVFyTlBrOHh0WC",
+      "publishedAt": "2026-12-25T17:31:02.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-26T03:28:05.237Z",
+      "isNew": false
+    },
+    {
+      "title": "Présidentielle 2027: Teddy Riner organise son premier meeting de campagne en Guadeloupe ce samedi - Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeFdQS1lTT0RZYW1ueGFzRHJndmpGOFBEX3I3a0R1M0R5dXhrWjN4RDdPOWx6MHdXcUpXUGhMSGJiZEVBNjFxRlNZeGdsVHRQNEF1bzJWWXY5eHdTbk9aTEdaWE56YWdwMzhTREM2c3k4QnBad2VnZGU2RHZLVWF0MkI1QjhQT2t5dWFqVFFxWlZYN1F0Vk9iUExHQlMzeTdJdWhIQWRXQUszOXpBRUx4S2t5b1ZNaktBU3JEcFpRX3gtU3RNaEtnS3VwN2l3VWNaMndnMHdLdWl6Ny1mVk1NXzd0YjlZazJE?oc=5",
+      "source": "Orange Actualités",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeFdQS1lTT0RZYW1ueGFzRHJndmpGOFBEX3I3a0R1M0R5dXhrWjN4RDdPOWx6MHdXcUpXUGhMSGJiZEVBNjFxRlNZeGdsVHRQNEF1bzJWWXY5eHdTbk9aTEdaWE56YWdwMzhTREM2c3k4QnBad2VnZGU2RHZLVWF0MkI1QjhQT2t5dWFqVFFxWlZYN1F0Vk9iUExHQlMzeTdJdWhIQWRXQUszOXpBRUx4S2t5b1ZNaktBU3JEcFpRX3gtU3RNaEtnS3",
+      "publishedAt": "2026-12-26T05:34:52.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-27T02:56:02.501Z",
       "isNew": true
-    },
-    {
-      "title": "Présidentielle : les candidats sortent le grand jeu pour convaincre à Noël - France 24",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdEd3ZENwNy1PcHg0VWRrLV9ZUVhOVThVeGRZUDFyWDNtZFFfT0k3Y3cxOHp6amY2M0xkMFpqdVBxMHdBR21wdjhEQ0pZWEo5aW5OdFJxVkhZZ0w0OVJpUjJueXR4YmVEX3ZiVm4xQjFzMWEwTnFOVkd0ZGRmOFZ6Vmh1LURBVU9uSnRnN2NKc0xSbGZPLTR4M3B0NGpDLUJOakZacjkwMTR6TzBIanhLdnRUc3FFd21hS0pmemI4a2htbE4yRjVDdW1mTlh2WGVZ?oc=5",
-      "source": "France 24",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdEd3ZENwNy1PcHg0VWRrLV9ZUVhOVThVeGRZUDFyWDNtZFFfT0k3Y3cxOHp6amY2M0xkMFpqdVBxMHdBR21wdjhEQ0pZWEo5aW5OdFJxVkhZZ0w0OVJpUjJueXR4YmVEX3ZiVm4xQjFzMWEwTnFOVkd0ZGRmOFZ6Vmh1LURBVU9uSnRnN2NKc0xSbGZPLTR4M3B0NGpDLUJOakZacjkwMTR6TzBIanhLdnRUc3FFd21hS0pmemI4a2htbE4yRjVDdW",
-      "publishedAt": "2026-12-24T06:38:42.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-25T03:29:03.618Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle 2027 : à quatre mois de l’élection, les « modérés » cherchent toujours leur candidat - Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNVm1HVVpHbXdGTi0wdFZndHlGT0FOVnd4QzJIMkxvelkzOG95NTYtR3dvUU5teV82NXdDZkNhOE9vMUhTVmtiYktjVVdqVnNqTEdkYS1FNEU5cVVUaGZrRm5kbmFxMER4S1FJZEZVU2ZZMWhNRlZRSWxhQk5oWkNyLW5fUGVXTmIzNFVNaFI4ckNWSEhyaDBmMUd0QXN3SVZxRDFkNFp3U1B4YlcwMHVKcFU4MXVCNFg1RHdyVGJEQl9pNVZ3YVI4c3JZOXNtZXRHMVFjUjNkZnJVMmtfSHRqbDNMTS02S05wMldnREJQS2hjbUdqcjl6ZE82ejNmWDFwV1FWUEdPdEVjUE5VLWxtRFJ3?oc=5",
-      "source": "Le Monde.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgJBVV95cUxNVm1HVVpHbXdGTi0wdFZndHlGT0FOVnd4QzJIMkxvelkzOG95NTYtR3dvUU5teV82NXdDZkNhOE9vMUhTVmtiYktjVVdqVnNqTEdkYS1FNEU5cVVUaGZrRm5kbmFxMER4S1FJZEZVU2ZZMWhNRlZRSWxhQk5oWkNyLW5fUGVXTmIzNFVNaFI4ckNWSEhyaDBmMUd0QXN3SVZxRDFkNFp3U1B4YlcwMHVKcFU4MXVCNFg1RHdyVGJEQl9pNVZ3YVI4c3",
-      "publishedAt": "2026-12-24T04:30:17.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-25T03:29:03.618Z",
-      "isNew": false
     },
     {
       "title": "Chez Attal, l'argent du parti attise les tensions - Frontières",
@@ -275,66 +171,6 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": true
-    },
-    {
-      "title": "Qui est Gabriel Attal, candidat de Renaissance à la présidentielle 2027 ? - Stéphane Larue News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcEV1UVpaQm0tVTZ2Y1hFM3NUTFVLY2tjWDFvYWY1dnRTUnBlUFpxQmNpZFl4RmtoNjcwandONWhNVVg4SHR5UjJqOTNGZVcwOTRDVEhQSGR2ak5CQTY4cEtMdHV0THJUaFI5OHZVMlFHdWVxWXhsVVNPbHBKRFNBSFk4V21WODJBczYtTlZybXNxUzJxY2gtNl9tbTNsdw?oc=5",
-      "source": "Stéphane Larue News",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOcEV1UVpaQm0tVTZ2Y1hFM3NUTFVLY2tjWDFvYWY1dnRTUnBlUFpxQmNpZFl4RmtoNjcwandONWhNVVg4SHR5UjJqOTNGZVcwOTRDVEhQSGR2ak5CQTY4cEtMdHV0THJUaFI5OHZVMlFHdWVxWXhsVVNPbHBKRFNBSFk4V21WODJBczYtTlZybXNxUzJxY2gtNl9tbTNsdw?oc=5\" target=\"_blank\">Qui est Gabriel Attal, candidat d",
-      "publishedAt": "2026-12-24T19:58:42.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-25T03:29:03.618Z",
-      "isNew": false
-    },
-    {
-      "title": "'Son meilleur atout, comme son pire ennemi' : Maxime Cordier, le stratège de Gabriel Attal pour la présidentielle 2027 - Head Topics",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTnRhU3hEclM3ZmxCR2NMXzRGcHI4QXVWNHZiaWoxcENaTDlWdW5fdGZXRTg3TkxKdjhiakZWdmJGUDVnRHR3ZllBT2FRYUN6NDJyQ3RlTlYtN05CVnRQMFhMV19NREhSamhuV0otYWhBeHdYTlNSbXBkZDA3T2NzVlgzNkpuQ2haRGJjSVBnZVA?oc=5",
-      "source": "Head Topics",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQTnRhU3hEclM3ZmxCR2NMXzRGcHI4QXVWNHZiaWoxcENaTDlWdW5fdGZXRTg3TkxKdjhiakZWdmJGUDVnRHR3ZllBT2FRYUN6NDJyQ3RlTlYtN05CVnRQMFhMV19NREhSamhuV0otYWhBeHdYTlNSbXBkZDA3T2NzVlgzNkpuQ2haRGJjSVBnZVA?oc=5\" target=\"_blank\">'Son meilleur atout, comme son pire ennemi' : Maxime",
-      "publishedAt": "2026-12-25T05:54:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": true
-    },
-    {
-      "title": "SONDAGE EXCLUSIF - La chute de Philippe, la « remontada » Mélenchon, Le Pen insubmersible, la surprise Lisnard… une année de popularité des candidats passée au crible - Les Echos",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNSVdMNUxMYV8tZzJQTzVEUEZzbEZvUnl1SnJMZFFudGFxM1JQeEo3S3FYdDhpSl9tMWtMUm1FeDZaSlVSQnl2elh5UkZiNjdBWm9meXVHenFwNndsS3JacGRwd1lqTHJuTHNrcUZ4cHpxQ3djSmpHckpjaGRBX1dIMVFxRGhVbVAzM0hTbGVrM0k5dzBaNE1UUE44TUk4eTI0azZhSVc0WEtWUXlHMWE0dTFNXy1DYTRobUV3OTNiSXhSNGE1TDM3ZmVIVmg3TVNKWGRWTldOYS1UR1RpX2pyMkRCOW1BZGljallPN3E3dWpENnFaNXRLMVVVajlhUVlEU1BodkVSNGtwdUpNTDM5QzJqdkYzWG5yM0QtZG84TldTUUYyVFlrbDNhamxQdlB1?oc=5",
-      "source": "Les Echos",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisAJBVV95cUxNSVdMNUxMYV8tZzJQTzVEUEZzbEZvUnl1SnJMZFFudGFxM1JQeEo3S3FYdDhpSl9tMWtMUm1FeDZaSlVSQnl2elh5UkZiNjdBWm9meXVHenFwNndsS3JacGRwd1lqTHJuTHNrcUZ4cHpxQ3djSmpHckpjaGRBX1dIMVFxRGhVbVAzM0hTbGVrM0k5dzBaNE1UUE44TUk4eTI0azZhSVc0WEtWUXlHMWE0dTFNXy1DYTRobUV3OTNiSXhSNGE1TDM3Zm",
-      "publishedAt": "2026-12-24T05:30:08.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-25T03:29:03.618Z",
-      "isNew": false
-    },
-    {
-      "title": "Attal, Glucksmann, Mélenchon, Philippe… s'invitent pour le réveillon de Noël ! - Paris Match",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWxOV3FXeElibWN0a2U3WFdxQnhnYVg2LVROTW5aa2pZWGZOcXExMmZTdzZpU2ZQcjlTUl9QQVhxX01zWk1lX01TSU1Fak12aENZdDVLbEFfUDZoTEt5cWxEZlg5LUk3aW4yVXRsSXRCX2hheTZMcW45dEt1WDBOcVJKaVBVRGhHeXpZZ0J6Mk9OZHZCOWo0cGNKSnNOR2V2bUtvemJEMlMzaHVZSUEyeFVvTlluUWlrc2tqcXpNMlg2NkFKa1ZSZXBzQ0g?oc=5",
-      "source": "Paris Match",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWxOV3FXeElibWN0a2U3WFdxQnhnYVg2LVROTW5aa2pZWGZOcXExMmZTdzZpU2ZQcjlTUl9QQVhxX01zWk1lX01TSU1Fak12aENZdDVLbEFfUDZoTEt5cWxEZlg5LUk3aW4yVXRsSXRCX2hheTZMcW45dEt1WDBOcVJKaVBVRGhHeXpZZ0J6Mk9OZHZCOWo0cGNKSnNOR2V2bUtvemJEMlMzaHVZSUEyeFVvTlluUWlrc2tqcXpNMlg2NkFKa1ZSZX",
-      "publishedAt": "2026-12-24T14:04:37.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-25T03:29:03.618Z",
       "isNew": false
     },
     {
@@ -351,6 +187,21 @@
       ],
       "coOccurrence": true,
       "firstSeenAt": "2026-12-26T03:28:05.237Z",
+      "isNew": false
+    },
+    {
+      "title": "2027 French presidential election: Moderates still lack clear candidate, four months before vote - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYVgxekVlTTZOX2taQkRHT0VoQ1JtckNqUEw2MjFJd2tqeXdndVEzcC1lM0kxS0hrTEQtTHdhTTBwaW13RVJYUmduWHl2MVBzNk5tRzZQbEdzUTVqME80THNXNGZMS096LTZfczdKSHM3RWo3SjR1V0hETEY5N2hDb2YwbzRJX29vZ0NMQzUwUGlPLTdhYTZ5ZnFrT296dXpRMkZINUk2M2F6a0NYZnZJcWJKZ1J4UHlFQVpvT1pCYXZ0WGItbndOZVhNV2FqbkJSd2M0R2NjUW5pVGMzQ2x2ZGtxczkydm9GemxNb0lIMzh1el9hYWc?oc=5",
+      "source": "Le Monde.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYVgxekVlTTZOX2taQkRHT0VoQ1JtckNqUEw2MjFJd2tqeXdndVEzcC1lM0kxS0hrTEQtTHdhTTBwaW13RVJYUmduWHl2MVBzNk5tRzZQbEdzUTVqME80THNXNGZMS096LTZfczdKSHM3RWo3SjR1V0hETEY5N2hDb2YwbzRJX29vZ0NMQzUwUGlPLTdhYTZ5ZnFrT296dXpRMkZINUk2M2F6a0NYZnZJcWJKZ1J4UHlFQVpvT1pCYXZ0WGItbndOZV",
+      "publishedAt": "2026-12-26T11:28:06.000Z",
+      "lang": "en",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-27T02:56:02.501Z",
       "isNew": true
     },
     {
@@ -366,14 +217,14 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": true
+      "isNew": false
     },
     {
-      "title": "Une voiture électrique à 10 000 € : le plan de Gabriel Attal face à la flambée des carburants",
-      "url": "https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants",
+      "title": "« Attal qui tipp-ex nos fiches de paie là ?? » : dans une vidéo, Gabriel Attal explique le droit au brut",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-video-fiche-de-paie-droit-au-brut",
       "source": "Gabriel Attal — site officiel (actualités)",
-      "snippet": "La flambée des carburants depuis la crise d&#x27;Ormuz pèse d&#x27;abord sur ceux qui prennent leur voiture pour aller travailler. Gabriel Attal propose un virage massif vers l&#x27;électrique, avec une voiture électrique française à 10 000 €.",
-      "publishedAt": "2026-12-25T14:00:03.823Z",
+      "snippet": "Dans une vidéo publiée le 26 décembre 2026, Gabriel Attal efface la CSG de nos fiches de paie au correcteur. Derrière le clin d&#x27;œil, une mesure de son programme : le droit au brut, jusqu&#x27;à 270 euros nets de plus par mois.",
+      "publishedAt": "2026-12-26T21:44:01.331Z",
       "lang": "fr",
       "type": "official",
       "persons": [
@@ -381,17 +232,17 @@
       ],
       "coOccurrence": false,
       "official": "Gabriel Attal — site officiel (actualités)",
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
+      "firstSeenAt": "2026-12-27T02:56:02.501Z",
       "isNew": true
     }
   ],
   "stats": {
-    "total": 25,
-    "new": 13,
-    "carried": 12,
-    "media": 24,
+    "total": 15,
+    "new": 7,
+    "carried": 8,
+    "media": 14,
     "agenda": 0,
     "official": 1,
-    "coOccurrence": 2
+    "coOccurrence": 3
   }
 }
