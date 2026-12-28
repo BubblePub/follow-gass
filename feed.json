@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:56:02.502Z",
+  "generatedAt": "2026-12-28T03:29:01.885Z",
   "persons": [
     "attal",
     "sejourne"
@@ -7,33 +7,19 @@
   "lookbackHours": 48,
   "items": [
     {
-      "title": "DÉCRYPTAGE. Présidentielle 2027 : ralliement ou désistement de Gabriel Attal et Bruno Retailleau, candidature de François Hollande contrariée... Que peuvent changer les nouvelles dates - ladepeche.fr",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQdmZ0c3NlTkQ4aWg5U3Z6aFJhOXNVRWpTSEVsZ1RKcG1Td1lsa2JfOVRlb3dTZ0VUUmViaHlPaGlEcnlPb01YclJRaTBWT21MN1hPdFdSOWYwWFAtUTV4Z1FLMGtQU1JqMkRVcVNhSDUtQ1BEZ0NSRm0tSE1Edm1XQUJ4LWFUNEx5THc3OGJBTUZXNE5MUnktU1dINU9IUHVWalpPSGVFRG9SOHAxaXFXUnVrWkNDcGJ0WFVvQXJmTzVBcEROOWoxMDBDY1d5cl95a1o4N2xaZFdpMFRxamhWbTFsanZTZ1QxOUpKaVlCQkU5VWVmSnFTMTU3WlNLMk1IMUdEM1JERkk1blAybjdzQl9MOHcxZjg5QXN6WmJsTTg1bW9E?oc=5",
-      "source": "ladepeche.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipAJBVV95cUxQdmZ0c3NlTkQ4aWg5U3Z6aFJhOXNVRWpTSEVsZ1RKcG1Td1lsa2JfOVRlb3dTZ0VUUmViaHlPaGlEcnlPb01YclJRaTBWT21MN1hPdFdSOWYwWFAtUTV4Z1FLMGtQU1JqMkRVcVNhSDUtQ1BEZ0NSRm0tSE1Edm1XQUJ4LWFUNEx5THc3OGJBTUZXNE5MUnktU1dINU9IUHVWalpPSGVFRG9SOHAxaXFXUnVrWkNDcGJ0WFVvQXJmTzVBcEROOWoxMD",
-      "publishedAt": "2026-12-25T05:34:00.000Z",
+      "title": "Gabriel Attal et Stéphane Séjourné installés près de Montmartre à Paris… Avant les retrouvailles, leur éphémère rupture ne s’était pas faite sans heurt : “Il était meurtri, un zombie” - Gala",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQME1XVjJaV3NKNGlUbUExT05ENTU5ZGMzV2d5Z0xvN2lCa2p0WjdIT09CMUFWVUZPVTZUMkk0dEFlWGtBeS1nN2ZDQ1p6RzBET29ITk5GMUd6aUttYVY2MGZia1kzY0FXTnVvXzFjZ3ZiUURtNWxkS3JaVkVYczBsZll5Q0xDYUdNdUotWkVNemlaalBqaWx6MGJpNGllRkhZUzlEVlZFRWI0VndmdFJFOE1rbGFzbFFRNENVWGt3UXR5dGVyMXFRTWcyQTduOU9iRy1WOG1BWk92MGFKZkV2OWpsZ05xUHF3eHE4RVVJdTFTUlBwZ3RMelowX1ZmU0NMYzZaaHhEaUdIWjk0OFFxdDloTzRVVHA0cHItUzJ0WU1sUlRzM3RQUDlSYU9oWGVzX3dsQVZWUXhXa00?oc=5",
+      "source": "Gala",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwJBVV95cUxQME1XVjJaV3NKNGlUbUExT05ENTU5ZGMzV2d5Z0xvN2lCa2p0WjdIT09CMUFWVUZPVTZUMkk0dEFlWGtBeS1nN2ZDQ1p6RzBET29ITk5GMUd6aUttYVY2MGZia1kzY0FXTnVvXzFjZ3ZiUURtNWxkS3JaVkVYczBsZll5Q0xDYUdNdUotWkVNemlaalBqaWx6MGJpNGllRkhZUzlEVlZFRWI0VndmdFJFOE1rbGFzbFFRNENVWGt3UXR5dGVyMXFRTW",
+      "publishedAt": "2026-12-26T10:10:44.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
-        "attal"
+        "attal",
+        "sejourne"
       ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": false
-    },
-    {
-      "title": "\"Son meilleur atout, comme son pire ennemi\" : Maxime Cordier, le stratège de Gabriel Attal pour la présidentielle 2027 - RTL",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTG5zZ3BhUjRBZkk3YnpXYzdYYmZudHhMN0t2ZzVOX3hzOEp3RUk1V2tHVmpqS3htUjlGZF94WmtnVjJodlllWXJ1U3BNTU1LQWlRWWgyNkdueDVUUlBpYVNrbmJkRTJJVWJRc1AwMXppWHdUbDJlS1FWZGFQNDZEOUp0MzZRZEFqVDJ6VUpGcFBwQ3Y4a1RIeTRCakplZ1FSaDg1Q0p6TjE5Ny13c0VEMFIyRzFIYW13dS1vLVg5LWNuaHE2Z2h3a3NSOF9VOXVpNWFqT29YaXhWLXJSX29UN1pmUHcwSTMxdTJGMGZ3?oc=5",
-      "source": "RTL",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTG5zZ3BhUjRBZkk3YnpXYzdYYmZudHhMN0t2ZzVOX3hzOEp3RUk1V2tHVmpqS3htUjlGZF94WmtnVjJodlllWXJ1U3BNTU1LQWlRWWgyNkdueDVUUlBpYVNrbmJkRTJJVWJRc1AwMXppWHdUbDJlS1FWZGFQNDZEOUp0MzZRZEFqVDJ6VUpGcFBwQ3Y4a1RIeTRCakplZ1FSaDg1Q0p6TjE5Ny13c0VEMFIyRzFIYW13dS1vLVg5LWNuaHE2Z2h3a3",
-      "publishedAt": "2026-12-25T05:51:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
+      "coOccurrence": true,
+      "firstSeenAt": "2026-12-27T02:56:02.501Z",
       "isNew": false
     },
     {
@@ -49,99 +35,52 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-27T02:56:02.501Z",
-      "isNew": true
-    },
-    {
-      "title": "Gabriel Attal et Stéphane Séjourné installés près de Montmartre à Paris… Avant les retrouvailles, leur éphémère rupture ne s’était pas faite sans heurt : “Il était meurtri, un zombie” - Gala",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQME1XVjJaV3NKNGlUbUExT05ENTU5ZGMzV2d5Z0xvN2lCa2p0WjdIT09CMUFWVUZPVTZUMkk0dEFlWGtBeS1nN2ZDQ1p6RzBET29ITk5GMUd6aUttYVY2MGZia1kzY0FXTnVvXzFjZ3ZiUURtNWxkS3JaVkVYczBsZll5Q0xDYUdNdUotWkVNemlaalBqaWx6MGJpNGllRkhZUzlEVlZFRWI0VndmdFJFOE1rbGFzbFFRNENVWGt3UXR5dGVyMXFRTWcyQTduOU9iRy1WOG1BWk92MGFKZkV2OWpsZ05xUHF3eHE4RVVJdTFTUlBwZ3RMelowX1ZmU0NMYzZaaHhEaUdIWjk0OFFxdDloTzRVVHA0cHItUzJ0WU1sUlRzM3RQUDlSYU9oWGVzX3dsQVZWUXhXa00?oc=5",
-      "source": "Gala",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwJBVV95cUxQME1XVjJaV3NKNGlUbUExT05ENTU5ZGMzV2d5Z0xvN2lCa2p0WjdIT09CMUFWVUZPVTZUMkk0dEFlWGtBeS1nN2ZDQ1p6RzBET29ITk5GMUd6aUttYVY2MGZia1kzY0FXTnVvXzFjZ3ZiUURtNWxkS3JaVkVYczBsZll5Q0xDYUdNdUotWkVNemlaalBqaWx6MGJpNGllRkhZUzlEVlZFRWI0VndmdFJFOE1rbGFzbFFRNENVWGt3UXR5dGVyMXFRTW",
-      "publishedAt": "2026-12-26T10:10:44.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal",
-        "sejourne"
-      ],
-      "coOccurrence": true,
-      "firstSeenAt": "2026-12-27T02:56:02.501Z",
-      "isNew": true
-    },
-    {
-      "title": "« Attal qui tipp-ex nos fiches de paie là ?? » : dans une vidéo, Gabriel Attal explique le droit au brut - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM293dDRUN1hRZnFxYmowd0RUTDA3Mk1pbEt4c01zeHk0V0NCcm5pSTh6X1dTQzdCN2FHaWhvblJVOXV5c1NvRU1MN3VWQVJlX05aWUlCRlQyZC1kdlRVS29oVkhtbWtKVDRyMDUxQ1ZwNndXWDN6TUcyLWF6SXZVckdnRVZBNDNFdUJndw?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQM293dDRUN1hRZnFxYmowd0RUTDA3Mk1pbEt4c01zeHk0V0NCcm5pSTh6X1dTQzdCN2FHaWhvblJVOXV5c1NvRU1MN3VWQVJlX05aWUlCRlQyZC1kdlRVS29oVkhtbWtKVDRyMDUxQ1ZwNndXWDN6TUcyLWF6SXZVckdnRVZBNDNFdUJndw?oc=5\" target=\"_blank\">« Attal qui tipp-ex nos fiches de paie là ?? » : dans une",
-      "publishedAt": "2026-12-26T21:44:01.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-27T02:56:02.501Z",
-      "isNew": true
-    },
-    {
-      "title": "Gabriel Attal et Sandra Diniz s'adressent aux commerçants - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQk5IZFFmdjlrM0NKSGNBaklHSzM1Y1g2OUpPeDhuWGRBbzc2R1VIRE9NQW1aT0ZsSkJDbE43cklwcFF4U1g3QUdhZnIwbHJpM1J5T3V0ME1aM1JRLVJOUDBUQjNSNzZCSzBRMERWMURhNG1LUERxUDhoN3pTXzhoeG1XTFljX0d4Zkk0ZA?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPQk5IZFFmdjlrM0NKSGNBaklHSzM1Y1g2OUpPeDhuWGRBbzc2R1VIRE9NQW1aT0ZsSkJDbE43cklwcFF4U1g3QUdhZnIwbHJpM1J5T3V0ME1aM1JRLVJOUDBUQjNSNzZCSzBRMERWMURhNG1LUERxUDhoN3pTXzhoeG1XTFljX0d4Zkk0ZA?oc=5\" target=\"_blank\">Gabriel Attal et Sandra Diniz s'adressent aux commerçants",
-      "publishedAt": "2026-12-26T15:30:01.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-27T02:56:02.501Z",
-      "isNew": true
-    },
-    {
-      "title": "Élection présidentielle 2027 : dates et vote | Gabriel Attal 2027 - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lb1JhS1lhdzhtWlNKLW93R19QekROWkZEcE16cTg0MUhtWlMtUnN3VjNhUHJ6Z2pFOGE2dm9JVkt2ZFVZYlZ6OG1EX1VubndTdnRaelFtX2c?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lb1JhS1lhdzhtWlNKLW93R19QekROWkZEcE16cTg0MUhtWlMtUnN3VjNhUHJ6Z2pFOGE2dm9JVkt2ZFVZYlZ6OG1EX1VubndTdnRaelFtX2c?oc=5\" target=\"_blank\">Élection présidentielle 2027 : dates et vote | Gabriel Attal 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">attalpresident.fr</font>",
-      "publishedAt": "2026-12-25T14:07:56.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
       "isNew": false
     },
     {
-      "title": "« Mon amoureux, Stéphane » : Gabriel Attal imagine Stéphane Séjourné en « Premier homme » - Entrevue.fr",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaWNqOVpoM2VNcUlRRzZlNVEzVFFEYThNQTUtXzVkcTBNbUpnaFpEQ1hNbXJ5LTBUQ0dTQjc0dmF6QWhQck5MSzdEbk9oal9OTTlXcl9TeWV3ZGhzcDBmZkZTakdWRWhiSE9QbkZrdDhIQVFTMlc1bndfZFhodlI2VW5YdUpDZ2NKbEwzemktcmxLbThrUDRUSHliVWdsWF94N0tiSlNyakh1N1hiXzVKLThHYzdaUmxzSzVVLTFkeTNSQVlubHRnaw?oc=5",
-      "source": "Entrevue.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaWNqOVpoM2VNcUlRRzZlNVEzVFFEYThNQTUtXzVkcTBNbUpnaFpEQ1hNbXJ5LTBUQ0dTQjc0dmF6QWhQck5MSzdEbk9oal9OTTlXcl9TeWV3ZGhzcDBmZkZTakdWRWhiSE9QbkZrdDhIQVFTMlc1bndfZFhodlI2VW5YdUpDZ2NKbEwzemktcmxLbThrUDRUSHliVWdsWF94N0tiSlNyakh1N1hiXzVKLThHYzdaUmxzSzVVLTFkeTNSQVlubHRnaw",
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal",
-        "sejourne"
-      ],
-      "coOccurrence": true,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle en France: les vidéos de Noël, un passage obligé pour les candidats? - RFI",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcC1NOWl6RE9CTzBpNTFJZnE1TGFTRkc0WEp6T2s4WDJXaEFxMDlvWjZQZ2s5XzdzU25OYzB2SHdoRDNQYWJza1Q2T284NVNGclJhRFlQcm5Ec3ExRXY5R3VjSmN0OER5Z1BtNTNXaS1zQlFCSkQ3ZnRYRndwSkk2N1dia1daZVJmN29VdEVReEc5eE92blQyTFl5SmRkQ1p0TGZsTldPc0lyRzNtVFFMcTlkVjNRdGNPYmRyUWRveVFyTlBrOHh0WC1vOXE0cVMxWDF2bw?oc=5",
-      "source": "RFI",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcC1NOWl6RE9CTzBpNTFJZnE1TGFTRkc0WEp6T2s4WDJXaEFxMDlvWjZQZ2s5XzdzU25OYzB2SHdoRDNQYWJza1Q2T284NVNGclJhRFlQcm5Ec3ExRXY5R3VjSmN0OER5Z1BtNTNXaS1zQlFCSkQ3ZnRYRndwSkk2N1dia1daZVJmN29VdEVReEc5eE92blQyTFl5SmRkQ1p0TGZsTldPc0lyRzNtVFFMcTlkVjNRdGNPYmRyUWRveVFyTlBrOHh0WC",
-      "publishedAt": "2026-12-25T17:31:02.000Z",
+      "title": "Présidentielle 2027 : Quel candidat pourrait jeter l’éponge en premier ? - Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjFsQXhHNGhoTGtFYUFnRnV4OFdKOWdHSVE5WVhzaDV4QmZhMmJ2RHRHenhJZUR0ZUtIWnUxVjlKZTBBOV9KTWtkYXRZWFZwV3I1RWdLMHlWMnhLMFd2TDAwV19tV2Z3dFQtcjNaQnlQZEtoSk8wNzdZVHNZTGR1VE1LUGZ2TnJDd25Hd0VBOEdFdTg?oc=5",
+      "source": "Yahoo Actualités",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjFsQXhHNGhoTGtFYUFnRnV4OFdKOWdHSVE5WVhzaDV4QmZhMmJ2RHRHenhJZUR0ZUtIWnUxVjlKZTBBOV9KTWtkYXRZWFZwV3I1RWdLMHlWMnhLMFd2TDAwV19tV2Z3dFQtcjNaQnlQZEtoSk8wNzdZVHNZTGR1VE1LUGZ2TnJDd25Hd0VBOEdFdTg?oc=5\" target=\"_blank\">Présidentielle 2027 : Quel candidat pourrait jet",
+      "publishedAt": "2026-12-26T23:32:00.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-28T03:29:01.885Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal, Jean-François Rousset et Philippe Amouyel s'adressent aux pharmaciens - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3JfeE5MUENkbmRYYzRKaklEUEVoR3dxTXNaRnR5eU9EWUpFeUVQeENJbzZoTTZTb1ZpVkotcVFZUmJ0c2NCTlVnNzA3UHVKTGwzZDUwRXQxWTFOUDVJWHhabnRVOVV2NjZxLU92M041WFFDWl8wZDZUbmdFWkxHc01zaGt0WEt2bF9jeDVyMV8?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3JfeE5MUENkbmRYYzRKaklEUEVoR3dxTXNaRnR5eU9EWUpFeUVQeENJbzZoTTZTb1ZpVkotcVFZUmJ0c2NCTlVnNzA3UHVKTGwzZDUwRXQxWTFOUDVJWHhabnRVOVV2NjZxLU92M041WFFDWl8wZDZUbmdFWkxHc01zaGt0WEt2bF9jeDVyMV8?oc=5\" target=\"_blank\">Gabriel Attal, Jean-François Rousset et Philippe Amo",
+      "publishedAt": "2026-12-27T10:30:02.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-28T03:29:01.885Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : quel candidat pourrait jeter l'éponge en premier ? - Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYWdCYUp6aGVNMHBPVG1uMDJkMXVHUTFicmh5U083QXp6UUdaSXJoa2FFOFVzXzRTQ3BwbkxQNjViV2ctclFrWXRpRTRwS1h1YnhpVzVzamZHQ3diVGNQaVJ1Nm5YNTliS2xjM2llRFFYUGY5am1RbXBlWEV5MlNQSUJvNnJOWWdyczRjVQ?oc=5",
+      "source": "Yahoo Actualités",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNYWdCYUp6aGVNMHBPVG1uMDJkMXVHUTFicmh5U083QXp6UUdaSXJoa2FFOFVzXzRTQ3BwbkxQNjViV2ctclFrWXRpRTRwS1h1YnhpVzVzamZHQ3diVGNQaVJ1Nm5YNTliS2xjM2llRFFYUGY5am1RbXBlWEV5MlNQSUJvNnJOWWdyczRjVQ?oc=5\" target=\"_blank\">Présidentielle 2027 : quel candidat pourrait jeter l'épon",
+      "publishedAt": "2026-12-26T23:32:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-28T03:29:01.885Z",
+      "isNew": true
     },
     {
       "title": "Présidentielle 2027: Teddy Riner organise son premier meeting de campagne en Guadeloupe ce samedi - Orange Actualités",
@@ -156,37 +95,6 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-27T02:56:02.501Z",
-      "isNew": true
-    },
-    {
-      "title": "Chez Attal, l'argent du parti attise les tensions - Frontières",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlk5TlpjN0N6a01iWGVlQmtVMUJ2R1JkVGVNVjZJM3dNemNvbktGMUNJTTZYQmhXT2xaT3VnLXNLdGxua2dMQXZEWWI4ZTMySzZVbEN1ZWVPZFV4WjRMYmhGTFE3OURiRlU5S0cxWTVsSHdUWklRbFVuSVVOZGxmdnVSSmFxZ19DVEMwSERsX0xtM0xyWWhKQkJucw?oc=5",
-      "source": "Frontières",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlk5TlpjN0N6a01iWGVlQmtVMUJ2R1JkVGVNVjZJM3dNemNvbktGMUNJTTZYQmhXT2xaT3VnLXNLdGxua2dMQXZEWWI4ZTMySzZVbEN1ZWVPZFV4WjRMYmhGTFE3OURiRlU5S0cxWTVsSHdUWklRbFVuSVVOZGxmdnVSSmFxZ19DVEMwSERsX0xtM0xyWWhKQkJucw?oc=5\" target=\"_blank\">Chez Attal, l'argent du parti attise ",
-      "publishedAt": "2026-12-25T07:03:12.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
-      "isNew": false
-    },
-    {
-      "title": "« My Love, Stéphane »: Gabriel Attal Imagines Stéphane Séjourné as \"First Man\" - Entrevue.fr",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGVqcTZJRFFGSjFTUDduX3YycTFfVVRYZXJYMEFTeXdvTk5yazBveWFZOUJ6c1ZJQ3dMWUtDZWdMdkJ0b2RQMVVoUXNZYzY0ZGEwdWlMclU2aG1pY1E2VUYyam5TRUtaNGNwZGZuU3Z2TzkwMXJuVTZwV09aeVNDcmNGaGtIZzlqN0dMU3B5c1drR0xKeFN2Z0tVWXo3LXRtTmlPZV9QZGwwbjdNN1NfRE8wRzRGQmZMQXRuTDExTk44Ym0zQzk1MW5lemw?oc=5",
-      "source": "Entrevue.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGVqcTZJRFFGSjFTUDduX3YycTFfVVRYZXJYMEFTeXdvTk5yazBveWFZOUJ6c1ZJQ3dMWUtDZWdMdkJ0b2RQMVVoUXNZYzY0ZGEwdWlMclU2aG1pY1E2VUYyam5TRUtaNGNwZGZuU3Z2TzkwMXJuVTZwV09aeVNDcmNGaGtIZzlqN0dMU3B5c1drR0xKeFN2Z0tVWXo3LXRtTmlPZV9QZGwwbjdNN1NfRE8wRzRGQmZMQXRuTDExTk44Ym0zQzk1MW",
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "lang": "en",
-      "type": "media",
-      "persons": [
-        "attal",
-        "sejourne"
-      ],
-      "coOccurrence": true,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
       "isNew": false
     },
     {
@@ -202,29 +110,14 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2026-12-27T02:56:02.501Z",
-      "isNew": true
-    },
-    {
-      "title": "« Made in Europe » : que vaut encore la parole de Stéphane Séjourné ? - Maroc Diplomatique",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYU83SllOdV9jWk82aWZaZHNmNXV0aGljVk9HSTlTdTgzY2Ezc0hvODVLTFdvUlFidVljUVAzMFRZTGxKeTM1WElpZEs1cVBTQzRnVWtrYUxSNWZSMFVoVjhFLWZGa2hURktmaDR2NW83blFPeGR4MFNmdjdqTzFkUzVVcFBPc1dtblVTVXVpTkZERHJzckE2cQ?oc=5",
-      "source": "Maroc Diplomatique",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNYU83SllOdV9jWk82aWZaZHNmNXV0aGljVk9HSTlTdTgzY2Ezc0hvODVLTFdvUlFidVljUVAzMFRZTGxKeTM1WElpZEs1cVBTQzRnVWtrYUxSNWZSMFVoVjhFLWZGa2hURktmaDR2NW83blFPeGR4MFNmdjdqTzFkUzVVcFBPc1dtblVTVXVpTkZERHJzckE2cQ?oc=5\" target=\"_blank\">« Made in Europe » : que vaut encore la p",
-      "publishedAt": "2026-12-25T10:40:43.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "sejourne"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-26T03:28:05.237Z",
       "isNew": false
     },
     {
-      "title": "« Attal qui tipp-ex nos fiches de paie là ?? » : dans une vidéo, Gabriel Attal explique le droit au brut",
-      "url": "https://attalpresident.fr/actualites/gabriel-attal-video-fiche-de-paie-droit-au-brut",
+      "title": "La Banque nationale pour le logement, c&#x27;est quoi ?",
+      "url": "https://attalpresident.fr/actualites/banque-nationale-logement-bnl-gabriel-attal",
       "source": "Gabriel Attal — site officiel (actualités)",
-      "snippet": "Dans une vidéo publiée le 26 décembre 2026, Gabriel Attal efface la CSG de nos fiches de paie au correcteur. Derrière le clin d&#x27;œil, une mesure de son programme : le droit au brut, jusqu&#x27;à 270 euros nets de plus par mois.",
-      "publishedAt": "2026-12-26T21:44:01.331Z",
+      "snippet": "L&#x27;État qui achète une partie de votre logement avec vous, pour que vous remboursiez moins chaque mois : c&#x27;est le principe de la Banque nationale pour le logement, aussi appelée Banque nationale d&#x27;investissement pour le logement, que propose Gabriel Attal. Voici comment elle fonctionnerait.",
+      "publishedAt": "2026-12-27T15:00:04.226Z",
       "lang": "fr",
       "type": "official",
       "persons": [
@@ -232,17 +125,17 @@
       ],
       "coOccurrence": false,
       "official": "Gabriel Attal — site officiel (actualités)",
-      "firstSeenAt": "2026-12-27T02:56:02.501Z",
+      "firstSeenAt": "2026-12-28T03:29:01.885Z",
       "isNew": true
     }
   ],
   "stats": {
-    "total": 15,
-    "new": 7,
-    "carried": 8,
-    "media": 14,
+    "total": 8,
+    "new": 4,
+    "carried": 4,
+    "media": 7,
     "agenda": 0,
     "official": 1,
-    "coOccurrence": 3
+    "coOccurrence": 1
   }
 }
