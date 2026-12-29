@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:29:01.885Z",
+  "generatedAt": "2026-12-29T05:00:26.774Z",
   "persons": [
     "attal",
     "sejourne"
@@ -7,117 +7,191 @@
   "lookbackHours": 48,
   "items": [
     {
-      "title": "Gabriel Attal et Stéphane Séjourné installés près de Montmartre à Paris… Avant les retrouvailles, leur éphémère rupture ne s’était pas faite sans heurt : “Il était meurtri, un zombie” - Gala",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQME1XVjJaV3NKNGlUbUExT05ENTU5ZGMzV2d5Z0xvN2lCa2p0WjdIT09CMUFWVUZPVTZUMkk0dEFlWGtBeS1nN2ZDQ1p6RzBET29ITk5GMUd6aUttYVY2MGZia1kzY0FXTnVvXzFjZ3ZiUURtNWxkS3JaVkVYczBsZll5Q0xDYUdNdUotWkVNemlaalBqaWx6MGJpNGllRkhZUzlEVlZFRWI0VndmdFJFOE1rbGFzbFFRNENVWGt3UXR5dGVyMXFRTWcyQTduOU9iRy1WOG1BWk92MGFKZkV2OWpsZ05xUHF3eHE4RVVJdTFTUlBwZ3RMelowX1ZmU0NMYzZaaHhEaUdIWjk0OFFxdDloTzRVVHA0cHItUzJ0WU1sUlRzM3RQUDlSYU9oWGVzX3dsQVZWUXhXa00?oc=5",
-      "source": "Gala",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwJBVV95cUxQME1XVjJaV3NKNGlUbUExT05ENTU5ZGMzV2d5Z0xvN2lCa2p0WjdIT09CMUFWVUZPVTZUMkk0dEFlWGtBeS1nN2ZDQ1p6RzBET29ITk5GMUd6aUttYVY2MGZia1kzY0FXTnVvXzFjZ3ZiUURtNWxkS3JaVkVYczBsZll5Q0xDYUdNdUotWkVNemlaalBqaWx6MGJpNGllRkhZUzlEVlZFRWI0VndmdFJFOE1rbGFzbFFRNENVWGt3UXR5dGVyMXFRTW",
-      "publishedAt": "2026-12-26T10:10:44.000Z",
+      "title": "VIDÉO. \"Je ne vois pas ce projet porté par d'autres\" : Gabriel Attal de passage en Touraine et dans un Ehpad pour les fêtes - lanouvellerepublique.fr",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeDhMY1dPODFha3NlS3pOQ2RQc0pGZWNucThNZHNZaDh0SHFZN285VkppbTVpUXVmZFhVd2g1QUI0UkNsdzFHbUFUN2hmTnlWNmVhOVI0eDdlbUlLWEhXY2g0d3VTNFVUUVZFMXVFTzN4b2xPYzJDeU02a3FyVVNDbW1Pc0pIVWV6bTQtNTBxMXRrYTlScFQ4R3ZfZ3JyakRwcHpiQzFQUXNnU0FfWDFKSUhfNGMxSGsyMWQ1VDU3U0VFalZDc01RMEZ6RUdjaERESDhtS3c0RmlzZ1ZlQ0l1d2dKVGYzV2o3OV9PUVZoS0FCamxqNXd0M1BEUkE2N3FlUWFpTk1nYlM2V3dH?oc=5",
+      "source": "lanouvellerepublique.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxNeDhMY1dPODFha3NlS3pOQ2RQc0pGZWNucThNZHNZaDh0SHFZN285VkppbTVpUXVmZFhVd2g1QUI0UkNsdzFHbUFUN2hmTnlWNmVhOVI0eDdlbUlLWEhXY2g0d3VTNFVUUVZFMXVFTzN4b2xPYzJDeU02a3FyVVNDbW1Pc0pIVWV6bTQtNTBxMXRrYTlScFQ4R3ZfZ3JyakRwcHpiQzFQUXNnU0FfWDFKSUhfNGMxSGsyMWQ1VDU3U0VFalZDc01RME",
+      "publishedAt": "2026-12-28T10:07:50.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
-        "attal",
-        "sejourne"
+        "attal"
       ],
-      "coOccurrence": true,
-      "firstSeenAt": "2026-12-27T02:56:02.501Z",
-      "isNew": false
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-29T05:00:26.774Z",
+      "isNew": true
     },
     {
-      "title": "«270 euros de plus chaque mois dès l'été 2027» : Gabriel Attal relance en vidéo sa promesse… qui aurait un plafond - Capital.fr",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWlMVGxRU3ZLTmZPdGVUck9wamF5QTNzeERMR3ctQXZQODhfVlNsWGtHeU1oZy1KYTFGQWczSGpHZ3o5OHhSM0pDRXZKcUZQV3F3eUtQV1RNQUtUT1FBY2tyemEtdS1XQ0Y2MnhoWWQyb0xZTmE1eDZyX0szbzczVExQUkVMOVZHOUtZYW9rYVNvYlk3ZlQtOG1YMDVDbHhjNGdRenp2WU1KYWZidmJGS1AyNDdtNWRRUHhDakxVTUpaU2wwNGJYTjFOdHZmMnB3dGlJWW5aUF83RkZrVThvTjJZZ0JhYXJaZWZN?oc=5",
+      "title": "Intéressement, participation : Gabriel Attal veut vous obliger à en placer la moitié pour votre retraite - Capital.fr",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUlJaYVg0YXhWNE55dC0xSVlrcllOS2ZaMUE4MnhJbjRuNm1sSm01Q2RZSWhXVTlfTTlrSE5sY1N0c1NMUVlfNGpSdTA4Szc3bFZiVkdNaEFtdlgzRnBOTVVFUVJzSEpNOUVEZW1MdUFRNXVkZWVCY29ranhDb2xpRnJEVWd1b0NTYWtHZFZJRWdwMTVjaThjUi15ZVlmTngtYVM5QjBxOFdjbEpEcTBqZTJTRmFtVXlzeVl4d2RLdkhYUzJzTGFwRzhudlVTYl9VUi1VTndRaVozbmJEV3JjSA?oc=5",
       "source": "Capital.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWlMVGxRU3ZLTmZPdGVUck9wamF5QTNzeERMR3ctQXZQODhfVlNsWGtHeU1oZy1KYTFGQWczSGpHZ3o5OHhSM0pDRXZKcUZQV3F3eUtQV1RNQUtUT1FBY2tyemEtdS1XQ0Y2MnhoWWQyb0xZTmE1eDZyX0szbzczVExQUkVMOVZHOUtZYW9rYVNvYlk3ZlQtOG1YMDVDbHhjNGdRenp2WU1KYWZidmJGS1AyNDdtNWRRUHhDakxVTUpaU2wwNGJYTj",
-      "publishedAt": "2026-12-26T14:01:47.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUlJaYVg0YXhWNE55dC0xSVlrcllOS2ZaMUE4MnhJbjRuNm1sSm01Q2RZSWhXVTlfTTlrSE5sY1N0c1NMUVlfNGpSdTA4Szc3bFZiVkdNaEFtdlgzRnBOTVVFUVJzSEpNOUVEZW1MdUFRNXVkZWVCY29ranhDb2xpRnJEVWd1b0NTYWtHZFZJRWdwMTVjaThjUi15ZVlmTngtYVM5QjBxOFdjbEpEcTBqZTJTRmFtVXlzeVl4d2RLdkhYUzJzTGFwRz",
+      "publishedAt": "2026-12-28T22:35:20.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-27T02:56:02.501Z",
-      "isNew": false
-    },
-    {
-      "title": "Présidentielle 2027 : Quel candidat pourrait jeter l’éponge en premier ? - Yahoo Actualités",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjFsQXhHNGhoTGtFYUFnRnV4OFdKOWdHSVE5WVhzaDV4QmZhMmJ2RHRHenhJZUR0ZUtIWnUxVjlKZTBBOV9KTWtkYXRZWFZwV3I1RWdLMHlWMnhLMFd2TDAwV19tV2Z3dFQtcjNaQnlQZEtoSk8wNzdZVHNZTGR1VE1LUGZ2TnJDd25Hd0VBOEdFdTg?oc=5",
-      "source": "Yahoo Actualités",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjFsQXhHNGhoTGtFYUFnRnV4OFdKOWdHSVE5WVhzaDV4QmZhMmJ2RHRHenhJZUR0ZUtIWnUxVjlKZTBBOV9KTWtkYXRZWFZwV3I1RWdLMHlWMnhLMFd2TDAwV19tV2Z3dFQtcjNaQnlQZEtoSk8wNzdZVHNZTGR1VE1LUGZ2TnJDd25Hd0VBOEdFdTg?oc=5\" target=\"_blank\">Présidentielle 2027 : Quel candidat pourrait jet",
-      "publishedAt": "2026-12-26T23:32:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-28T03:29:01.885Z",
+      "firstSeenAt": "2026-12-29T05:00:26.774Z",
       "isNew": true
     },
     {
-      "title": "Gabriel Attal, Jean-François Rousset et Philippe Amouyel s'adressent aux pharmaciens - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3JfeE5MUENkbmRYYzRKaklEUEVoR3dxTXNaRnR5eU9EWUpFeUVQeENJbzZoTTZTb1ZpVkotcVFZUmJ0c2NCTlVnNzA3UHVKTGwzZDUwRXQxWTFOUDVJWHhabnRVOVV2NjZxLU92M041WFFDWl8wZDZUbmdFWkxHc01zaGt0WEt2bF9jeDVyMV8?oc=5",
+      "title": "Gabriel Attal veut supprimer la CSG : gagnez plus de 200€ de plus par mois dès l'été 2027 - melty.fr",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUNzSEkzWUVCaENzbnZwYmMzaDlBT1lIUGFsSWJCMy1YU2MzREJyMFg2ZTRtX01nYW5pbG9qWWtScktYdkZUbEhfYTR0aHNNSEZtRVpZSENScEEzWEdwSmE2aXJVVXVfLWJQSlMtZGJBTHQ2Tkt5cU0yeGNHeEwtcXowclNyb1lJU0otSGIzOGFnUVY4bHctbHpDRVJpbGVVQnlfcVdETWYwQVdJb2ctOGFmTUZIcnpSQ3h5SzRoRkNYUHA5TWc?oc=5",
+      "source": "melty.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUNzSEkzWUVCaENzbnZwYmMzaDlBT1lIUGFsSWJCMy1YU2MzREJyMFg2ZTRtX01nYW5pbG9qWWtScktYdkZUbEhfYTR0aHNNSEZtRVpZSENScEEzWEdwSmE2aXJVVXVfLWJQSlMtZGJBTHQ2Tkt5cU0yeGNHeEwtcXowclNyb1lJU0otSGIzOGFnUVY4bHctbHpDRVJpbGVVQnlfcVdETWYwQVdJb2ctOGFmTUZIcnpSQ3h5SzRoRkNYUHA5TWc?oc",
+      "publishedAt": "2026-12-28T11:00:26.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-29T05:00:26.774Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal présidentielle 2027 : programme, sondages et actualité - L'Hémicycle",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydC1fRlBncTdmajJ6ZzByM1ZWbjBVeXNvNVZqNm1xMkFxX0JSbDZncVFsbnM2THFNeWtjMFc3Q096V215MWNnVmdfalRWeFVlMDJRS1JDOFloZw?oc=5",
+      "source": "L'Hémicycle",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydC1fRlBncTdmajJ6ZzByM1ZWbjBVeXNvNVZqNm1xMkFxX0JSbDZncVFsbnM2THFNeWtjMFc3Q096V215MWNnVmdfalRWeFVlMDJRS1JDOFloZw?oc=5\" target=\"_blank\">Gabriel Attal présidentielle 2027 : programme, sondages et actualité</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">L'Hémicycle</font>",
+      "publishedAt": "2026-12-28T02:00:35.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-22T04:26:48.551Z",
+      "isNew": false
+    },
+    {
+      "title": "Gabriel Attal s'adresse aux dirigeants de petites entreprises - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR19pYkZkTkMyS1pnWk5lc0doanZMYndLOVE1X0JJOXhGbmE2eGhUcXQtYnAta2doWUV1WlpQU0lPSVpVc3V0QzAyMUhJVTU1VjN0OVFUQjhBZWV6UnZQRWRFb2VYNjdldndjMXFqVUtNQjVIR0xucjJEN1Z5TFVFS1NBZURvb3d6V3E2bmpBWlVCN0NN?oc=5",
       "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3JfeE5MUENkbmRYYzRKaklEUEVoR3dxTXNaRnR5eU9EWUpFeUVQeENJbzZoTTZTb1ZpVkotcVFZUmJ0c2NCTlVnNzA3UHVKTGwzZDUwRXQxWTFOUDVJWHhabnRVOVV2NjZxLU92M041WFFDWl8wZDZUbmdFWkxHc01zaGt0WEt2bF9jeDVyMV8?oc=5\" target=\"_blank\">Gabriel Attal, Jean-François Rousset et Philippe Amo",
-      "publishedAt": "2026-12-27T10:30:02.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNR19pYkZkTkMyS1pnWk5lc0doanZMYndLOVE1X0JJOXhGbmE2eGhUcXQtYnAta2doWUV1WlpQU0lPSVpVc3V0QzAyMUhJVTU1VjN0OVFUQjhBZWV6UnZQRWRFb2VYNjdldndjMXFqVUtNQjVIR0xucjJEN1Z5TFVFS1NBZURvb3d6V3E2bmpBWlVCN0NN?oc=5\" target=\"_blank\">Gabriel Attal s'adresse aux dirigeants de petit",
+      "publishedAt": "2026-12-28T14:00:05.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-28T03:29:01.885Z",
+      "firstSeenAt": "2026-12-29T05:00:26.774Z",
       "isNew": true
     },
     {
-      "title": "Présidentielle 2027 : quel candidat pourrait jeter l'éponge en premier ? - Yahoo Actualités",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYWdCYUp6aGVNMHBPVG1uMDJkMXVHUTFicmh5U083QXp6UUdaSXJoa2FFOFVzXzRTQ3BwbkxQNjViV2ctclFrWXRpRTRwS1h1YnhpVzVzamZHQ3diVGNQaVJ1Nm5YNTliS2xjM2llRFFYUGY5am1RbXBlWEV5MlNQSUJvNnJOWWdyczRjVQ?oc=5",
-      "source": "Yahoo Actualités",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNYWdCYUp6aGVNMHBPVG1uMDJkMXVHUTFicmh5U083QXp6UUdaSXJoa2FFOFVzXzRTQ3BwbkxQNjViV2ctclFrWXRpRTRwS1h1YnhpVzVzamZHQ3diVGNQaVJ1Nm5YNTliS2xjM2llRFFYUGY5am1RbXBlWEV5MlNQSUJvNnJOWWdyczRjVQ?oc=5\" target=\"_blank\">Présidentielle 2027 : quel candidat pourrait jeter l'épon",
-      "publishedAt": "2026-12-26T23:32:00.000Z",
+      "title": "Gabriel Attal propose de financer la retraite avec 50 % de l'intéressement et de la participation - Head Topics",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFFubkZFTGVYeVFYeUs2WTlqVi1OY21aS0ZpV1dBODZrMlFVcmtidDRyZ0xlRWtpdUtjTm9vSWl5YlJjVG1nYnFzMmpaVEdfMWJiWjN6YWdSRDRncjByeDRlQVFTamQyX1k0aU1KQ1FnQkVUb1JPTFBzMGFXSkg2WUFsZUIxMzR6U0UzY1FkUTgzY201VHpYSXM0b1M?oc=5",
+      "source": "Head Topics",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQVFFubkZFTGVYeVFYeUs2WTlqVi1OY21aS0ZpV1dBODZrMlFVcmtidDRyZ0xlRWtpdUtjTm9vSWl5YlJjVG1nYnFzMmpaVEdfMWJiWjN6YWdSRDRncjByeDRlQVFTamQyX1k0aU1KQ1FnQkVUb1JPTFBzMGFXSkg2WUFsZUIxMzR6U0UzY1FkUTgzY201VHpYSXM0b1M?oc=5\" target=\"_blank\">Gabriel Attal propose de financer la",
+      "publishedAt": "2026-12-28T23:29:03.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-28T03:29:01.885Z",
+      "firstSeenAt": "2026-12-29T05:00:26.774Z",
       "isNew": true
     },
     {
-      "title": "Présidentielle 2027: Teddy Riner organise son premier meeting de campagne en Guadeloupe ce samedi - Orange Actualités",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeFdQS1lTT0RZYW1ueGFzRHJndmpGOFBEX3I3a0R1M0R5dXhrWjN4RDdPOWx6MHdXcUpXUGhMSGJiZEVBNjFxRlNZeGdsVHRQNEF1bzJWWXY5eHdTbk9aTEdaWE56YWdwMzhTREM2c3k4QnBad2VnZGU2RHZLVWF0MkI1QjhQT2t5dWFqVFFxWlZYN1F0Vk9iUExHQlMzeTdJdWhIQWRXQUszOXpBRUx4S2t5b1ZNaktBU3JEcFpRX3gtU3RNaEtnS3VwN2l3VWNaMndnMHdLdWl6Ny1mVk1NXzd0YjlZazJE?oc=5",
+      "title": "Frappes américaines à Cuba: \"Il faut refonder le système international\", estimé Olivier Becht, député apparenté \"Renaissance\" et candidat à l'élection présidentielle - Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQSHIxQmdiTm1CcE9mMGI4ckRXRS0ydVNSUmgzRXBaY3lURHhzSW1NbXFiOHVjUjFhbzVfSzZic3BWNU9xcjZiUktTUkF2RDJoWG1wM2RFdzItWFNOMTdmTWNkTTU3ZFBDX01ZM2duTmRvRGNsM2RqTEZDNzlMVFJDNk5ObXVOWE9LX1hUQ216OEJmZEVDUGh3QTEya2otUUI2bnRXTnlhaERFeXdfQVlERUtFYk5UbVZqOWc2TE1zWVp3OS0tdkJCV3drdjMzUGhqSEFRLWN2RllGRVROSUpuYzQ3UzJqaHNKSG51VWdNR3NGaG5raGQ1LVlkRmN3dWdGUlFTVndhWndjVF90UTlYWkdSZV94QWpyQlZMM196Zk9HUHNFYUkxUVVSc1B2aHhQc1lpMkpLUk1oQQ?oc=5",
       "source": "Orange Actualités",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeFdQS1lTT0RZYW1ueGFzRHJndmpGOFBEX3I3a0R1M0R5dXhrWjN4RDdPOWx6MHdXcUpXUGhMSGJiZEVBNjFxRlNZeGdsVHRQNEF1bzJWWXY5eHdTbk9aTEdaWE56YWdwMzhTREM2c3k4QnBad2VnZGU2RHZLVWF0MkI1QjhQT2t5dWFqVFFxWlZYN1F0Vk9iUExHQlMzeTdJdWhIQWRXQUszOXpBRUx4S2t5b1ZNaktBU3JEcFpRX3gtU3RNaEtnS3",
-      "publishedAt": "2026-12-26T05:34:52.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiugJBVV95cUxQSHIxQmdiTm1CcE9mMGI4ckRXRS0ydVNSUmgzRXBaY3lURHhzSW1NbXFiOHVjUjFhbzVfSzZic3BWNU9xcjZiUktTUkF2RDJoWG1wM2RFdzItWFNOMTdmTWNkTTU3ZFBDX01ZM2duTmRvRGNsM2RqTEZDNzlMVFJDNk5ObXVOWE9LX1hUQ216OEJmZEVDUGh3QTEya2otUUI2bnRXTnlhaERFeXdfQVlERUtFYk5UbVZqOWc2TE1zWVp3OS0tdkJCV3",
+      "publishedAt": "2026-12-28T22:42:05.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-27T02:56:02.501Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-29T05:00:26.774Z",
+      "isNew": true
     },
     {
-      "title": "2027 French presidential election: Moderates still lack clear candidate, four months before vote - Le Monde.fr",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYVgxekVlTTZOX2taQkRHT0VoQ1JtckNqUEw2MjFJd2tqeXdndVEzcC1lM0kxS0hrTEQtTHdhTTBwaW13RVJYUmduWHl2MVBzNk5tRzZQbEdzUTVqME80THNXNGZMS096LTZfczdKSHM3RWo3SjR1V0hETEY5N2hDb2YwbzRJX29vZ0NMQzUwUGlPLTdhYTZ5ZnFrT296dXpRMkZINUk2M2F6a0NYZnZJcWJKZ1J4UHlFQVpvT1pCYXZ0WGItbndOZVhNV2FqbkJSd2M0R2NjUW5pVGMzQ2x2ZGtxczkydm9GemxNb0lIMzh1el9hYWc?oc=5",
-      "source": "Le Monde.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYVgxekVlTTZOX2taQkRHT0VoQ1JtckNqUEw2MjFJd2tqeXdndVEzcC1lM0kxS0hrTEQtTHdhTTBwaW13RVJYUmduWHl2MVBzNk5tRzZQbEdzUTVqME80THNXNGZMS096LTZfczdKSHM3RWo3SjR1V0hETEY5N2hDb2YwbzRJX29vZ0NMQzUwUGlPLTdhYTZ5ZnFrT296dXpRMkZINUk2M2F6a0NYZnZJcWJKZ1J4UHlFQVpvT1pCYXZ0WGItbndOZV",
-      "publishedAt": "2026-12-26T11:28:06.000Z",
+      "title": "Sur franceinfo, Prisca Thevenot refuse que les sondages décident du retrait de Gabriel Attal - Politique Matin",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkkzQ0RocDRPbXo3NEpTbC1QaWJfajAtMVgxd1lKR1A5U1RWenRpVWV0cW02OVl2dFVoQjlLRzRnOEg0QUlLTGV1QjBIbE1BeEFRamZNWXM3UW5oSDM5Q3MzMThCWmVweFE5SjRZcHFQRWxScFk5MXVIQURzU1RiaTRHM0xHd1BVWlRONGJLUzUyeUlsRmhpVUUyQUw?oc=5",
+      "source": "Politique Matin",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkkzQ0RocDRPbXo3NEpTbC1QaWJfajAtMVgxd1lKR1A5U1RWenRpVWV0cW02OVl2dFVoQjlLRzRnOEg0QUlLTGV1QjBIbE1BeEFRamZNWXM3UW5oSDM5Q3MzMThCWmVweFE5SjRZcHFQRWxScFk5MXVIQURzU1RiaTRHM0xHd1BVWlRONGJLUzUyeUlsRmhpVUUyQUw?oc=5\" target=\"_blank\">Sur franceinfo, Prisca Thevenot refu",
+      "publishedAt": "2026-12-28T08:10:20.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-29T05:00:26.774Z",
+      "isNew": true
+    },
+    {
+      "title": "Après l’attaque sur Cuba, les candidats à la présidentielle s’insurgent, y compris contre Macron - Le Nouvel Obs",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMkwtNHRyVW5rTnJPWnRUN0FJY3ZpaFNaZ0k1Z0x6djVNTVdVNGRDVUtnckVia09WWkQwYW0zbTlJajB1eVlOZzg1LS1kVkxhMVFZQ3VhUnlTcVRQZG9QYUxET1pORE1QckRTNk1XM0toQW9rWEQyYXMzRUZkcmFVZDhaRVlOMUYxSjl3WWRTYzNEcDNRcG1jWnpET3cyRVppWjNSZkwzVmpGcFFVWGNwWXNaWGRPd0g3OERvNy1iU1FkdzVOd0V2MVNGREpUeUtnNFJLQlNMYWVWWk9HSmJlbHdCLWVCR0xaVUE?oc=5",
+      "source": "Le Nouvel Obs",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMkwtNHRyVW5rTnJPWnRUN0FJY3ZpaFNaZ0k1Z0x6djVNTVdVNGRDVUtnckVia09WWkQwYW0zbTlJajB1eVlOZzg1LS1kVkxhMVFZQ3VhUnlTcVRQZG9QYUxET1pORE1QckRTNk1XM0toQW9rWEQyYXMzRUZkcmFVZDhaRVlOMUYxSjl3WWRTYzNEcDNRcG1jWnpET3cyRVppWjNSZkwzVmpGcFFVWGNwWXNaWGRPd0g3OERvNy1iU1FkdzVOd0V2MV",
+      "publishedAt": "2026-12-28T16:44:02.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-29T05:00:26.774Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal plaide pour des « États-Unis d'Europe » pour renforcer le poids du continent - Alwihda Info",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObnJVc1l3YWczQ0lZMmw0d3d6UkVVN2lBMEJUeTNWWkZGTTdqa2VLNE84elJsdElDTzlVMmJ1bE5UakllakVxTWt3bUczM3ZocFNkajN0SzhvcUpyV05mR3JQWi1xcmJOM0l2YzBuSmVLTVVSWV9ibXMzRGNaZXJqbnhtUDNmTGQ5Y1NBTnpSTVZqa1ExUUd0OUlEUDVtejZicllWOUFxNnNUUHNXYW0tQkJBVzY?oc=5",
+      "source": "Alwihda Info",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxObnJVc1l3YWczQ0lZMmw0d3d6UkVVN2lBMEJUeTNWWkZGTTdqa2VLNE84elJsdElDTzlVMmJ1bE5UakllakVxTWt3bUczM3ZocFNkajN0SzhvcUpyV05mR3JQWi1xcmJOM0l2YzBuSmVLTVVSWV9ibXMzRGNaZXJqbnhtUDNmTGQ5Y1NBTnpSTVZqa1ExUUd0OUlEUDVtejZicllWOUFxNnNUUHNXYW0tQkJBVzY?oc=5\" target=\"_blank\">Gabr",
+      "publishedAt": "2026-12-28T21:03:34.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-29T05:00:26.774Z",
+      "isNew": true
+    },
+    {
+      "title": "Prisca Thevenot veut que Gabriel Attal reste en lice pour comparer vraiment leurs programmes - Entrevue.fr",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTBRMV9aeXRldjc3UkI5OFJwaVBzNG54N18xZlVxSGEzUExzWFR0bXRNcml6VjRSUUdicXdzampKTE11RnBVR0N0Tm5rNWRGMWptZVhPME5kOTB5anQxMTJSWTcyMFNHaHM5Y3hrazVJQkNmc0pnRk5Ob3h2WTN3YkVKcm1IR2p4MFhfZm8tQW5jcERjUXgtWWsxZ3FGMThHdURpUG94Rkt0S3BvWnktNDQ0Y2tLR3p5OUEzZ0NRcFV5UQ?oc=5",
+      "source": "Entrevue.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTBRMV9aeXRldjc3UkI5OFJwaVBzNG54N18xZlVxSGEzUExzWFR0bXRNcml6VjRSUUdicXdzampKTE11RnBVR0N0Tm5rNWRGMWptZVhPME5kOTB5anQxMTJSWTcyMFNHaHM5Y3hrazVJQkNmc0pnRk5Ob3h2WTN3YkVKcm1IR2p4MFhfZm8tQW5jcERjUXgtWWsxZ3FGMThHdURpUG94Rkt0S3BvWnktNDQ0Y2tLR3p5OUEzZ0NRcFV5UQ?oc=5\" t",
+      "publishedAt": "2026-12-28T10:50:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2026-12-29T05:00:26.774Z",
+      "isNew": true
+    },
+    {
+      "title": "Presidential election: Prisca Thevenot refuses to rule out Attal before programme comparison - Entrevue.fr",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQekVlQUMycFZvSE9CMERodTlvV2VfNEZGSmV6OFl4aVNYTnlXd2ttR1FFejVZTjg0dWZ1WG9fMzZOVzJfdEhlOWk1aGQ0elFueFhZakVhczVwWE4yczNMaGk0dFFXVG54YTlRUGxIWkw1U3hIcGd6cFhEMVdSWm52Sy1JSlVySU1ZR3RBbER3eE1RVUNRZXJDWVlQYkRQdW5PdDVhVlBEanRjTlZHaGJHLXFBVlc4TFFoQ2MwaE9NMW9jX0M5aVE?oc=5",
+      "source": "Entrevue.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQekVlQUMycFZvSE9CMERodTlvV2VfNEZGSmV6OFl4aVNYTnlXd2ttR1FFejVZTjg0dWZ1WG9fMzZOVzJfdEhlOWk1aGQ0elFueFhZakVhczVwWE4yczNMaGk0dFFXVG54YTlRUGxIWkw1U3hIcGd6cFhEMVdSWm52Sy1JSlVySU1ZR3RBbER3eE1RVUNRZXJDWVlQYkRQdW5PdDVhVlBEanRjTlZHaGJHLXFBVlc4TFFoQ2MwaE9NMW9jX0M5aVE?oc",
+      "publishedAt": "2026-12-28T10:50:00.000Z",
       "lang": "en",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2026-12-27T02:56:02.501Z",
-      "isNew": false
+      "firstSeenAt": "2026-12-29T05:00:26.774Z",
+      "isNew": true
     },
     {
-      "title": "La Banque nationale pour le logement, c&#x27;est quoi ?",
-      "url": "https://attalpresident.fr/actualites/banque-nationale-logement-bnl-gabriel-attal",
+      "title": "Gabriel Attal s&#x27;adresse aux dirigeants de petites entreprises",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-courrier-dirigeants-petites-entreprises",
       "source": "Gabriel Attal — site officiel (actualités)",
-      "snippet": "L&#x27;État qui achète une partie de votre logement avec vous, pour que vous remboursiez moins chaque mois : c&#x27;est le principe de la Banque nationale pour le logement, aussi appelée Banque nationale d&#x27;investissement pour le logement, que propose Gabriel Attal. Voici comment elle fonctionnerait.",
-      "publishedAt": "2026-12-27T15:00:04.226Z",
+      "snippet": "Droit au répit, moins de normes, droit au brut : dans un courrier du 11 décembre 2026, Gabriel Attal présente aux dirigeants de petites entreprises son engagement pour leur simplifier la vie.",
+      "publishedAt": "2026-12-28T14:00:05.281Z",
       "lang": "fr",
       "type": "official",
       "persons": [
@@ -125,17 +199,17 @@
       ],
       "coOccurrence": false,
       "official": "Gabriel Attal — site officiel (actualités)",
-      "firstSeenAt": "2026-12-28T03:29:01.885Z",
+      "firstSeenAt": "2026-12-29T05:00:26.774Z",
       "isNew": true
     }
   ],
   "stats": {
-    "total": 8,
-    "new": 4,
-    "carried": 4,
-    "media": 7,
+    "total": 13,
+    "new": 12,
+    "carried": 1,
+    "media": 12,
     "agenda": 0,
     "official": 1,
-    "coOccurrence": 1
+    "coOccurrence": 0
   }
 }
