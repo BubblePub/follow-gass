@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:09:05.338Z",
+  "generatedAt": "2027-01-02T03:45:26.026Z",
   "persons": [
     "attal",
     "sejourne"
@@ -19,21 +19,6 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2027-01-01T04:09:05.338Z",
-      "isNew": true
-    },
-    {
-      "title": "Présidentielle 2027 : « Il y aura un bulletin Gabriel Attal au premier tour », assure Prisca Thevenot - Le Parisien",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQTWd0X0ZZQjhfZkIydGMtS3FNYUl4emZ2b1BVQXNCeGx3YnVsbldRazc4MkxZeWRCXzJZTi16bnl3ODRoYlg2MHc3QXJ2aXVUMkkyM2ZRSEdCejVoUUFaRlY2TFIyeUl4LWtoTzlCYlZYanJUNnNDaldRM3RBdTFMYkI2dlJjYVhReFpWN3hUUndndGdOdXFqUV93S1RvZGM1bERSRVJNUTVOUU5DX196ZjRmTnJaeG9xT3JRUHR4WUhLSU40U3ZmMTBoMjkzZDVMbXBpQkFQN0lXU3dDTjE5c200czhQYVdOZVhIOTIwUDFEY2hUWjJTbkN3UzZQOUV5OVNhSTUzdXVBblg0XzllUTE3WG9WQQ?oc=5",
-      "source": "Le Parisien",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgJBVV95cUxQTWd0X0ZZQjhfZkIydGMtS3FNYUl4emZ2b1BVQXNCeGx3YnVsbldRazc4MkxZeWRCXzJZTi16bnl3ODRoYlg2MHc3QXJ2aXVUMkkyM2ZRSEdCejVoUUFaRlY2TFIyeUl4LWtoTzlCYlZYanJUNnNDaldRM3RBdTFMYkI2dlJjYVhReFpWN3hUUndndGdOdXFqUV93S1RvZGM1bERSRVJNUTVOUU5DX196ZjRmTnJaeG9xT3JRUHR4WUhLSU40U3ZmMT",
-      "publishedAt": "2026-12-30T09:45:53.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-31T03:56:19.826Z",
       "isNew": false
     },
     {
@@ -50,6 +35,51 @@
       ],
       "coOccurrence": true,
       "firstSeenAt": "2027-01-01T04:09:05.338Z",
+      "isNew": false
+    },
+    {
+      "title": "Gabriel Attal et Antoine Armand s'adressent aux chauffeurs de taxi - attalpresident.fr",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZTIxUFVuWlBNUy11SldLVTA4UEVOZEtsSG5NTDFIMkNZREhBeGVqRjQ1V1BkWFl0eDhIOWVkTTkyUkE1elFuc3c4dmR3b3ctbjZ6MlF5dFdCXy1LcDBpZjI4aDF1Zjk0akZUbVNQWEhaaEtpQTRWdER0bERVem5rSjdrSnVuT0U?oc=5",
+      "source": "attalpresident.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNZTIxUFVuWlBNUy11SldLVTA4UEVOZEtsSG5NTDFIMkNZREhBeGVqRjQ1V1BkWFl0eDhIOWVkTTkyUkE1elFuc3c4dmR3b3ctbjZ6MlF5dFdCXy1LcDBpZjI4aDF1Zjk0akZUbVNQWEhaaEtpQTRWdER0bERVem5rSjdrSnVuT0U?oc=5\" target=\"_blank\">Gabriel Attal et Antoine Armand s'adressent aux chauffeurs de ta",
+      "publishedAt": "2027-01-01T15:00:01.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2027-01-02T03:45:26.026Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal - parlons-politique.fr",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYXpZZVdzX3otQmNZMUJLV0NmcnhfOGE0MEVnVk5fUjlaV0cyQ3FnR05pcUw1UEpzY3VwcDFESkFUdXJ5SHFsWEVXRlZKcnlMUktzc3pwbXplUkxhOEY0SUJWaXB1S0d5WHRfT1FRUlhsS3RXUXNWWFpiNTR0Qno4eDd2aw?oc=5",
+      "source": "parlons-politique.fr",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOYXpZZVdzX3otQmNZMUJLV0NmcnhfOGE0MEVnVk5fUjlaV0cyQ3FnR05pcUw1UEpzY3VwcDFESkFUdXJ5SHFsWEVXRlZKcnlMUktzc3pwbXplUkxhOEY0SUJWaXB1S0d5WHRfT1FRUlhsS3RXUXNWWFpiNTR0Qno4eDd2aw?oc=5\" target=\"_blank\">Gabriel Attal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">parlons-politique.",
+      "publishedAt": "2027-01-01T16:51:04.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2027-01-02T03:45:26.026Z",
+      "isNew": true
+    },
+    {
+      "title": "Présidentielle 2027 : Gabriel Attal-Edouard Philippe, du rose au clair-obscur - mesinfos",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT0FOcVdocTVuVGZya1JOTFF1RFdmRTVLb2J0SVZIdlVwa1BTcHV4bzNxU0ZQRVlHMmk2ZV9tNDk5aDFXWmViWWNFVDg5TDhHLWdSaWFDVnUyUDZ2RHc0NXhBUFpBdDZ1R09Pczk5a2RpMGNHZkpyN2xyY25xd3o0OXZsWWNjY0U0UWVtNGZEblpBQmhyUVI5c3lrdmJYMkE1eTdYdmFoSkttUQ?oc=5",
+      "source": "mesinfos",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT0FOcVdocTVuVGZya1JOTFF1RFdmRTVLb2J0SVZIdlVwa1BTcHV4bzNxU0ZQRVlHMmk2ZV9tNDk5aDFXWmViWWNFVDg5TDhHLWdSaWFDVnUyUDZ2RHc0NXhBUFpBdDZ1R09Pczk5a2RpMGNHZkpyN2xyY25xd3o0OXZsWWNjY0U0UWVtNGZEblpBQmhyUVI5c3lrdmJYMkE1eTdYdmFoSkttUQ?oc=5\" target=\"_blank\">Présidentielle 20",
+      "publishedAt": "2027-01-01T08:30:00.000Z",
+      "lang": "fr",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2027-01-02T03:45:26.026Z",
       "isNew": true
     },
     {
@@ -65,7 +95,7 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2027-01-01T04:09:05.338Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "2026 en dix moments : l'année de Gabriel Attal - attalpresident.fr",
@@ -80,74 +110,44 @@
       ],
       "coOccurrence": false,
       "firstSeenAt": "2027-01-01T04:09:05.338Z",
-      "isNew": true
-    },
-    {
-      "title": "« Attal qui corrige mes résolutions pour 2027 ?? » : une vidéo pour devenir propriétaire - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLXhHN0U1dXhhOWFfVU5vNnNRRVpMZHdQMGFsTHNWbEJ1bmdDTkl4WXpDc2lLYWs1NGRad0NCTTVWWGdrcU9sWkVuY1VyM1IxV0ZBUGpiUG1Xanc4bVVaak1ZVG1CZ28zLVo3WGtucmt4ZC1FS19nLWJIeVVhWUZIRG5ONkp5Nmd1SEhDLUh4RmxFckE?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPLXhHN0U1dXhhOWFfVU5vNnNRRVpMZHdQMGFsTHNWbEJ1bmdDTkl4WXpDc2lLYWs1NGRad0NCTTVWWGdrcU9sWkVuY1VyM1IxV0ZBUGpiUG1Xanc4bVVaak1ZVG1CZ28zLVo3WGtucmt4ZC1FS19nLWJIeVVhWUZIRG5ONkp5Nmd1SEhDLUh4RmxFckE?oc=5\" target=\"_blank\">« Attal qui corrige mes résolutions pour 2027 ??",
-      "publishedAt": "2026-12-31T09:05:00.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2027-01-01T04:09:05.338Z",
-      "isNew": true
-    },
-    {
-      "title": "Gabriel Attal, Nicole Dubré-Chirat et Caroline Maistre s'adressent aux psychologues - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVFRS3pTT0hKbzFnVXJ3Tm50UDU1NXUyeGlwaGJEX2lhbmZsRXpXaG5zVl9vYlQtcDVuZm02bXpqRmR6dXNBNDAwRmZzbVV4NXpnR2dsUmFMSThwVEo5cElzbnBZenItQk1OemwtNGZRVlREOXVLRzNIbng5MnhMcmdacVpPaEtaU0ZWd3pxbw?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVFRS3pTT0hKbzFnVXJ3Tm50UDU1NXUyeGlwaGJEX2lhbmZsRXpXaG5zVl9vYlQtcDVuZm02bXpqRmR6dXNBNDAwRmZzbVV4NXpnR2dsUmFMSThwVEo5cElzbnBZenItQk1OemwtNGZRVlREOXVLRzNIbng5MnhMcmdacVpPaEtaU0ZWd3pxbw?oc=5\" target=\"_blank\">Gabriel Attal, Nicole Dubré-Chirat et Caroline Maistr",
-      "publishedAt": "2026-12-31T10:00:02.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2027-01-01T04:09:05.338Z",
-      "isNew": true
-    },
-    {
-      "title": "Gabriel Attal et Sandra Diniz s'adressent aux buralistes - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDhzal8wQlViUlFFYTctT2VSakxlZUVCbEtZNXZ2NGpaOHEzWllZWnBmZTVZb1ZUXzc0cGZldDdYMVl3ZU15c0RmRndPMjhfcEJiczJhbmc1N0JBRG9wS29JWUcyeWlCQlhOSUF1Y2hRbURBWFBTMi1PVFJ6WjRRYTAtQjRKQ0NGamlJ?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNDhzal8wQlViUlFFYTctT2VSakxlZUVCbEtZNXZ2NGpaOHEzWllZWnBmZTVZb1ZUXzc0cGZldDdYMVl3ZU15c0RmRndPMjhfcEJiczJhbmc1N0JBRG9wS29JWUcyeWlCQlhOSUF1Y2hRbURBWFBTMi1PVFJ6WjRRYTAtQjRKQ0NGamlJ?oc=5\" target=\"_blank\">Gabriel Attal et Sandra Diniz s'adressent aux buralistes</a",
-      "publishedAt": "2026-12-30T14:30:01.000Z",
-      "lang": "fr",
-      "type": "media",
-      "persons": [
-        "attal"
-      ],
-      "coOccurrence": false,
-      "firstSeenAt": "2026-12-31T03:56:19.826Z",
       "isNew": false
     },
     {
-      "title": "« Attal qui vire tout le papier du tribunal ?? » : dans une vidéo, Gabriel Attal veut juger plus vite - attalpresident.fr",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnlKUE9NNzBzeENJQXQ3b1UySWVVVmVnN2hSUnk3Y01KaXlfOU5TZkZYVlF4NHQ5Vld6Sm00QnhoZXJNQXdWci1uRFBlWGpTcnhoZWVGVUpheHdrbEphNlkxVVR1UkxOQVhVU1BWUFlXYkx6OF9mWll0YjFIdlExaXNNT2lYWmJhT0RhZXZB?oc=5",
-      "source": "attalpresident.fr",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnlKUE9NNzBzeENJQXQ3b1UySWVVVmVnN2hSUnk3Y01KaXlfOU5TZkZYVlF4NHQ5Vld6Sm00QnhoZXJNQXdWci1uRFBlWGpTcnhoZWVGVUpheHdrbEphNlkxVVR1UkxOQVhVU1BWUFlXYkx6OF9mWll0YjFIdlExaXNNT2lYWmJhT0RhZXZB?oc=5\" target=\"_blank\">« Attal qui vire tout le papier du tribunal ?? » : dans",
-      "publishedAt": "2026-12-30T11:46:00.000Z",
+      "title": "La présidentielle a inspiré Jean-Pierre Raffarin pour ses vœux comme toujours piquants - Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0ZsT2ZYTGFPVHdid3pYRFRlLTdjVGtYQVN4MUlsTERyQlIwUDhlcktxNWpoU0lseEg3QkpLWjg0LW0yXzE1YnpkYnN6QmdvR0gzVUdPeG5STHdPVkZHOFE4VjdXazRjeDRWN3liM2FQRFlyNThmaHRGNzdud0JLc3RXdlgzRlRPNHZEbGoxcUhoZUxPWnlMQVFHT3Q1NTRKRkE?oc=5",
+      "source": "Yahoo Actualités",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0ZsT2ZYTGFPVHdid3pYRFRlLTdjVGtYQVN4MUlsTERyQlIwUDhlcktxNWpoU0lseEg3QkpLWjg0LW0yXzE1YnpkYnN6QmdvR0gzVUdPeG5STHdPVkZHOFE4VjdXazRjeDRWN3liM2FQRFlyNThmaHRGNzdud0JLc3RXdlgzRlRPNHZEbGoxcUhoZUxPWnlMQVFHT3Q1NTRKRkE?oc=5\" target=\"_blank\">La présidentielle a inspiré ",
+      "publishedAt": "2027-01-01T15:20:11.000Z",
       "lang": "fr",
       "type": "media",
       "persons": [
         "attal"
       ],
       "coOccurrence": false,
-      "firstSeenAt": "2027-01-01T04:09:05.338Z",
+      "firstSeenAt": "2027-01-02T03:45:26.026Z",
       "isNew": true
     },
     {
-      "title": "« Et si en 2027 les choses se passaient bien ? » : les vœux de Gabriel Attal",
-      "url": "https://attalpresident.fr/actualites/voeux-gabriel-attal-nouvelle-annee",
+      "title": "2027 presidential spotlight: Gabriel Attal - The Connexion",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXlPNXI3anFLZjNLejlCWXVpQ2FWWnAzTTRhVUVJWFhxMkNicnZnanlSMXJ1cmJQdWFaaVhhUWlRTXZmaGZpM3hiX1dOUXBkLTF0QmIyZlgyZXEtbGhkcGEyLXJJVndJQnhSVk00ZllRRFBlbXJvZW5ySXdJWTU0TS1WWGNIYUs0RzR0czZyek4zd1E?oc=5",
+      "source": "The Connexion",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXlPNXI3anFLZjNLejlCWXVpQ2FWWnAzTTRhVUVJWFhxMkNicnZnanlSMXJ1cmJQdWFaaVhhUWlRTXZmaGZpM3hiX1dOUXBkLTF0QmIyZlgyZXEtbGhkcGEyLXJJVndJQnhSVk00ZllRRFBlbXJvZW5ySXdJWTU0TS1WWGNIYUs0RzR0czZyek4zd1E?oc=5\" target=\"_blank\">2027 presidential spotlight: Gabriel Attal</a>&n",
+      "publishedAt": "2027-01-01T09:00:00.000Z",
+      "lang": "en",
+      "type": "media",
+      "persons": [
+        "attal"
+      ],
+      "coOccurrence": false,
+      "firstSeenAt": "2027-01-02T03:45:26.026Z",
+      "isNew": true
+    },
+    {
+      "title": "Gabriel Attal et Antoine Armand s&#x27;adressent aux chauffeurs de taxi",
+      "url": "https://attalpresident.fr/actualites/taxis-courrier-gabriel-attal-antoine-armand",
       "source": "Gabriel Attal — site officiel (actualités)",
-      "snippet": "Le 31 décembre 2026, Gabriel Attal a adressé ses vœux aux Français dans une vidéo. Il les invite à imaginer une année où les choses se passent bien et à « faire mentir » ensemble les prévisions les plus sombres.",
-      "publishedAt": "2026-12-31T21:13:00.000Z",
+      "snippet": "Lutte contre la fraude des plateformes, pouvoir aux élus locaux sur les VTC, robotaxis : Gabriel Attal et Antoine Armand ont écrit aux chauffeurs de taxi.",
+      "publishedAt": "2027-01-01T15:00:01.763Z",
       "lang": "fr",
       "type": "official",
       "persons": [
@@ -155,14 +155,14 @@
       ],
       "coOccurrence": false,
       "official": "Gabriel Attal — site officiel (actualités)",
-      "firstSeenAt": "2027-01-01T04:09:05.338Z",
+      "firstSeenAt": "2027-01-02T03:45:26.026Z",
       "isNew": true
     }
   ],
   "stats": {
     "total": 10,
-    "new": 8,
-    "carried": 2,
+    "new": 6,
+    "carried": 4,
     "media": 9,
     "agenda": 0,
     "official": 1,
